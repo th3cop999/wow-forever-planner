@@ -377,7 +377,22 @@ function validateRemote(d){
  for(const key of ['itemIds','materialIds']){if(!Object.values(d[key]).every(pos)||!Object.entries(baseline[key]).every(([k,v])=>d[key][k]===v))return false;}
  for(const [name,r] of Object.entries(d.recipes)){if(!Array.isArray(r)||(r.length<2||r.length>3)||!pos(r[0])||!obj(r[1])||!Object.keys(r[1]).length||!Object.entries(r[1]).every(([k,v])=>pos(v)&&(Object.hasOwn(d.materialIds,k)||Object.hasOwn(d.itemIds,k)||Object.hasOwn(baseline.recipes[name]?.[1]??{},k)))||(r[2]!=null&&!pos(r[2])))return false;}
  if(!Object.keys(recipes).every(k=>Object.hasOwn(d.recipes,k)))return false;
- for(const k of Object.keys(baseline))if(!['schemaVersion','DB','itemIds','materialIds','recipes'].includes(k)&&!shape(d[k],baseline[k]))return false;
+ const idKey=k=>/^[1-9][0-9]*$/.test(k)&&pos(Number(k));
+ const rows=(v,check)=>Array.isArray(v)&&v.length>0&&v.every(check);
+ const strings=(v,n)=>Array.isArray(v)&&v.length===n&&v.every(x=>typeof x==='string');
+ const appendValidators={
+  ofaRecipeCrosswalk:(k,v)=>idKey(k)&&rows(v,r=>Array.isArray(r)&&r.length===3&&typeof r[0]==='string'&&pos(r[1])&&pos(r[2])),
+  ofaVerifiedRecipeEvidence:(k,v)=>k.length>0&&Array.isArray(v)&&v.length===5&&typeof v[0]==='string'&&pos(v[1])&&pos(v[2])&&pos(v[3])&&obj(v[4])&&Object.keys(v[4]).length>0&&Object.entries(v[4]).every(([id,qty])=>idKey(id)&&pos(qty)),
+  ofaAcquisition:(k,v)=>k.length>0&&rows(v,r=>strings(r,4)),
+  ofaReagents:(k,v)=>idKey(k)&&rows(v,r=>strings(r,5))
+ };
+ for(const k of Object.keys(baseline)){
+  if(['schemaVersion','DB','itemIds','materialIds','recipes'].includes(k))continue;
+  if(Object.hasOwn(appendValidators,k)){
+   const v=d[k],b=baseline[k];
+   if(!obj(v)||!Object.keys(b).every(key=>Object.hasOwn(v,key)&&shape(v[key],b[key]))||!Object.entries(v).every(([key,value])=>Object.hasOwn(b,key)||appendValidators[k](key,value)))return false;
+  }else if(!shape(d[k],baseline[k]))return false;
+ }
  return true;
 }
 if(DATA_URL){try{const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),5000);try{const response=await fetch(DATA_URL + '?t=' + Date.now(),{signal:controller.signal,cache:'no-store',credentials:'omit'});if(!response.ok)throw Error('HTTP '+response.status);const candidate=await response.json();if(!validateRemote(candidate))throw Error('Invalid recipe snapshot');remoteData=candidate;DB.splice(0,DB.length,...candidate.DB);for(const key of ['itemIds','materialIds','recipes'])Object.assign(builtinCore[key],candidate[key]);}finally{clearTimeout(timer);}}catch(error){console.warn('Using built-in planner data:',error);}}

@@ -2761,6 +2761,336 @@
       "skill": 205,
       "extra": "Listed 15-second duration and 3-second item cooldown. Self-centred area damage, not weapon oil. Actual damage, threat, resistance, overlap and trainer access unverified. Catalogue only.",
       "id": 250
+    },
+    {
+      "group": "Situational combat potions",
+      "prof": "Alchemy",
+      "dur": 0.2,
+      "name": "Caustic Smog Potion",
+      "level": 45,
+      "effect": "31–35 Nature damage per second to enemies remaining in the cloud for up to 12 seconds",
+      "skill": 265,
+      "extra": "Two-minute cooldown; ground-targeted damage, not a sustained buff. Recipe requires Honored and 180 Merchant’s Favor.",
+      "id": 251
+    },
+    {
+      "group": "Food: Armor",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Plated Armorfish",
+      "level": 35,
+      "effect": "+150 armor; +5% experience from kills while Well Fed",
+      "skill": 225,
+      "extra": "Eat for at least 10 seconds. Armor is not multiplied by Bear Form or Dire Bear Form. Recipe found in Deadwind Pass.",
+      "id": 252
+    },
+    {
+      "group": "Health regeneration (catalogue only)",
+      "prof": "Alchemy",
+      "dur": 60,
+      "name": "Minor Troll's Blood Elixir",
+      "level": 1,
+      "effect": "Health regeneration elixir",
+      "skill": 15,
+      "extra": "OneForAll recipe and skill data. Exact buff magnitude and duration not supplied; 60 min is the existing planner category convention, not a verified tooltip. Catalogue only; confirm in game before planning. Use level not supplied; level 1 is the catalogue display floor only.",
+      "id": 253
+    },
+    {
+      "group": "Spirit (catalogue only)",
+      "prof": "Alchemy",
+      "dur": 60,
+      "name": "Elixir of Spirit",
+      "level": 45,
+      "effect": "Spirit elixir",
+      "skill": 115,
+      "extra": "OneForAll recipe and skill data. Exact buff magnitude and duration not supplied; 60 min is the existing planner category convention, not a verified tooltip. Catalogue only; confirm in game before planning.",
+      "id": 254
+    },
+    {
+      "group": "Intellect (catalogue only)",
+      "prof": "Alchemy",
+      "dur": 60,
+      "name": "Elixir of Intellect",
+      "level": 45,
+      "effect": "Intellect elixir",
+      "skill": 135,
+      "extra": "OneForAll recipe and skill data. Exact buff magnitude and duration not supplied; 60 min is the existing planner category convention, not a verified tooltip. Catalogue only; confirm in game before planning.",
+      "id": 255
+    },
+    {
+      "group": "Strength (catalogue only)",
+      "prof": "Alchemy",
+      "dur": 60,
+      "name": "Elixir of Strength",
+      "level": 45,
+      "effect": "Strength elixir",
+      "skill": 150,
+      "extra": "OneForAll recipe and skill data. Exact buff magnitude and duration not supplied; 60 min is the existing planner category convention, not a verified tooltip. Catalogue only; confirm in game before planning.",
+      "id": 256
+    },
+    {
+      "group": "Food: Intellect (catalogue only)",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Crab Cake",
+      "level": 5,
+      "effect": "Intellect food",
+      "skill": 75,
+      "extra": "OneForAll recipe and skill data. Exact buff magnitude and duration not supplied; 15 min is the existing planner category convention, not a verified tooltip. Catalogue only; confirm in game before planning.",
+      "id": 257
+    },
+    {
+      "group": "Food: Strength (catalogue only)",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Dry Pork Ribs",
+      "level": 5,
+      "effect": "Strength food",
+      "skill": 80,
+      "extra": "OneForAll recipe and skill data. Exact buff magnitude and duration not supplied; 15 min is the existing planner category convention, not a verified tooltip. Catalogue only; confirm in game before planning.",
+      "id": 258
+    },
+    {
+      "group": "Food: Stamina (catalogue only)",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Skywall Souffle",
+      "level": 5,
+      "effect": "Stamina food",
+      "skill": 25,
+      "extra": "OneForAll recipe and skill data. Exact buff magnitude and duration not supplied; 15 min is the existing planner category convention, not a verified tooltip. Catalogue only; confirm in game before planning.",
+      "id": 259
+    },
+    {
+      "group": "Food: Strength (catalogue only)",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Beer Basted Boar Ribs",
+      "level": 1,
+      "effect": "Strength food",
+      "skill": 25,
+      "extra": "OneForAll recipe and skill data. Exact buff magnitude and duration not supplied; 15 min is the existing planner category convention, not a verified tooltip. Catalogue only; confirm in game before planning. Use level not supplied; level 1 is the catalogue display floor only.",
+      "id": 260
+    },
+    {
+      "group": "Food: Stamina (catalogue only)",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Roasted Kodo Meat",
+      "level": 1,
+      "effect": "Stamina food",
+      "skill": 35,
+      "extra": "OneForAll recipe and skill data. Exact buff magnitude and duration not supplied; 15 min is the existing planner category convention, not a verified tooltip. Catalogue only; confirm in game before planning. Use level not supplied; level 1 is the catalogue display floor only.",
+      "id": 261
+    },
+    {
+      "group": "Food: Strength (catalogue only)",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Smoked Bear Meat",
+      "level": 1,
+      "effect": "Strength food",
+      "skill": 40,
+      "extra": "OneForAll recipe and skill data. Exact buff magnitude and duration not supplied; 15 min is the existing planner category convention, not a verified tooltip. Catalogue only; confirm in game before planning. Use level not supplied; level 1 is the catalogue display floor only.",
+      "id": 262
+    },
+    {
+      "group": "Food: Intellect (catalogue only)",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Strider Stew",
+      "level": 1,
+      "effect": "Intellect food",
+      "skill": 50,
+      "extra": "OneForAll recipe and skill data. Exact buff magnitude and duration not supplied; 15 min is the existing planner category convention, not a verified tooltip. Catalogue only; confirm in game before planning. Use level not supplied; level 1 is the catalogue display floor only.",
+      "id": 263
+    },
+    {
+      "group": "Food: Strength (catalogue only)",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Blood Sausage",
+      "level": 5,
+      "effect": "Strength food",
+      "skill": 60,
+      "extra": "OneForAll recipe and skill data. Exact buff magnitude and duration not supplied; 15 min is the existing planner category convention, not a verified tooltip. Catalogue only; confirm in game before planning.",
+      "id": 264
+    },
+    {
+      "group": "Food: Stamina (catalogue only)",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Breakfast Omelette",
+      "level": 5,
+      "effect": "Stamina food",
+      "skill": 75,
+      "extra": "OneForAll recipe and skill data. Exact buff magnitude and duration not supplied; 15 min is the existing planner category convention, not a verified tooltip. Catalogue only; confirm in game before planning.",
+      "id": 265
+    },
+    {
+      "group": "Food: Intellect (catalogue only)",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Twice-Spiced Raptor Slice",
+      "level": 5,
+      "effect": "Intellect food",
+      "skill": 75,
+      "extra": "OneForAll recipe and skill data. Exact buff magnitude and duration not supplied; 15 min is the existing planner category convention, not a verified tooltip. Catalogue only; confirm in game before planning.",
+      "id": 266
+    },
+    {
+      "group": "Food: Stamina (catalogue only)",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Crispy Lizard Tail",
+      "level": 5,
+      "effect": "Stamina food",
+      "skill": 100,
+      "extra": "OneForAll recipe and skill data. Exact buff magnitude and duration not supplied; 15 min is the existing planner category convention, not a verified tooltip. Catalogue only; confirm in game before planning.",
+      "id": 267
+    },
+    {
+      "group": "Food: Strength (catalogue only)",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Big Bear Steak",
+      "level": 5,
+      "effect": "Strength food",
+      "skill": 110,
+      "extra": "OneForAll recipe and skill data. Exact buff magnitude and duration not supplied; 15 min is the existing planner category convention, not a verified tooltip. Catalogue only; confirm in game before planning.",
+      "id": 268
+    },
+    {
+      "group": "Food: Strength (catalogue only)",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Lean Venison",
+      "level": 15,
+      "effect": "Strength food",
+      "skill": 110,
+      "extra": "OneForAll recipe and skill data. Exact buff magnitude and duration not supplied; 15 min is the existing planner category convention, not a verified tooltip. Catalogue only; confirm in game before planning.",
+      "id": 269
+    },
+    {
+      "group": "Food: Agility (catalogue only)",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Crocolisk Gumbo",
+      "level": 15,
+      "effect": "Agility food",
+      "skill": 120,
+      "extra": "OneForAll recipe and skill data. Exact buff magnitude and duration not supplied; 15 min is the existing planner category convention, not a verified tooltip. Catalogue only; confirm in game before planning.",
+      "id": 270
+    },
+    {
+      "group": "Food: Agility (catalogue only)",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Hot Lion Chops",
+      "level": 15,
+      "effect": "Agility food",
+      "skill": 125,
+      "extra": "OneForAll recipe and skill data. Exact buff magnitude and duration not supplied; 15 min is the existing planner category convention, not a verified tooltip. Catalogue only; confirm in game before planning.",
+      "id": 271
+    },
+    {
+      "group": "Food: Agility (catalogue only)",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Hot Wolf Ribs",
+      "level": 25,
+      "effect": "Agility food",
+      "skill": 175,
+      "extra": "OneForAll recipe and skill data. Exact buff magnitude and duration not supplied; 15 min is the existing planner category convention, not a verified tooltip. Catalogue only; confirm in game before planning.",
+      "id": 272
+    },
+    {
+      "group": "Food: Strength (catalogue only)",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Plain Ol' Paletusk",
+      "level": 25,
+      "effect": "Strength food",
+      "skill": 185,
+      "extra": "OneForAll recipe and skill data. Exact buff magnitude and duration not supplied; 15 min is the existing planner category convention, not a verified tooltip. Catalogue only; confirm in game before planning.",
+      "id": 273
+    },
+    {
+      "group": "Food: Stamina (catalogue only)",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Heavy Kodo Stew",
+      "level": 25,
+      "effect": "Stamina food",
+      "skill": 200,
+      "extra": "OneForAll recipe and skill data. Exact buff magnitude and duration not supplied; 15 min is the existing planner category convention, not a verified tooltip. Catalogue only; confirm in game before planning.",
+      "id": 274
+    },
+    {
+      "group": "Food: Stamina (catalogue only)",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Monster Omelet",
+      "level": 35,
+      "effect": "Stamina food",
+      "skill": 225,
+      "extra": "OneForAll recipe and skill data. Exact buff magnitude and duration not supplied; 15 min is the existing planner category convention, not a verified tooltip. Catalogue only; confirm in game before planning.",
+      "id": 275
+    },
+    {
+      "group": "Food: Intellect (catalogue only)",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Spiced Chili Crab",
+      "level": 25,
+      "effect": "Intellect food",
+      "skill": 225,
+      "extra": "OneForAll recipe and skill data. Exact buff magnitude and duration not supplied; 15 min is the existing planner category convention, not a verified tooltip. Catalogue only; confirm in game before planning.",
+      "id": 276
+    },
+    {
+      "group": "Food: Agility (catalogue only)",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Tender Wolf Steak",
+      "level": 35,
+      "effect": "Agility food",
+      "skill": 225,
+      "extra": "OneForAll recipe and skill data. Exact buff magnitude and duration not supplied; 15 min is the existing planner category convention, not a verified tooltip. Catalogue only; confirm in game before planning.",
+      "id": 277
+    },
+    {
+      "group": "Food: Intellect (catalogue only)",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Raging Raptor Ribs",
+      "level": 25,
+      "effect": "Intellect food",
+      "skill": 275,
+      "extra": "OneForAll recipe and skill data. Exact buff magnitude and duration not supplied; 15 min is the existing planner category convention, not a verified tooltip. Catalogue only; confirm in game before planning.",
+      "id": 278
+    },
+    {
+      "group": "Food: Intellect (catalogue only)",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Prehistoric Pulled Raptor",
+      "level": 45,
+      "effect": "Intellect food",
+      "skill": 275,
+      "extra": "OneForAll recipe and skill data. Exact buff magnitude and duration not supplied; 15 min is the existing planner category convention, not a verified tooltip. Catalogue only; confirm in game before planning.",
+      "id": 279
+    },
+    {
+      "group": "Food: Intellect (catalogue only)",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Runn Tum Tuber Surprise",
+      "level": 35,
+      "effect": "Intellect food",
+      "skill": 275,
+      "extra": "OneForAll recipe and skill data. Exact buff magnitude and duration not supplied; 15 min is the existing planner category convention, not a verified tooltip. Catalogue only; confirm in game before planning.",
+      "id": 280
     }
   ],
   "itemIds": {
@@ -3014,7 +3344,37 @@
     "Greater Dreamless Sleep Potion": 20002,
     "Thistle Tea": 7676,
     "Minor Magic Resistance Potion": 3384,
-    "Limited Invulnerability Potion": 3387
+    "Limited Invulnerability Potion": 3387,
+    "Caustic Smog Potion": 250951,
+    "Plated Armorfish": 286152,
+    "Minor Troll's Blood Elixir": 3382,
+    "Elixir of Spirit": 250346,
+    "Elixir of Intellect": 250354,
+    "Elixir of Strength": 250349,
+    "Crab Cake": 2683,
+    "Dry Pork Ribs": 2687,
+    "Skywall Souffle": 263509,
+    "Beer Basted Boar Ribs": 2888,
+    "Roasted Kodo Meat": 5474,
+    "Smoked Bear Meat": 6890,
+    "Strider Stew": 5477,
+    "Blood Sausage": 3220,
+    "Breakfast Omelette": 250080,
+    "Twice-Spiced Raptor Slice": 250077,
+    "Crispy Lizard Tail": 5479,
+    "Big Bear Steak": 3726,
+    "Lean Venison": 5480,
+    "Crocolisk Gumbo": 3664,
+    "Hot Lion Chops": 3727,
+    "Hot Wolf Ribs": 13851,
+    "Plain Ol' Paletusk": 274976,
+    "Heavy Kodo Stew": 12215,
+    "Monster Omelet": 12218,
+    "Spiced Chili Crab": 12216,
+    "Tender Wolf Steak": 18045,
+    "Raging Raptor Ribs": 250073,
+    "Prehistoric Pulled Raptor": 250075,
+    "Runn Tum Tuber Surprise": 18254
   },
   "materialIds": {
     "Oily Blackmouth": 6358,
@@ -3150,7 +3510,19 @@
     "Stranglethorn Seed": 17035,
     "Thorium Ore": 10620,
     "Heart of the Wild": 10286,
-    "Wildvine": 8153
+    "Wildvine": 8153,
+    "Raw Plated Armorfish": 13890,
+    "Crawler Meat": 2674,
+    "Crag Boar Rib": 2886,
+    "Rhapsody Malt": 2894,
+    "Kodo Meat": 5467,
+    "Bear Meat": 3173,
+    "Strider Meat": 5469,
+    "Boar Intestines": 3172,
+    "Thunder Lizard Tail": 5470,
+    "Heavy Kodo Meat": 12204,
+    "Tender Wolf Meat": 12208,
+    "Runn Tum Tuber": 18255
   },
   "recipes": {
     "Elixir of Giant Growth": [
@@ -5008,6 +5380,251 @@
         "Ghost Mushroom": 1,
         "Crystal Vial": 1
       }
+    ],
+    "Caustic Smog Potion": [
+      1,
+      {
+        "Ghost Mushroom": 2,
+        "Grave Moss": 2,
+        "Crystal Vial": 1
+      },
+      1251749
+    ],
+    "Plated Armorfish": [
+      1,
+      {
+        "Raw Plated Armorfish": 1,
+        "Soothing Spices": 1
+      },
+      1319313
+    ],
+    "Minor Troll's Blood Elixir": [
+      1,
+      {
+        "Peacebloom": 1,
+        "Earthroot": 2,
+        "Empty Vial": 1
+      },
+      3170
+    ],
+    "Elixir of Spirit": [
+      1,
+      {
+        "Khadgar's Whisker": 3,
+        "Kingsblood": 1,
+        "Leaded Vial": 1
+      },
+      1250795
+    ],
+    "Elixir of Intellect": [
+      1,
+      {
+        "Khadgar's Whisker": 3,
+        "Leaded Vial": 1
+      },
+      1250802
+    ],
+    "Elixir of Strength": [
+      1,
+      {
+        "Wild Steelbloom": 3,
+        "Goldthorn": 1,
+        "Leaded Vial": 1
+      },
+      1250798
+    ],
+    "Crab Cake": [
+      1,
+      {
+        "Crawler Meat": 1,
+        "Mild Spices": 1
+      },
+      2544
+    ],
+    "Dry Pork Ribs": [
+      1,
+      {
+        "Boar Ribs": 1,
+        "Mild Spices": 1
+      },
+      2546
+    ],
+    "Skywall Souffle": [
+      1,
+      {
+        "Small Egg": 1,
+        "Mild Spices": 1
+      },
+      1270633
+    ],
+    "Beer Basted Boar Ribs": [
+      1,
+      {
+        "Crag Boar Rib": 1,
+        "Rhapsody Malt": 1
+      },
+      2795
+    ],
+    "Roasted Kodo Meat": [
+      2,
+      {
+        "Kodo Meat": 1,
+        "Mild Spices": 1
+      },
+      6414
+    ],
+    "Smoked Bear Meat": [
+      1,
+      {
+        "Bear Meat": 1
+      },
+      8607
+    ],
+    "Strider Stew": [
+      2,
+      {
+        "Strider Meat": 1,
+        "Shiny Red Apple": 1
+      },
+      6416
+    ],
+    "Blood Sausage": [
+      2,
+      {
+        "Bear Meat": 1,
+        "Boar Intestines": 1,
+        "Spider Ichor": 1
+      },
+      3371
+    ],
+    "Breakfast Omelette": [
+      1,
+      {
+        "Small Egg": 1,
+        "Mild Spices": 4
+      },
+      1250157
+    ],
+    "Twice-Spiced Raptor Slice": [
+      1,
+      {
+        "Raptor Flesh": 1,
+        "Mild Spices": 2
+      },
+      1250154
+    ],
+    "Crispy Lizard Tail": [
+      2,
+      {
+        "Thunder Lizard Tail": 1,
+        "Hot Spices": 1
+      },
+      6418
+    ],
+    "Big Bear Steak": [
+      1,
+      {
+        "Big Bear Meat": 1,
+        "Hot Spices": 1
+      },
+      3397
+    ],
+    "Lean Venison": [
+      2,
+      {
+        "Stag Meat": 1,
+        "Mild Spices": 4
+      },
+      6419
+    ],
+    "Crocolisk Gumbo": [
+      1,
+      {
+        "Tender Crocolisk Meat": 1,
+        "Hot Spices": 1
+      },
+      3373
+    ],
+    "Hot Lion Chops": [
+      1,
+      {
+        "Lion Meat": 1,
+        "Hot Spices": 1
+      },
+      3398
+    ],
+    "Hot Wolf Ribs": [
+      1,
+      {
+        "Red Wolf Meat": 1,
+        "Hot Spices": 1
+      },
+      15856
+    ],
+    "Plain Ol' Paletusk": [
+      1,
+      {
+        "Chunk of Boar Meat": 2,
+        "Mild Spices": 1
+      },
+      1295834
+    ],
+    "Heavy Kodo Stew": [
+      2,
+      {
+        "Heavy Kodo Meat": 2,
+        "Soothing Spices": 1,
+        "Refreshing Spring Water": 1
+      },
+      15910
+    ],
+    "Monster Omelet": [
+      1,
+      {
+        "Giant Egg": 1,
+        "Soothing Spices": 2
+      },
+      15933
+    ],
+    "Spiced Chili Crab": [
+      1,
+      {
+        "Tender Crab Meat": 1,
+        "Hot Spices": 2
+      },
+      15915
+    ],
+    "Tender Wolf Steak": [
+      1,
+      {
+        "Tender Wolf Meat": 1,
+        "Soothing Spices": 1
+      },
+      22480
+    ],
+    "Raging Raptor Ribs": [
+      1,
+      {
+        "Raptor Flesh": 2,
+        "Hot Spices": 3
+      },
+      1250150
+    ],
+    "Prehistoric Pulled Raptor": [
+      1,
+      {
+        "Raptor Flesh": 3,
+        "Soothing Spices": 4
+      },
+      1250152
+    ],
+    "Runn Tum Tuber Surprise": [
+      1,
+      {
+        "Runn Tum Tuber": 1,
+        "Soothing Spices": 1
+      },
+      22761
     ]
   },
   "intermediateRecipeItems": [
@@ -9162,6 +9779,216 @@
         1295805,
         200
       ]
+    ],
+    "250951": [
+      [
+        "Alchemy",
+        1251749,
+        265
+      ]
+    ],
+    "286152": [
+      [
+        "Cooking",
+        1319313,
+        225
+      ]
+    ],
+    "3382": [
+      [
+        "Alchemy",
+        3170,
+        15
+      ]
+    ],
+    "250346": [
+      [
+        "Alchemy",
+        1250795,
+        115
+      ]
+    ],
+    "250354": [
+      [
+        "Alchemy",
+        1250802,
+        135
+      ]
+    ],
+    "250349": [
+      [
+        "Alchemy",
+        1250798,
+        150
+      ]
+    ],
+    "2683": [
+      [
+        "Cooking",
+        2544,
+        75
+      ]
+    ],
+    "2687": [
+      [
+        "Cooking",
+        2546,
+        80
+      ]
+    ],
+    "263509": [
+      [
+        "Cooking",
+        1270633,
+        25
+      ]
+    ],
+    "2888": [
+      [
+        "Cooking",
+        2795,
+        25
+      ]
+    ],
+    "5474": [
+      [
+        "Cooking",
+        6414,
+        35
+      ]
+    ],
+    "6890": [
+      [
+        "Cooking",
+        8607,
+        40
+      ]
+    ],
+    "5477": [
+      [
+        "Cooking",
+        6416,
+        50
+      ]
+    ],
+    "3220": [
+      [
+        "Cooking",
+        3371,
+        60
+      ]
+    ],
+    "250080": [
+      [
+        "Cooking",
+        1250157,
+        75
+      ]
+    ],
+    "250077": [
+      [
+        "Cooking",
+        1250154,
+        75
+      ]
+    ],
+    "5479": [
+      [
+        "Cooking",
+        6418,
+        100
+      ]
+    ],
+    "3726": [
+      [
+        "Cooking",
+        3397,
+        110
+      ]
+    ],
+    "5480": [
+      [
+        "Cooking",
+        6419,
+        110
+      ]
+    ],
+    "3664": [
+      [
+        "Cooking",
+        3373,
+        120
+      ]
+    ],
+    "3727": [
+      [
+        "Cooking",
+        3398,
+        125
+      ]
+    ],
+    "13851": [
+      [
+        "Cooking",
+        15856,
+        175
+      ]
+    ],
+    "274976": [
+      [
+        "Cooking",
+        1295834,
+        185
+      ]
+    ],
+    "12215": [
+      [
+        "Cooking",
+        15910,
+        200
+      ]
+    ],
+    "12218": [
+      [
+        "Cooking",
+        15933,
+        225
+      ]
+    ],
+    "12216": [
+      [
+        "Cooking",
+        15915,
+        225
+      ]
+    ],
+    "18045": [
+      [
+        "Cooking",
+        22480,
+        225
+      ]
+    ],
+    "250073": [
+      [
+        "Cooking",
+        1250150,
+        275
+      ]
+    ],
+    "250075": [
+      [
+        "Cooking",
+        1250152,
+        275
+      ]
+    ],
+    "18254": [
+      [
+        "Cooking",
+        22761,
+        275
+      ]
     ]
   },
   "ofaDisputedSkills": [
@@ -11973,6 +12800,20 @@
         "Dirge's Kickin' Chimaerok Chops",
         "",
         ""
+      ]
+    ],
+    "Caustic Smog Potion": [
+      [
+        "Vendor",
+        "Apothecary Durelle",
+        "The Barrens",
+        "H"
+      ],
+      [
+        "Vendor",
+        "Nina Surefire",
+        "Redridge Mountains",
+        "A"
       ]
     ]
   },
