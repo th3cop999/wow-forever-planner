@@ -724,15 +724,18 @@ function combinedAllocationTrial(plans,order="baseline",allowSurplus=true){
   const value=([x,qty])=>reliablePrice(x)?(selectedQuote(x).price*qty):0;
   return value(b)-value(a);
  });
- for(const [x,qty] of sequence){const r=recipeCost(x,qty*charges(x)),makers=confirmedMakers(x),buy=cost(x,qty*charges(x));
+ for(const [x,qty] of sequence){const r=recipeCost(x,qty*charges(x)),makers=confirmedMakers(x);
   // Compare additional spending using a trial pool; rejected crafts never reserve stock.
-  const snapshot=new Map(pool),ingredients=[],nested=[],reuse=[];let spendCopper=0,nestedCopper=0,complete=true;
-  if(r&&makers.length&&r.entries.every(e=>materialIds[e.name])){
+  const snapshot=new Map(pool),ingredients=[],nested=[],reuse=[];
+  const canCraft=!!(r&&makers.length&&r.entries.every(e=>materialIds[e.name]));
+  let spendCopper=0,nestedCopper=0,complete=true;
+  if(canCraft){
    for(const e of r.entries)ingredients.push(reserve(e,makers[0]));
    for(const e of ingredients){
     const ref=ofaCraftedMaterials[String(materialIds[e.name])];
-    // Only one verified intermediate level; compare to a current direct oil quote.
-    if(e.remaining&&ref&&e.fresh&&Number.isSafeInteger(e.price)&&e.price>0){
+    // Only one verified intermediate level. Stock-backed intermediate crafting
+    // does not need an Auctionator quote; otherwise compare reliable prices.
+    if(e.remaining&&ref){
      const maker=nestedConfirmedMakers(e.name,ref).find(h=>professionSkill(h,'Alchemy')>=ref[0]);
      if(maker&&ref[2].every(([,n])=>materialIds[n]&&!ofaCraftedMaterials[String(materialIds[n])])){
       // Reuse only previously committed intermediate output; never treat it as recorded inventory.
@@ -748,24 +751,30 @@ function combinedAllocationTrial(plans,order="baseline",allowSurplus=true){
       const trial=new Map(pool),needed=e.remaining,batches=Math.ceil(needed/ref[1]);
       const raw=ref[2].map(([q,name])=>{const quote=nestedReferenceQuote(name);return reserve({name,count:q*batches,price:quote?.price??null,source:quote?.source??'Unknown',fresh:quote?.fresh??false,quoteDay:quote?.quoteDay??null},maker);});
       const rawCopper=raw.reduce((sum,i)=>copperAdd(sum,i.remaining?copperProduct(i.price,i.remaining):0),0),directCopper=copperProduct(e.price,needed);
-      if(needed&&raw.every(i=>!i.remaining||i.fresh&&Number.isSafeInteger(i.price)&&i.price>=0)&&Number.isSafeInteger(rawCopper)&&Number.isSafeInteger(directCopper)&&rawCopper<directCopper){
-       nested.push({name:e.name,qty:needed,maker,batches,leftover:batches*ref[1]-needed,ingredients:raw,spend:rawCopper/100,buy:directCopper/100,intermediateFor:x.name});
+      const rawFullyStocked=raw.every(i=>!i.remaining),rawReliable=raw.every(i=>!i.remaining||i.fresh&&Number.isSafeInteger(i.price)&&i.price>=0)&&Number.isSafeInteger(rawCopper);
+      const directReliable=e.fresh&&Number.isSafeInteger(directCopper);
+      if(needed&&(rawFullyStocked||(rawReliable&&(!directReliable||rawCopper<=directCopper)))){
+       nested.push({name:e.name,qty:needed,maker,batches,leftover:batches*ref[1]-needed,ingredients:raw,spend:rawCopper/100,buy:directReliable?directCopper/100:null,intermediateFor:x.name});
        nestedCopper=copperAdd(nestedCopper,rawCopper);e.made=(e.made??0)+needed;e.madeBy=maker;e.remaining=0;
       }else restorePool(trial);
      }
     }
-    if(e.remaining&&(e.price===null||!e.fresh))complete=false;else spendCopper=copperAdd(spendCopper,e.remaining?copperProduct(e.price,e.remaining):0);
+    if(e.remaining&&(e.price===null||!e.fresh)){complete=false;spendCopper=null;}else spendCopper=copperAdd(spendCopper,e.remaining?copperProduct(e.price,e.remaining):0);
    }
   }else complete=false;
   const totalCopper=copperAdd(spendCopper,nestedCopper),buyCopper=copperProduct(selectedQuote(x)?.price,qty);
-  if(complete&&totalCopper!==null&&buyCopper!==null&&reliablePrice(x)&&totalCopper<buyCopper){
+  const finishedReliable=buyCopper!==null&&reliablePrice(x);
+  // Finished stock was already reserved above. Prefer eligible crafting,
+  // including unpriced materials, unless buying is demonstrably cheaper.
+  const buyingVerifiedCheaper=complete&&totalCopper!==null&&finishedReliable&&buyCopper<totalCopper;
+  if(canCraft&&!buyingVerifiedCheaper){
    for(const v of reuse){
-    v.c.leftover-=v.qty;v.c.qty+=v.qty;const updatedBuy=copperAdd(v.c.buy===null?null:exactCopper(v.c.buy*100),copperProduct(v.price,v.qty));v.c.buy=updatedBuy===null?null:updatedBuy/100;
+    v.c.leftover-=v.qty;v.c.qty+=v.qty;const updatedBuy=copperAdd(v.c.buy===null?null:exactCopper(v.c.buy*100),v.price===null?null:copperProduct(v.price,v.qty));v.c.buy=updatedBuy===null?null:updatedBuy/100;
     (v.c.reusedFor??=[]).push({name:v.forItem,maker:v.forMaker,qty:v.qty});
    }
    for(const c of nested){for(const e of c.ingredients)add(e.name,e.remaining,e.price===null?null:e.price/100,e.source,e.quoteDay,e.fresh);crafts.push(c);}
    for(const e of ingredients)add(e.name,e.remaining,e.price===null?null:e.price/100,e.source,e.quoteDay,e.fresh);
-   crafts.push({name:x.name,qty,maker:makers[0],batches:r.batches,leftover:r.leftover,ingredients,spend:spendCopper/100,buy:buyCopper/100,...(nested.length?{totalSpend:totalCopper/100}:{})});for(const d of demands.filter(d=>d.x===x&&d.remaining))d.supply={source:'Craft',holder:makers[0],qty:d.remaining};
+   crafts.push({name:x.name,qty,maker:makers[0],batches:r.batches,leftover:r.leftover,ingredients,spend:spendCopper===null?null:spendCopper/100,buy:finishedReliable?buyCopper/100:null,...(nested.length?{totalSpend:totalCopper===null?null:totalCopper/100}:{})});for(const d of demands.filter(d=>d.x===x&&d.remaining))d.supply={source:'Craft',holder:makers[0],qty:d.remaining};
   }
   else {restorePool(snapshot);const quote=selectedQuote(x);add(x.name,qty,quote?quote.price/100:null,quote?.source??'Unknown',quote?.quoteDay??null,quote?.fresh??false);for(const d of demands.filter(d=>d.x===x&&d.remaining))d.supply={source:'Purchase',qty:d.remaining};}
  }
@@ -783,7 +792,7 @@ function allocationScore(result){
 function sharedCraftCompetition(result,includeSurplus=false){
  const count=new Map(),items=new Set(result.demands.filter(d=>d.remaining>0).map(d=>d.x));
  for(const x of items){
-  const recipe=recipes[x.name];if(!recipe||['Restorative Potion','Frost Oil'].includes(x.name)||!reliablePrice(x)||!confirmedMakers(x).length)continue;
+  const recipe=recipes[x.name];if(!recipe||['Restorative Potion','Frost Oil'].includes(x.name)||!confirmedMakers(x).length)continue;
   const names=new Set(Object.keys(recipe[1]));
   for(const n of [...names]){const ref=ofaCraftedMaterials[String(materialIds[n])];if(ref&&nestedConfirmedMakers(n,ref).length)for(const [,raw] of ref[2])names.add(raw);}
   for(const n of names){
@@ -3283,8 +3292,7 @@ function ofaLearnedRecipes(a,c,guid,r,db){
  for(const x of recipeKnowledgeItems()){
   const key=recipeKey(x),entry=ofaRecipeCrosswalk[key]?.[0];if(!entry||ofaProfessionName(entry[0])!==x.prof||![...c.professions,...secondaryProfessions].includes(x.prof))continue;
   const [,spell,skill]=entry;if(intermediateRecipe(x)&&(x.spellId!==spell||x.skill!==skill))continue;if(rec[x.prof]?.[spell]!==true)continue;
-  const old=a.craft.learned[c.id]?.[key];if(old?.status==='not-learned'){conflicts++;continue;}
-  (a.craft.learned[c.id]??={})[key]={status:'known',requirements:old?.requirements===true&&!referenceOnlyRecipe(x)};learned++;
+  (a.craft.learned[c.id]??={})[key]={status:'known',requirements:!referenceOnlyRecipe(x)};learned++;
   const observed=db.recipeLearn?.[x.prof]?.[spell];if(ofaDisputedSkills.includes(x.name)&&observed===skill){conflicts++;}else if(Number.isInteger(skill)&&skill>0&&skill<=MAX_SKILL&&observed===skill){if(a.craft.required[key]===undefined){a.craft.required[key]=skill;required++;}else if(a.craft.required[key]!==skill)conflicts++;}
  }
  return {learned,required,conflicts};
