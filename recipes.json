@@ -10,7 +10,8 @@
       "effect": "+4 Agility",
       "skill": 50,
       "extra": "",
-      "id": 0
+      "id": 0,
+      "icon": "inv_potion_91"
     },
     {
       "group": "Agility",
@@ -21,7 +22,8 @@
       "effect": "+8 Agility",
       "skill": 140,
       "extra": "",
-      "id": 1
+      "id": 1,
+      "icon": "inv_potion_92"
     },
     {
       "group": "Agility",
@@ -32,7 +34,8 @@
       "effect": "+15 Agility",
       "skill": null,
       "extra": "",
-      "id": 2
+      "id": 2,
+      "icon": "inv_potion_93"
     },
     {
       "group": "Agility",
@@ -43,7 +46,8 @@
       "effect": "+25 Agility",
       "skill": null,
       "extra": "",
-      "id": 3
+      "id": 3,
+      "icon": "inv_potion_94"
     },
     {
       "group": "Agility",
@@ -54,7 +58,8 @@
       "effect": "+25 Agility; +2% crit",
       "skill": 280,
       "extra": "Crit bonus does not stack with other 2% crit elixirs.",
-      "id": 4
+      "id": 4,
+      "icon": "inv_potion_32"
     },
     {
       "group": "Strength",
@@ -65,7 +70,8 @@
       "effect": "+4 Strength",
       "skill": null,
       "extra": "",
-      "id": 5
+      "id": 5,
+      "icon": "inv_potion_56"
     },
     {
       "group": "Strength",
@@ -76,7 +82,8 @@
       "effect": "+8 Strength",
       "skill": 150,
       "extra": "",
-      "id": 6
+      "id": 6,
+      "icon": "inv_potion_57"
     },
     {
       "group": "Strength",
@@ -87,7 +94,8 @@
       "effect": "+25 Strength",
       "skill": 245,
       "extra": "",
-      "id": 7
+      "id": 7,
+      "icon": "inv_potion_59"
     },
     {
       "group": "Strength",
@@ -98,7 +106,8 @@
       "effect": "+25 Strength; +2% crit",
       "skill": 300,
       "extra": "One elixir crit bonus only.",
-      "id": 8
+      "id": 8,
+      "icon": "inv_potion_160"
     },
     {
       "group": "Spell damage",
@@ -109,7 +118,8 @@
       "effect": "+5 spell damage",
       "skill": 1,
       "extra": "",
-      "id": 9
+      "id": 9,
+      "icon": "inv_potion_106"
     },
     {
       "group": "Spell damage",
@@ -120,7 +130,8 @@
       "effect": "+15 spell damage",
       "skill": 120,
       "extra": "",
-      "id": 10
+      "id": 10,
+      "icon": "inv_potion_107"
     },
     {
       "group": "Spell damage",
@@ -131,7 +142,8 @@
       "effect": "+20 spell damage",
       "skill": null,
       "extra": "",
-      "id": 11
+      "id": 11,
+      "icon": "inv_potion_30"
     },
     {
       "group": "Spell damage",
@@ -142,7 +154,8 @@
       "effect": "+35 spell damage",
       "skill": 285,
       "extra": "",
-      "id": 12
+      "id": 12,
+      "icon": "inv_potion_109"
     },
     {
       "group": "Healing power",
@@ -153,7 +166,8 @@
       "effect": "+10 healing",
       "skill": 45,
       "extra": "",
-      "id": 13
+      "id": 13,
+      "icon": "trade_alchemy_dpotion_a17"
     },
     {
       "group": "Healing power",
@@ -164,7 +178,8 @@
       "effect": "+20 healing",
       "skill": 95,
       "extra": "",
-      "id": 14
+      "id": 14,
+      "icon": "inv_potion_128"
     },
     {
       "group": "Healing power",
@@ -175,7 +190,8 @@
       "effect": "+30 healing",
       "skill": 145,
       "extra": "",
-      "id": 15
+      "id": 15,
+      "icon": "inv_potion_139"
     },
     {
       "group": "Healing power",
@@ -186,7 +202,8 @@
       "effect": "+40 healing",
       "skill": 195,
       "extra": "",
-      "id": 16
+      "id": 16,
+      "icon": "inv_potion_150"
     },
     {
       "group": "Mana regeneration",
@@ -197,7 +214,8 @@
       "effect": "+3 mana per 5 sec",
       "skill": 25,
       "extra": "",
-      "id": 17
+      "id": 17,
+      "icon": "trade_alchemy_dpotion_a12"
     },
     {
       "group": "Mana regeneration",
@@ -208,7 +226,8 @@
       "effect": "+6 mana per 5 sec",
       "skill": 75,
       "extra": "",
-      "id": 18
+      "id": 18,
+      "icon": "inv_potion_126"
     },
     {
       "group": "Mana regeneration",
@@ -219,7 +238,8 @@
       "effect": "+12 mana per 5 sec",
       "skill": 275,
       "extra": "",
-      "id": 19
+      "id": 19,
+      "icon": "inv_potion_137"
     },
     {
       "group": "Mana regeneration",
@@ -230,7 +250,8 @@
       "effect": "+20 mana per 5 sec",
       "skill": 175,
       "extra": "Merchant’s Favor recipe unlock may be needed.",
-      "id": 20
+      "id": 20,
+      "icon": "inv_potion_168"
     },
     {
       "group": "Health regeneration",
@@ -241,7 +262,8 @@
       "effect": "+6 health per 5 sec",
       "skill": null,
       "extra": "",
-      "id": 21
+      "id": 21,
+      "icon": "inv_potion_79"
     },
     {
       "group": "Health regeneration",
@@ -252,7 +274,8 @@
       "effect": "+12 health per 5 sec",
       "skill": 180,
       "extra": "",
-      "id": 22
+      "id": 22,
+      "icon": "inv_potion_80"
     },
     {
       "group": "Health regeneration",
@@ -263,7 +286,8 @@
       "effect": "+20 health per 5 sec",
       "skill": 290,
       "extra": "",
-      "id": 23
+      "id": 23,
+      "icon": "inv_potion_82"
     },
     {
       "group": "Maximum health",
@@ -274,7 +298,8 @@
       "effect": "+27 maximum health",
       "skill": 50,
       "extra": "",
-      "id": 24
+      "id": 24,
+      "icon": "inv_potion_42"
     },
     {
       "group": "Maximum health",
@@ -285,7 +310,8 @@
       "effect": "+120 maximum health",
       "skill": 175,
       "extra": "",
-      "id": 25
+      "id": 25,
+      "icon": "inv_potion_43"
     },
     {
       "group": "Maximum health",
@@ -296,7 +322,8 @@
       "effect": "+200 maximum health",
       "skill": 150,
       "extra": "",
-      "id": 26
+      "id": 26,
+      "icon": "inv_potion_44"
     },
     {
       "group": "Maximum health",
@@ -307,7 +334,8 @@
       "effect": "+400 maximum health",
       "skill": 200,
       "extra": "",
-      "id": 27
+      "id": 27,
+      "icon": "inv_potion_45"
     },
     {
       "group": "Armor",
@@ -318,7 +346,8 @@
       "effect": "+50 armor",
       "skill": 1,
       "extra": "",
-      "id": 28
+      "id": 28,
+      "icon": "inv_potion_63"
     },
     {
       "group": "Armor",
@@ -329,7 +358,8 @@
       "effect": "+150 armor",
       "skill": null,
       "extra": "",
-      "id": 29
+      "id": 29,
+      "icon": "inv_potion_64"
     },
     {
       "group": "Armor",
@@ -340,7 +370,8 @@
       "effect": "+250 armor",
       "skill": null,
       "extra": "",
-      "id": 30
+      "id": 30,
+      "icon": "inv_potion_65"
     },
     {
       "group": "Armor",
@@ -351,7 +382,8 @@
       "effect": "+450 armor",
       "skill": 265,
       "extra": "",
-      "id": 31
+      "id": 31,
+      "icon": "inv_potion_66"
     },
     {
       "group": "Health + armor",
@@ -362,7 +394,8 @@
       "effect": "+400 health; +500 armor",
       "skill": 250,
       "extra": "Replaces separate armor and health elixirs.",
-      "id": 32
+      "id": 32,
+      "icon": "trade_alchemy_dpotion_a25"
     },
     {
       "group": "Intellect",
@@ -373,7 +406,8 @@
       "effect": "+3 Intellect",
       "skill": 90,
       "extra": "",
-      "id": 33
+      "id": 33,
+      "icon": "inv_potion_06"
     },
     {
       "group": "Intellect",
@@ -384,7 +418,8 @@
       "effect": "+6 Intellect",
       "skill": 95,
       "extra": "",
-      "id": 34
+      "id": 34,
+      "icon": "inv_potion_43"
     },
     {
       "group": "Intellect",
@@ -395,7 +430,8 @@
       "effect": "+25 Intellect",
       "skill": null,
       "extra": "",
-      "id": 35
+      "id": 35,
+      "icon": "inv_potion_10"
     },
     {
       "group": "Spirit",
@@ -406,7 +442,8 @@
       "effect": "+3 Spirit",
       "skill": 15,
       "extra": "",
-      "id": 36
+      "id": 36,
+      "icon": "inv_potion_113"
     },
     {
       "group": "Spirit",
@@ -417,7 +454,8 @@
       "effect": "+6 Spirit",
       "skill": 65,
       "extra": "",
-      "id": 37
+      "id": 37,
+      "icon": "inv_potion_114"
     },
     {
       "group": "Spirit",
@@ -428,7 +466,8 @@
       "effect": "+18 Spirit",
       "skill": 165,
       "extra": "",
-      "id": 38
+      "id": 38,
+      "icon": "inv_potion_116"
     },
     {
       "group": "Fire",
@@ -439,7 +478,8 @@
       "effect": "+10 fire spell damage",
       "skill": 140,
       "extra": "",
-      "id": 39
+      "id": 39,
+      "icon": "inv_potion_55"
     },
     {
       "group": "Frost",
@@ -450,7 +490,8 @@
       "effect": "+15 frost spell damage",
       "skill": 190,
       "extra": "",
-      "id": 40
+      "id": 40,
+      "icon": "inv_potion_76"
     },
     {
       "group": "Shadow",
@@ -461,7 +502,8 @@
       "effect": "+40 shadow spell damage",
       "skill": 250,
       "extra": "",
-      "id": 41
+      "id": 41,
+      "icon": "inv_potion_48"
     },
     {
       "group": "Holy",
@@ -472,7 +514,8 @@
       "effect": "+40 holy spell damage",
       "skill": 250,
       "extra": "",
-      "id": 42
+      "id": 42,
+      "icon": "inv_potion_62"
     },
     {
       "group": "Nature",
@@ -483,7 +526,8 @@
       "effect": "+40 nature spell damage",
       "skill": 285,
       "extra": "",
-      "id": 43
+      "id": 43,
+      "icon": "inv_potion_97"
     },
     {
       "group": "Physical damage",
@@ -494,7 +538,8 @@
       "effect": "+1 physical damage",
       "skill": 1,
       "extra": "",
-      "id": 44
+      "id": 44,
+      "icon": "inv_potion_77"
     },
     {
       "group": "Food: Agility",
@@ -505,7 +550,8 @@
       "effect": "+1 Agility",
       "skill": 25,
       "extra": "",
-      "id": 45
+      "id": 45,
+      "icon": "inv_misc_food_65"
     },
     {
       "group": "Food: Agility",
@@ -516,7 +562,8 @@
       "effect": "+3 Agility",
       "skill": 50,
       "extra": "",
-      "id": 46
+      "id": 46,
+      "icon": "inv_misc_food_65"
     },
     {
       "group": "Food: Agility",
@@ -527,7 +574,8 @@
       "effect": "+3 Agility",
       "skill": 80,
       "extra": "",
-      "id": 47
+      "id": 47,
+      "icon": "inv_misc_food_47"
     },
     {
       "group": "Food: Agility",
@@ -538,7 +586,8 @@
       "effect": "+5 Agility",
       "skill": 100,
       "extra": "",
-      "id": 48
+      "id": 48,
+      "icon": "inv_misc_food_16"
     },
     {
       "group": "Food: Agility",
@@ -549,7 +598,8 @@
       "effect": "+5 Agility",
       "skill": 125,
       "extra": "",
-      "id": 49
+      "id": 49,
+      "icon": "inv_misc_food_47"
     },
     {
       "group": "Food: Agility",
@@ -560,7 +610,8 @@
       "effect": "+10 Agility",
       "skill": 150,
       "extra": "",
-      "id": 50
+      "id": 50,
+      "icon": "inv_misc_food_14"
     },
     {
       "group": "Food: Agility",
@@ -571,7 +622,8 @@
       "effect": "+10 Agility",
       "skill": 150,
       "extra": "",
-      "id": 51
+      "id": 51,
+      "icon": "inv_misc_food_64"
     },
     {
       "group": "Food: Agility",
@@ -582,7 +634,8 @@
       "effect": "+15 Agility",
       "skill": 175,
       "extra": "",
-      "id": 52
+      "id": 52,
+      "icon": "inv_drink_17"
     },
     {
       "group": "Food: Agility",
@@ -593,7 +646,8 @@
       "effect": "+20 Agility",
       "skill": 275,
       "extra": "",
-      "id": 53
+      "id": 53,
+      "icon": "inv_misc_food_meat_cooked_06"
     },
     {
       "group": "Food: Agility",
@@ -604,7 +658,8 @@
       "effect": "+20 Agility",
       "skill": 275,
       "extra": "",
-      "id": 54
+      "id": 54,
+      "icon": "inv_misc_food_49"
     },
     {
       "group": "Food: Strength",
@@ -615,7 +670,8 @@
       "effect": "+1 Strength",
       "skill": 1,
       "extra": "",
-      "id": 55
+      "id": 55,
+      "icon": "inv_misc_food_18"
     },
     {
       "group": "Food: Strength",
@@ -626,7 +682,8 @@
       "effect": "+3 Strength",
       "skill": 50,
       "extra": "",
-      "id": 56
+      "id": 56,
+      "icon": "inv_misc_food_10"
     },
     {
       "group": "Food: Strength",
@@ -637,7 +694,8 @@
       "effect": "+5 Strength",
       "skill": 110,
       "extra": "",
-      "id": 57
+      "id": 57,
+      "icon": "inv_misc_food_16"
     },
     {
       "group": "Food: Strength",
@@ -648,7 +706,8 @@
       "effect": "+10 Strength",
       "skill": 175,
       "extra": "",
-      "id": 58
+      "id": 58,
+      "icon": "inv_misc_food_47"
     },
     {
       "group": "Food: Strength",
@@ -659,7 +718,8 @@
       "effect": "+15 Strength",
       "skill": 225,
       "extra": "",
-      "id": 59
+      "id": 59,
+      "icon": "inv_misc_food_122_steak"
     },
     {
       "group": "Food: Strength",
@@ -670,7 +730,8 @@
       "effect": "+20 Strength",
       "skill": null,
       "extra": "",
-      "id": 60
+      "id": 60,
+      "icon": "inv_misc_food_64"
     },
     {
       "group": "Food: Strength",
@@ -681,7 +742,8 @@
       "effect": "+20 Strength",
       "skill": 275,
       "extra": "",
-      "id": 61
+      "id": 61,
+      "icon": "inv_misc_food_legion_fighterchow"
     },
     {
       "group": "Food: Strength",
@@ -692,7 +754,8 @@
       "effect": "+20 Strength",
       "skill": 275,
       "extra": "",
-      "id": 62
+      "id": 62,
+      "icon": "inv_misc_food_meat_cooked_01"
     },
     {
       "group": "Food: Attack power",
@@ -703,7 +766,8 @@
       "effect": "+2 attack power",
       "skill": 1,
       "extra": "",
-      "id": 63
+      "id": 63,
+      "icon": "inv_misc_fish_07"
     },
     {
       "group": "Food: Attack power",
@@ -714,7 +778,8 @@
       "effect": "+6 attack power",
       "skill": 50,
       "extra": "",
-      "id": 64
+      "id": 64,
+      "icon": "inv_misc_fish_24"
     },
     {
       "group": "Food: Attack power",
@@ -725,7 +790,8 @@
       "effect": "+10 attack power",
       "skill": 50,
       "extra": "",
-      "id": 65
+      "id": 65,
+      "icon": "inv_misc_fish_32"
     },
     {
       "group": "Food: Attack power",
@@ -736,7 +802,8 @@
       "effect": "+20 attack power",
       "skill": 175,
       "extra": "",
-      "id": 66
+      "id": 66,
+      "icon": "inv_misc_fish_02"
     },
     {
       "group": "Food: Attack power",
@@ -747,7 +814,8 @@
       "effect": "+30 attack power",
       "skill": 225,
       "extra": "",
-      "id": 67
+      "id": 67,
+      "icon": "inv_misc_monsterhead_03"
     },
     {
       "group": "Food: Attack power",
@@ -758,7 +826,8 @@
       "effect": "+40 attack power",
       "skill": 250,
       "extra": "",
-      "id": 68
+      "id": 68,
+      "icon": "inv_misc_fish_19"
     },
     {
       "group": "Food: Attack power",
@@ -769,7 +838,8 @@
       "effect": "+40 attack power",
       "skill": 275,
       "extra": "",
-      "id": 69
+      "id": 69,
+      "icon": "inv_misc_food_47"
     },
     {
       "group": "Food: Spell damage",
@@ -780,7 +850,8 @@
       "effect": "+1 spell damage",
       "skill": 50,
       "extra": "",
-      "id": 70
+      "id": 70,
+      "icon": "inv_misc_fish_27"
     },
     {
       "group": "Food: Spell damage",
@@ -791,7 +862,8 @@
       "effect": "+4 spell damage",
       "skill": 80,
       "extra": "",
-      "id": 71
+      "id": 71,
+      "icon": "inv_misc_fish_20"
     },
     {
       "group": "Food: Spell damage",
@@ -802,7 +874,8 @@
       "effect": "+14 spell damage",
       "skill": 200,
       "extra": "",
-      "id": 72
+      "id": 72,
+      "icon": "inv_misc_food_154_fish_77green"
     },
     {
       "group": "Food: Spell damage",
@@ -813,7 +886,8 @@
       "effect": "+7 spell damage",
       "skill": 175,
       "extra": "",
-      "id": 73
+      "id": 73,
+      "icon": "inv_misc_fish_21"
     },
     {
       "group": "Food: Spell damage",
@@ -824,7 +898,8 @@
       "effect": "+22 spell damage",
       "skill": 225,
       "extra": "",
-      "id": 74
+      "id": 74,
+      "icon": "inv_misc_fish_01"
     },
     {
       "group": "Food: Spell damage",
@@ -835,7 +910,8 @@
       "effect": "+22 spell damage",
       "skill": 250,
       "extra": "",
-      "id": 75
+      "id": 75,
+      "icon": "inv_drink_17"
     },
     {
       "group": "Food: Spell damage",
@@ -846,7 +922,8 @@
       "effect": "+28 spell damage",
       "skill": 275,
       "extra": "",
-      "id": 76
+      "id": 76,
+      "icon": "inv_misc_fish_20"
     },
     {
       "group": "Food: Spell damage",
@@ -857,7 +934,8 @@
       "effect": "+28 spell damage",
       "skill": 275,
       "extra": "",
-      "id": 77
+      "id": 77,
+      "icon": "inv_drink_17"
     },
     {
       "group": "Food: Intellect",
@@ -868,7 +946,8 @@
       "effect": "+1 Intellect",
       "skill": 85,
       "extra": "",
-      "id": 78
+      "id": 78,
+      "icon": "inv_misc_birdbeck_02"
     },
     {
       "group": "Food: Intellect",
@@ -879,7 +958,8 @@
       "effect": "+1 Intellect",
       "skill": 25,
       "extra": "",
-      "id": 79
+      "id": 79,
+      "icon": "inv_misc_food_68"
     },
     {
       "group": "Food: Intellect",
@@ -890,7 +970,8 @@
       "effect": "+3 Intellect",
       "skill": 100,
       "extra": "",
-      "id": 80
+      "id": 80,
+      "icon": "inv_misc_bowl_01"
     },
     {
       "group": "Food: Intellect",
@@ -901,7 +982,8 @@
       "effect": "+5 Intellect",
       "skill": 175,
       "extra": "",
-      "id": 81
+      "id": 81,
+      "icon": "inv_misc_food_50"
     },
     {
       "group": "Food: Intellect",
@@ -912,7 +994,8 @@
       "effect": "+10 Intellect",
       "skill": 175,
       "extra": "",
-      "id": 82
+      "id": 82,
+      "icon": "inv_misc_food_18"
     },
     {
       "group": "Food: Intellect",
@@ -923,7 +1006,8 @@
       "effect": "+15 Intellect",
       "skill": 225,
       "extra": "",
-      "id": 83
+      "id": 83,
+      "icon": "inv_misc_food_meat_cooked_07"
     },
     {
       "group": "Food: Intellect",
@@ -934,7 +1018,8 @@
       "effect": "+20 Intellect",
       "skill": 275,
       "extra": "",
-      "id": 84
+      "id": 84,
+      "icon": "inv_misc_food_meat_cooked_05"
     },
     {
       "group": "Food: Intellect",
@@ -945,7 +1030,8 @@
       "effect": "+20 Intellect",
       "skill": 275,
       "extra": "",
-      "id": 85
+      "id": 85,
+      "icon": "inv_misc_food_115_condorsoup"
     },
     {
       "group": "Food: Healing",
@@ -956,7 +1042,8 @@
       "effect": "+2 healing",
       "skill": 25,
       "extra": "",
-      "id": 86
+      "id": 86,
+      "icon": "inv_drink_15"
     },
     {
       "group": "Food: Healing",
@@ -967,7 +1054,8 @@
       "effect": "+7 healing",
       "skill": 100,
       "extra": "",
-      "id": 87
+      "id": 87,
+      "icon": "inv_drink_15"
     },
     {
       "group": "Food: Healing",
@@ -978,7 +1066,8 @@
       "effect": "+11 healing",
       "skill": 125,
       "extra": "",
-      "id": 88
+      "id": 88,
+      "icon": "inv_drink_15"
     },
     {
       "group": "Food: Healing",
@@ -989,7 +1078,8 @@
       "effect": "+22 healing",
       "skill": 180,
       "extra": "",
-      "id": 89
+      "id": 89,
+      "icon": "inv_drink_15"
     },
     {
       "group": "Food: Healing",
@@ -1000,7 +1090,8 @@
       "effect": "+33 healing",
       "skill": 200,
       "extra": "",
-      "id": 90
+      "id": 90,
+      "icon": "inv_drink_15"
     },
     {
       "group": "Food: Healing",
@@ -1011,7 +1102,8 @@
       "effect": "+44 healing",
       "skill": 250,
       "extra": "",
-      "id": 91
+      "id": 91,
+      "icon": "inv_drink_15"
     },
     {
       "group": "Food: Stamina",
@@ -1022,7 +1114,8 @@
       "effect": "+1 Stamina",
       "skill": 1,
       "extra": "",
-      "id": 92
+      "id": 92,
+      "icon": "inv_egg_03"
     },
     {
       "group": "Food: Stamina",
@@ -1033,7 +1126,8 @@
       "effect": "+3 Stamina",
       "skill": 90,
       "extra": "",
-      "id": 93
+      "id": 93,
+      "icon": "inv_misc_bowl_01"
     },
     {
       "group": "Food: Stamina",
@@ -1044,7 +1138,8 @@
       "effect": "+3 Stamina",
       "skill": 90,
       "extra": "",
-      "id": 94
+      "id": 94,
+      "icon": "inv_potion_01"
     },
     {
       "group": "Food: Stamina",
@@ -1055,7 +1150,8 @@
       "effect": "+5 Stamina",
       "skill": 130,
       "extra": "",
-      "id": 95
+      "id": 95,
+      "icon": "inv_egg_04"
     },
     {
       "group": "Food: Stamina",
@@ -1066,7 +1162,8 @@
       "effect": "+10 Stamina",
       "skill": 175,
       "extra": "",
-      "id": 96
+      "id": 96,
+      "icon": "inv_misc_bowl_01"
     },
     {
       "group": "Food: Stamina",
@@ -1077,7 +1174,8 @@
       "effect": "+15 Stamina",
       "skill": null,
       "extra": "",
-      "id": 97
+      "id": 97,
+      "icon": "inv_misc_food_66"
     },
     {
       "group": "Food: Stamina",
@@ -1088,7 +1186,8 @@
       "effect": "+20 Stamina",
       "skill": 275,
       "extra": "",
-      "id": 98
+      "id": 98,
+      "icon": "inv_misc_bowl_01"
     },
     {
       "group": "Food: Stamina",
@@ -1099,7 +1198,8 @@
       "effect": "+20 Stamina",
       "skill": 275,
       "extra": "",
-      "id": 99
+      "id": 99,
+      "icon": "inv_misc_food_cooked_braisedturtle"
     },
     {
       "group": "Food: Stamina",
@@ -1110,7 +1210,8 @@
       "effect": "+25 Stamina",
       "skill": 300,
       "extra": "Luxury choice; not needed for levelling.",
-      "id": 100
+      "id": 100,
+      "icon": "inv_misc_food_65"
     },
     {
       "group": "Food: Spirit",
@@ -1121,7 +1222,8 @@
       "effect": "+1 Spirit",
       "skill": 25,
       "extra": "",
-      "id": 101
+      "id": 101,
+      "icon": "inv_drink_21"
     },
     {
       "group": "Food: Spirit",
@@ -1132,7 +1234,8 @@
       "effect": "+3 Spirit",
       "skill": 100,
       "extra": "",
-      "id": 102
+      "id": 102,
+      "icon": "inv_drink_15_color03"
     },
     {
       "group": "Food: Spirit",
@@ -1143,7 +1246,8 @@
       "effect": "+5 Spirit",
       "skill": 125,
       "extra": "",
-      "id": 103
+      "id": 103,
+      "icon": "inv_drink_21_color01"
     },
     {
       "group": "Food: Spirit",
@@ -1154,7 +1258,8 @@
       "effect": "+10 Spirit",
       "skill": 180,
       "extra": "",
-      "id": 104
+      "id": 104,
+      "icon": "inv_drink_15_color01"
     },
     {
       "group": "Food: Spirit",
@@ -1165,7 +1270,8 @@
       "effect": "+15 Spirit",
       "skill": 200,
       "extra": "",
-      "id": 105
+      "id": 105,
+      "icon": "inv_drink_21_color04"
     },
     {
       "group": "Food: Spirit",
@@ -1176,7 +1282,8 @@
       "effect": "+20 Spirit",
       "skill": 250,
       "extra": "",
-      "id": 106
+      "id": 106,
+      "icon": "inv_drink_15_color04"
     },
     {
       "group": "Food: Crit",
@@ -1187,7 +1294,8 @@
       "effect": "+1% critical strike",
       "skill": 240,
       "extra": "",
-      "id": 107
+      "id": 107,
+      "icon": "inv_misc_fish_13"
     },
     {
       "group": "Food: Crit",
@@ -1198,7 +1306,8 @@
       "effect": "+1% critical strike",
       "skill": 240,
       "extra": "",
-      "id": 108
+      "id": 108,
+      "icon": "inv_misc_fish_03"
     },
     {
       "group": "Sharpening stone",
@@ -1209,7 +1318,8 @@
       "effect": "+2 melee weapon damage",
       "skill": 1,
       "extra": "",
-      "id": 109
+      "id": 109,
+      "icon": "inv_stone_sharpeningstone_01"
     },
     {
       "group": "Sharpening stone",
@@ -1220,7 +1330,8 @@
       "effect": "+3 melee weapon damage",
       "skill": 40,
       "extra": "",
-      "id": 110
+      "id": 110,
+      "icon": "inv_stone_sharpeningstone_02"
     },
     {
       "group": "Sharpening stone",
@@ -1231,7 +1342,8 @@
       "effect": "+4 melee weapon damage",
       "skill": 100,
       "extra": "",
-      "id": 111
+      "id": 111,
+      "icon": "inv_stone_sharpeningstone_03"
     },
     {
       "group": "Sharpening stone",
@@ -1242,7 +1354,8 @@
       "effect": "+6 melee weapon damage",
       "skill": 175,
       "extra": "",
-      "id": 112
+      "id": 112,
+      "icon": "inv_stone_sharpeningstone_04"
     },
     {
       "group": "Sharpening stone",
@@ -1253,7 +1366,8 @@
       "effect": "+8 melee weapon damage",
       "skill": 225,
       "extra": "",
-      "id": 113
+      "id": 113,
+      "icon": "inv_stone_sharpeningstone_05"
     },
     {
       "group": "Sharpening stone",
@@ -1264,7 +1378,8 @@
       "effect": "+2% melee weapon crit",
       "skill": 300,
       "extra": "Raid luxury; compare dense stones.",
-      "id": 114
+      "id": 114,
+      "icon": "inv_stone_02"
     },
     {
       "group": "Weightstone",
@@ -1275,7 +1390,8 @@
       "effect": "+2 blunt weapon damage",
       "skill": 1,
       "extra": "",
-      "id": 115
+      "id": 115,
+      "icon": "inv_stone_weightstone_01"
     },
     {
       "group": "Weightstone",
@@ -1286,7 +1402,8 @@
       "effect": "+3 blunt weapon damage",
       "skill": 40,
       "extra": "",
-      "id": 116
+      "id": 116,
+      "icon": "inv_stone_weightstone_02"
     },
     {
       "group": "Weightstone",
@@ -1297,7 +1414,8 @@
       "effect": "+4 blunt weapon damage",
       "skill": 100,
       "extra": "",
-      "id": 117
+      "id": 117,
+      "icon": "inv_stone_weightstone_03"
     },
     {
       "group": "Weightstone",
@@ -1308,7 +1426,8 @@
       "effect": "+6 blunt weapon damage",
       "skill": 175,
       "extra": "",
-      "id": 118
+      "id": 118,
+      "icon": "inv_stone_weightstone_04"
     },
     {
       "group": "Weightstone",
@@ -1319,7 +1438,8 @@
       "effect": "+8 blunt weapon damage",
       "skill": 225,
       "extra": "",
-      "id": 119
+      "id": 119,
+      "icon": "inv_stone_weightstone_05"
     },
     {
       "group": "Wizard oil",
@@ -1330,7 +1450,8 @@
       "effect": "+8 spell damage and healing",
       "skill": 5,
       "extra": "",
-      "id": 120
+      "id": 120,
+      "icon": "inv_poison_mindnumbing"
     },
     {
       "group": "Wizard oil",
@@ -1341,7 +1462,8 @@
       "effect": "+24 spell damage and healing",
       "skill": 275,
       "extra": "",
-      "id": 121
+      "id": 121,
+      "icon": "inv_potion_104"
     },
     {
       "group": "Wizard oil",
@@ -1352,7 +1474,8 @@
       "effect": "+36 spell damage and healing; +1% spell crit",
       "skill": 300,
       "extra": "",
-      "id": 122
+      "id": 122,
+      "icon": "inv_potion_105"
     },
     {
       "group": "Mana oil",
@@ -1363,7 +1486,8 @@
       "effect": "+5 mana per 5 sec; +10 healing",
       "skill": 150,
       "extra": "",
-      "id": 123
+      "id": 123,
+      "icon": "inv_potion_98"
     },
     {
       "group": "Mana oil",
@@ -1374,7 +1498,8 @@
       "effect": "+15 mana per 5 sec; +30 healing",
       "skill": 300,
       "extra": "",
-      "id": 124
+      "id": 124,
+      "icon": "inv_potion_100"
     },
     {
       "group": "Proc oil",
@@ -1385,7 +1510,8 @@
       "effect": "15% melee hit chance to cast Shadowbolt",
       "skill": 165,
       "extra": "Batch of 2: 4 Fadeleaf, 4 Grave Moss, 1 Leaded Vial; recipe vendors include Duskwood and Desolace.",
-      "id": 125
+      "id": 125,
+      "icon": "inv_potion_23"
     },
     {
       "group": "Healing potion",
@@ -1396,7 +1522,8 @@
       "effect": "88–113 health",
       "skill": 1,
       "extra": "",
-      "id": 126
+      "id": 126,
+      "icon": "inv_potion_49"
     },
     {
       "group": "Healing potion",
@@ -1407,7 +1534,8 @@
       "effect": "175–225 health",
       "skill": 55,
       "extra": "",
-      "id": 127
+      "id": 127,
+      "icon": "inv_potion_50"
     },
     {
       "group": "Healing potion",
@@ -1418,7 +1546,8 @@
       "effect": "350–450 health",
       "skill": 110,
       "extra": "",
-      "id": 128
+      "id": 128,
+      "icon": "inv_potion_51"
     },
     {
       "group": "Healing potion",
@@ -1429,7 +1558,8 @@
       "effect": "569–731 health",
       "skill": 155,
       "extra": "",
-      "id": 129
+      "id": 129,
+      "icon": "inv_potion_52"
     },
     {
       "group": "Healing potion",
@@ -1440,7 +1570,8 @@
       "effect": "875–1125 health",
       "skill": 215,
       "extra": "",
-      "id": 130
+      "id": 130,
+      "icon": "inv_potion_53"
     },
     {
       "group": "Healing potion",
@@ -1451,7 +1582,8 @@
       "effect": "1313–2188 health",
       "skill": 275,
       "extra": "",
-      "id": 131
+      "id": 131,
+      "icon": "inv_potion_54"
     },
     {
       "group": "Mana potion",
@@ -1462,7 +1594,8 @@
       "effect": "140–180 mana",
       "skill": 25,
       "extra": "Shared two-minute potion cooldown. Learned from an Alchemy trainer.",
-      "id": 132
+      "id": 132,
+      "icon": "inv_potion_70"
     },
     {
       "group": "Mana potion",
@@ -1473,7 +1606,8 @@
       "effect": "280–360 mana",
       "skill": 120,
       "extra": "Shared two-minute potion cooldown. Learned from an Alchemy trainer.",
-      "id": 133
+      "id": 133,
+      "icon": "inv_potion_71"
     },
     {
       "group": "Mana potion",
@@ -1484,7 +1618,8 @@
       "effect": "455–585 mana",
       "skill": 160,
       "extra": "Shared two-minute potion cooldown. Learned from an Alchemy trainer.",
-      "id": 134
+      "id": 134,
+      "icon": "inv_potion_72"
     },
     {
       "group": "Mana potion",
@@ -1495,7 +1630,8 @@
       "effect": "700–900 mana",
       "skill": 205,
       "extra": "Shared two-minute potion cooldown. Learned from an Alchemy trainer.",
-      "id": 135
+      "id": 135,
+      "icon": "inv_potion_73"
     },
     {
       "group": "Mana potion",
@@ -1506,7 +1642,8 @@
       "effect": "900–1500 mana",
       "skill": 260,
       "extra": "Shared two-minute potion cooldown. Requires a teaching recipe.",
-      "id": 136
+      "id": 136,
+      "icon": "inv_potion_74"
     },
     {
       "group": "Mana potion",
@@ -1517,7 +1654,8 @@
       "effect": "1350–2250 mana",
       "skill": 295,
       "extra": "Shared two-minute potion cooldown. Requires a teaching recipe.",
-      "id": 137
+      "id": 137,
+      "icon": "inv_potion_76"
     },
     {
       "group": "Frenzy potion",
@@ -1528,7 +1666,8 @@
       "effect": "+12 attack power",
       "skill": 40,
       "extra": "",
-      "id": 138
+      "id": 138,
+      "icon": "trade_alchemy_dpotion_d12"
     },
     {
       "group": "Frenzy potion",
@@ -1539,7 +1678,8 @@
       "effect": "+18 attack power",
       "skill": 90,
       "extra": "",
-      "id": 139
+      "id": 139,
+      "icon": "inv_misc_potionsetf"
     },
     {
       "group": "Frenzy potion",
@@ -1550,7 +1690,8 @@
       "effect": "+28 attack power",
       "skill": 140,
       "extra": "",
-      "id": 140
+      "id": 140,
+      "icon": "inv_potiond_3"
     },
     {
       "group": "Frenzy potion",
@@ -1561,7 +1702,8 @@
       "effect": "+40 attack power",
       "skill": 190,
       "extra": "",
-      "id": 141
+      "id": 141,
+      "icon": "inv_potionf_1"
     },
     {
       "group": "Frenzy potion",
@@ -1572,7 +1714,8 @@
       "effect": "+56 attack power",
       "skill": 240,
       "extra": "",
-      "id": 142
+      "id": 142,
+      "icon": "inv_misc_potiona6"
     },
     {
       "group": "Frenzy potion",
@@ -1583,7 +1726,8 @@
       "effect": "+80 attack power",
       "skill": 290,
       "extra": "",
-      "id": 143
+      "id": 143,
+      "icon": "inv_potione_6"
     },
     {
       "group": "Spellblasting potion",
@@ -1594,7 +1738,8 @@
       "effect": "+7 spell damage",
       "skill": 35,
       "extra": "",
-      "id": 144
+      "id": 144,
+      "icon": "trade_alchemy_dpotion_d14"
     },
     {
       "group": "Spellblasting potion",
@@ -1605,7 +1750,8 @@
       "effect": "+11 spell damage",
       "skill": 85,
       "extra": "",
-      "id": 145
+      "id": 145,
+      "icon": "inv_misc_potionsetc"
     },
     {
       "group": "Spellblasting potion",
@@ -1616,7 +1762,8 @@
       "effect": "+16 spell damage",
       "skill": 135,
       "extra": "",
-      "id": 146
+      "id": 146,
+      "icon": "inv_potiond_2"
     },
     {
       "group": "Spellblasting potion",
@@ -1627,7 +1774,8 @@
       "effect": "+23 spell damage",
       "skill": 185,
       "extra": "",
-      "id": 147
+      "id": 147,
+      "icon": "inv_potionf_4"
     },
     {
       "group": "Spellblasting potion",
@@ -1638,7 +1786,8 @@
       "effect": "+33 spell damage",
       "skill": 235,
       "extra": "",
-      "id": 148
+      "id": 148,
+      "icon": "inv_misc_potiona2"
     },
     {
       "group": "Spellblasting potion",
@@ -1649,7 +1798,8 @@
       "effect": "+47 spell damage",
       "skill": 285,
       "extra": "",
-      "id": 149
+      "id": 149,
+      "icon": "inv_potione_4"
     },
     {
       "group": "Mender potion",
@@ -1660,7 +1810,8 @@
       "effect": "+13 healing",
       "skill": 30,
       "extra": "",
-      "id": 150
+      "id": 150,
+      "icon": "trade_alchemy_dpotion_d13"
     },
     {
       "group": "Mender potion",
@@ -1671,7 +1822,8 @@
       "effect": "+20 healing",
       "skill": 80,
       "extra": "",
-      "id": 151
+      "id": 151,
+      "icon": "inv_misc_potionsete"
     },
     {
       "group": "Mender potion",
@@ -1682,7 +1834,8 @@
       "effect": "+31 healing",
       "skill": 130,
       "extra": "",
-      "id": 152
+      "id": 152,
+      "icon": "inv_potiond_6"
     },
     {
       "group": "Mender potion",
@@ -1693,7 +1846,8 @@
       "effect": "+44 healing",
       "skill": 180,
       "extra": "",
-      "id": 153
+      "id": 153,
+      "icon": "inv_potionf_3"
     },
     {
       "group": "Mender potion",
@@ -1704,7 +1858,8 @@
       "effect": "+62 healing",
       "skill": 230,
       "extra": "",
-      "id": 154
+      "id": 154,
+      "icon": "inv_misc_potiona3"
     },
     {
       "group": "Mender potion",
@@ -1715,7 +1870,8 @@
       "effect": "+88 healing",
       "skill": 280,
       "extra": "",
-      "id": 155
+      "id": 155,
+      "icon": "inv_potione_2"
     },
     {
       "group": "Rage potion",
@@ -1726,7 +1882,8 @@
       "effect": "20–40 rage",
       "skill": 60,
       "extra": "",
-      "id": 156
+      "id": 156,
+      "icon": "inv_potion_24"
     },
     {
       "group": "Rage potion",
@@ -1737,7 +1894,8 @@
       "effect": "30–60 rage",
       "skill": 175,
       "extra": "",
-      "id": 157
+      "id": 157,
+      "icon": "inv_potion_21"
     },
     {
       "group": "Rage burst",
@@ -1748,7 +1906,8 @@
       "effect": "60 rage; +60 Strength for 20 sec",
       "skill": 255,
       "extra": "",
-      "id": 158
+      "id": 158,
+      "icon": "inv_potion_41"
     },
     {
       "group": "Utility potion",
@@ -1759,7 +1918,8 @@
       "effect": "Double swim speed for 20 sec",
       "skill": 100,
       "extra": "Listed two-minute item cooldown.",
-      "id": 159
+      "id": 159,
+      "icon": "inv_potion_13"
     },
     {
       "group": "Utility potion",
@@ -1770,7 +1930,8 @@
       "effect": "Remove up to four poisons (up to level 60)",
       "skill": 120,
       "extra": "Listed three-second item cooldown; shared cooldown behavior unverified.",
-      "id": 160
+      "id": 160,
+      "icon": "inv_potion_12"
     },
     {
       "group": "Utility potion",
@@ -1781,7 +1942,8 @@
       "effect": "Prevent stuns and movement impairments for 30 sec",
       "skill": 150,
       "extra": "Does not remove existing effects. Listed two-minute item cooldown.",
-      "id": 161
+      "id": 161,
+      "icon": "inv_potion_04"
     },
     {
       "group": "Utility potion",
@@ -1792,7 +1954,8 @@
       "effect": "15 sec lesser invisibility",
       "skill": null,
       "extra": "Listed ten-minute item cooldown; shared cooldown behavior unverified.",
-      "id": 162
+      "id": 162,
+      "icon": "inv_potion_18"
     },
     {
       "group": "Utility potion",
@@ -1803,7 +1966,8 @@
       "effect": "Listed cleansing effect; availability disputed",
       "skill": 225,
       "extra": "Former quest now teaches Greater Mender’s Potion. Reference only; verify actual availability.",
-      "id": 163
+      "id": 163,
+      "icon": "inv_potion_01"
     },
     {
       "group": "Protection potion",
@@ -1814,7 +1978,8 @@
       "effect": "300–500 holy absorbed",
       "skill": 100,
       "extra": "Total absorption of the named school, not per hit or a resistance stat. Listed up to two minutes; ends if depleted. Listed two-minute item cooldown; check live duration and shared cooldown.",
-      "id": 164
+      "id": 164,
+      "icon": "inv_potion_09"
     },
     {
       "group": "Protection potion",
@@ -1825,7 +1990,8 @@
       "effect": "675–1125 shadow absorbed",
       "skill": 135,
       "extra": "Total absorption of the named school, not per hit or a resistance stat. Listed up to two minutes; ends if depleted. Listed two-minute item cooldown; check live duration and shared cooldown.",
-      "id": 165
+      "id": 165,
+      "icon": "inv_potion_44"
     },
     {
       "group": "Protection potion",
@@ -1836,7 +2002,8 @@
       "effect": "975–1625 fire absorbed",
       "skill": 165,
       "extra": "Total absorption of the named school, not per hit or a resistance stat. Listed up to two minutes; ends if depleted. Listed two-minute item cooldown; check live duration and shared cooldown.",
-      "id": 166
+      "id": 166,
+      "icon": "inv_potion_16"
     },
     {
       "group": "Protection potion",
@@ -1847,7 +2014,8 @@
       "effect": "1350–2250 frost absorbed",
       "skill": 190,
       "extra": "Total absorption of the named school, not per hit or a resistance stat. Listed up to two minutes; ends if depleted. Listed two-minute item cooldown; check live duration and shared cooldown.",
-      "id": 167
+      "id": 167,
+      "icon": "inv_potion_13"
     },
     {
       "group": "Protection potion",
@@ -1858,7 +2026,8 @@
       "effect": "1350–2250 nature absorbed",
       "skill": 190,
       "extra": "Total absorption of the named school, not per hit or a resistance stat. Listed up to two minutes; ends if depleted. Listed two-minute item cooldown; check live duration and shared cooldown.",
-      "id": 168
+      "id": 168,
+      "icon": "inv_potion_06"
     },
     {
       "group": "Armor potion",
@@ -1869,7 +2038,8 @@
       "effect": "+1000 armor",
       "skill": 215,
       "extra": "",
-      "id": 169
+      "id": 169,
+      "icon": "inv_potion_67"
     },
     {
       "group": "Extra food",
@@ -1880,7 +2050,8 @@
       "effect": "Chance of fire damage on melee hits",
       "skill": null,
       "extra": "Stacks with Well Fed. Reported December 22 change: no spell-power scaling.",
-      "id": 170
+      "id": 170,
+      "icon": "inv_drink_17"
     },
     {
       "group": "Flask: tank",
@@ -1891,7 +2062,8 @@
       "effect": "+1200 maximum health",
       "skill": 300,
       "extra": "",
-      "id": 171
+      "id": 171,
+      "icon": "inv_potion_62"
     },
     {
       "group": "Flask: caster",
@@ -1902,7 +2074,8 @@
       "effect": "+150 spell damage",
       "skill": 300,
       "extra": "",
-      "id": 172
+      "id": 172,
+      "icon": "inv_potion_41"
     },
     {
       "group": "Flask: mana",
@@ -1913,7 +2086,8 @@
       "effect": "+2000 maximum mana",
       "skill": 300,
       "extra": "",
-      "id": 173
+      "id": 173,
+      "icon": "inv_potion_97"
     },
     {
       "group": "Flask: natural",
@@ -1924,7 +2098,8 @@
       "effect": "+30 Stamina; zone-only +2% hit",
       "skill": 300,
       "extra": "",
-      "id": 174
+      "id": 174,
+      "icon": "inv_potionc_5"
     },
     {
       "group": "Flask: natural",
@@ -1935,7 +2110,8 @@
       "effect": "+30 Stamina; zone-only +2% crit",
       "skill": 300,
       "extra": "",
-      "id": 175
+      "id": 175,
+      "icon": "inv_potionc_1"
     },
     {
       "group": "Flask: natural",
@@ -1946,7 +2122,8 @@
       "effect": "+30 Stamina; zone-only 2% less dodge/parry",
       "skill": 300,
       "extra": "",
-      "id": 176
+      "id": 176,
+      "icon": "inv_potionc_3"
     },
     {
       "group": "Flask: natural",
@@ -1957,7 +2134,8 @@
       "effect": "+30 Stamina; zone-only +2% haste",
       "skill": 300,
       "extra": "",
-      "id": 177
+      "id": 177,
+      "icon": "inv_potionc_4"
     },
     {
       "group": "Scroll: Agility",
@@ -1968,7 +2146,8 @@
       "effect": "+5 Agility",
       "skill": null,
       "extra": "Use loot first; check overlap with class buffs.",
-      "id": 178
+      "id": 178,
+      "icon": "inv_scroll_02"
     },
     {
       "group": "Scroll: Agility",
@@ -1979,7 +2158,8 @@
       "effect": "+9 Agility",
       "skill": null,
       "extra": "Use loot first; check overlap with class buffs.",
-      "id": 179
+      "id": 179,
+      "icon": "inv_scroll_02"
     },
     {
       "group": "Scroll: Agility",
@@ -1990,7 +2170,8 @@
       "effect": "+13 Agility",
       "skill": null,
       "extra": "Use loot first; check overlap with class buffs.",
-      "id": 180
+      "id": 180,
+      "icon": "inv_scroll_02"
     },
     {
       "group": "Scroll: Agility",
@@ -2001,7 +2182,8 @@
       "effect": "+17 Agility",
       "skill": null,
       "extra": "Use loot first; check overlap with class buffs.",
-      "id": 181
+      "id": 181,
+      "icon": "inv_scroll_02"
     },
     {
       "group": "Scroll: Strength",
@@ -2012,7 +2194,8 @@
       "effect": "+5 Strength",
       "skill": null,
       "extra": "Use loot first; check overlap with class buffs.",
-      "id": 182
+      "id": 182,
+      "icon": "inv_scroll_02"
     },
     {
       "group": "Scroll: Strength",
@@ -2023,7 +2206,8 @@
       "effect": "+9 Strength",
       "skill": null,
       "extra": "Use loot first; check overlap with class buffs.",
-      "id": 183
+      "id": 183,
+      "icon": "inv_scroll_02"
     },
     {
       "group": "Scroll: Strength",
@@ -2034,7 +2218,8 @@
       "effect": "+13 Strength",
       "skill": null,
       "extra": "Use loot first; check overlap with class buffs.",
-      "id": 184
+      "id": 184,
+      "icon": "inv_scroll_02"
     },
     {
       "group": "Scroll: Strength",
@@ -2045,7 +2230,8 @@
       "effect": "+17 Strength",
       "skill": null,
       "extra": "Use loot first; check overlap with class buffs.",
-      "id": 185
+      "id": 185,
+      "icon": "inv_scroll_02"
     },
     {
       "group": "Scroll: Intellect",
@@ -2056,7 +2242,8 @@
       "effect": "+4 Intellect",
       "skill": null,
       "extra": "Use loot first; check overlap with class buffs.",
-      "id": 186
+      "id": 186,
+      "icon": "inv_scroll_01"
     },
     {
       "group": "Scroll: Intellect",
@@ -2067,7 +2254,8 @@
       "effect": "+8 Intellect",
       "skill": null,
       "extra": "Use loot first; check overlap with class buffs.",
-      "id": 187
+      "id": 187,
+      "icon": "inv_scroll_01"
     },
     {
       "group": "Scroll: Intellect",
@@ -2078,7 +2266,8 @@
       "effect": "+12 Intellect",
       "skill": null,
       "extra": "Use loot first; check overlap with class buffs.",
-      "id": 188
+      "id": 188,
+      "icon": "inv_scroll_01"
     },
     {
       "group": "Scroll: Intellect",
@@ -2089,7 +2278,8 @@
       "effect": "+16 Intellect",
       "skill": null,
       "extra": "Use loot first; check overlap with class buffs.",
-      "id": 189
+      "id": 189,
+      "icon": "inv_scroll_01"
     },
     {
       "group": "Scroll: Stamina",
@@ -2100,7 +2290,8 @@
       "effect": "+4 Stamina",
       "skill": null,
       "extra": "Use loot first; check overlap with class buffs.",
-      "id": 190
+      "id": 190,
+      "icon": "inv_scroll_07"
     },
     {
       "group": "Scroll: Stamina",
@@ -2111,7 +2302,8 @@
       "effect": "+8 Stamina",
       "skill": null,
       "extra": "Use loot first; check overlap with class buffs.",
-      "id": 191
+      "id": 191,
+      "icon": "inv_scroll_07"
     },
     {
       "group": "Scroll: Stamina",
@@ -2122,7 +2314,8 @@
       "effect": "+12 Stamina",
       "skill": null,
       "extra": "Use loot first; check overlap with class buffs.",
-      "id": 192
+      "id": 192,
+      "icon": "inv_scroll_07"
     },
     {
       "group": "Scroll: Stamina",
@@ -2133,7 +2326,8 @@
       "effect": "+16 Stamina",
       "skill": null,
       "extra": "Use loot first; check overlap with class buffs.",
-      "id": 193
+      "id": 193,
+      "icon": "inv_scroll_07"
     },
     {
       "group": "Food: Intellect",
@@ -2144,7 +2338,8 @@
       "effect": "+1 Intellect",
       "skill": 1,
       "extra": "",
-      "id": 194
+      "id": 194,
+      "icon": "inv_misc_food_46"
     },
     {
       "group": "Food: Stamina",
@@ -2155,7 +2350,8 @@
       "effect": "+1 Stamina",
       "skill": 10,
       "extra": "",
-      "id": 195
+      "id": 195,
+      "icon": "inv_misc_food_68"
     },
     {
       "group": "Food: Stamina",
@@ -2166,7 +2362,8 @@
       "effect": "+5 Stamina",
       "skill": 110,
       "extra": "",
-      "id": 196
+      "id": 196,
+      "icon": "inv_misc_food_10"
     },
     {
       "group": "Greater protection potion",
@@ -2177,7 +2374,8 @@
       "effect": "1950–3250 arcane damage absorbed",
       "skill": 290,
       "extra": "Total absorption of the named school, not per hit or a resistance stat. Listed up to two minutes; ends if depleted. Listed two-minute item cooldown; check live duration and shared cooldown.",
-      "id": 197
+      "id": 197,
+      "icon": "inv_potion_83"
     },
     {
       "group": "Greater protection potion",
@@ -2188,7 +2386,8 @@
       "effect": "1950–3250 fire damage absorbed",
       "skill": 290,
       "extra": "Total absorption of the named school, not per hit or a resistance stat. Listed up to two minutes; ends if depleted. Listed two-minute item cooldown; check live duration and shared cooldown.",
-      "id": 198
+      "id": 198,
+      "icon": "inv_potion_24"
     },
     {
       "group": "Greater protection potion",
@@ -2199,7 +2398,8 @@
       "effect": "1950–3250 frost damage absorbed",
       "skill": 290,
       "extra": "Total absorption of the named school, not per hit or a resistance stat. Listed up to two minutes; ends if depleted. Listed two-minute item cooldown; check live duration and shared cooldown.",
-      "id": 199
+      "id": 199,
+      "icon": "inv_potion_20"
     },
     {
       "group": "Greater protection potion",
@@ -2210,7 +2410,8 @@
       "effect": "1950–3250 nature damage absorbed",
       "skill": 290,
       "extra": "Total absorption of the named school, not per hit or a resistance stat. Listed up to two minutes; ends if depleted. Listed two-minute item cooldown; check live duration and shared cooldown.",
-      "id": 200
+      "id": 200,
+      "icon": "inv_potion_22"
     },
     {
       "group": "Greater protection potion",
@@ -2221,7 +2422,8 @@
       "effect": "1950–3250 shadow damage absorbed",
       "skill": 290,
       "extra": "Total absorption of the named school, not per hit or a resistance stat. Listed up to two minutes; ends if depleted. Listed two-minute item cooldown; check live duration and shared cooldown.",
-      "id": 201
+      "id": 201,
+      "icon": "inv_potion_23"
     },
     {
       "group": "Wizard oil",
@@ -2232,7 +2434,8 @@
       "effect": "+16 spell damage and healing",
       "skill": 200,
       "extra": "Five charges per bottle; requires a learned formula and Runed Golden Rod.",
-      "id": 202
+      "id": 202,
+      "icon": "inv_potion_103"
     },
     {
       "group": "Mana oil",
@@ -2243,7 +2446,8 @@
       "effect": "+10 mana per 5 sec; +20 healing",
       "skill": 250,
       "extra": "Five charges per bottle; requires a learned formula and Runed Truesilver Rod.",
-      "id": 203
+      "id": 203,
+      "icon": "inv_potion_99"
     },
     {
       "group": "Armor potion",
@@ -2254,7 +2458,8 @@
       "effect": "+2000 armor",
       "skill": 280,
       "extra": "Shared two-minute potion cooldown; physical encounters only.",
-      "id": 204
+      "id": 204,
+      "icon": "inv_potion_69"
     },
     {
       "group": "Strength + Stamina",
@@ -2265,7 +2470,8 @@
       "effect": "+18 Strength; +18 Stamina",
       "skill": 275,
       "extra": "Alternative to a Strength elixir; check Stamina and Strength overlap before buying. Availability and stacking need live confirmation.",
-      "id": 205
+      "id": 205,
+      "icon": "inv_potion_40"
     },
     {
       "group": "Flask: resistance",
@@ -2276,7 +2482,8 @@
       "effect": "+25 all magic resistances",
       "skill": 300,
       "extra": "Situational alternative flask; persists through death. One flask only. Check encounter requirements.",
-      "id": 206
+      "id": 206,
+      "icon": "inv_potion_48"
     },
     {
       "group": "Attack power elixir",
@@ -2287,7 +2494,8 @@
       "effect": "+35 melee attack power; increased size",
       "skill": 250,
       "extra": "Same buff as Winterfall Firewater; choose only one. One-minute item cooldown.",
-      "id": 207
+      "id": 207,
+      "icon": "inv_potion_92"
     },
     {
       "group": "Attack power elixir",
@@ -2298,7 +2506,8 @@
       "effect": "+35 melee attack power; increased size",
       "skill": null,
       "extra": "Dropped by Winterfall creatures. Same buff as Distilled Firewater; choose only one. One-minute item cooldown.",
-      "id": 208
+      "id": 208,
+      "icon": "inv_potion_92"
     },
     {
       "group": "Proc oil",
@@ -2309,7 +2518,8 @@
       "effect": "10% chance to cast Frostbolt on melee hit",
       "skill": 200,
       "extra": "Manual coating alternative. Recipe reports 4 Khadgar’s Whisker, 2 Wintersbite and 1 Leaded Vial; yield conflicts (listed 2, player reports 1–2). Fixed-yield crafting and automatic allocation withheld; see scenario estimate. Listed Fermenter requirement; verify access.",
-      "id": 209
+      "id": 209,
+      "icon": "inv_potion_20"
     },
     {
       "group": "Agility + Intellect",
@@ -2320,7 +2530,8 @@
       "effect": "+25 Agility; +25 Intellect",
       "skill": 275,
       "extra": "Manual alternative only; check overlapping Agility and Intellect.",
-      "id": 210
+      "id": 210,
+      "icon": "inv_potion_166"
     },
     {
       "group": "Strength + Agility",
@@ -2331,7 +2542,8 @@
       "effect": "+18 Strength; +18 Agility",
       "skill": 275,
       "extra": "Manual alternative only; check overlapping Strength and Agility.",
-      "id": 211
+      "id": 211,
+      "icon": "inv_potion_161"
     },
     {
       "group": "Intellect + crit",
@@ -2342,7 +2554,8 @@
       "effect": "+25 Intellect; +2% crit",
       "skill": 280,
       "extra": "Manual alternative only; check Intellect and crit overlap.",
-      "id": 212
+      "id": 212,
+      "icon": "inv_potion_164"
     },
     {
       "group": "Spirit + crit",
@@ -2353,7 +2566,8 @@
       "effect": "+25 Spirit; +2% crit",
       "skill": 275,
       "extra": "Manual alternative only. Same listed effects as Elixir of the Whale; choose one.",
-      "id": 213
+      "id": 213,
+      "icon": "inv_potion_165"
     },
     {
       "group": "Spirit + crit",
@@ -2364,7 +2578,8 @@
       "effect": "+25 Spirit; +2% crit",
       "skill": 275,
       "extra": "Manual alternative only. Same listed effects as Elixir of Sages; choose one.",
-      "id": 214
+      "id": 214,
+      "icon": "inv_potion_163"
     },
     {
       "group": "Health + mana regeneration",
@@ -2375,7 +2590,8 @@
       "effect": "+9 health and +10 mana per 5 sec",
       "skill": 285,
       "extra": "Manual mana regeneration alternative; check overlaps with Troll’s Blood and Mageblood before buying.",
-      "id": 215
+      "id": 215,
+      "icon": "trade_alchemy_dpotion_a22"
     },
     {
       "group": "Shadow resistance utility",
@@ -2386,7 +2602,8 @@
       "effect": "+10 Shadow resistance; 30% chance on being struck to inflict disease increasing damage taken by 8 for 3 min.",
       "skill": 240,
       "extra": "Check actual recipe access and overlapping buffs.",
-      "id": 216
+      "id": 216,
+      "icon": "inv_potion_28"
     },
     {
       "group": "Intellect + Spirit",
@@ -2397,7 +2614,8 @@
       "effect": "+18 Intellect; +18 Spirit",
       "skill": 270,
       "extra": "Check actual recipe access and overlapping buffs.",
-      "id": 217
+      "id": 217,
+      "icon": "inv_potion_29"
     },
     {
       "group": "Cleansing reference",
@@ -2408,7 +2626,8 @@
       "effect": "Cures diseases and poisons up to effect level 35",
       "skill": null,
       "extra": "Kurzen creature drop reported; catalogue only. Forever datasets list two-minute item cooldown; live and shared cooldowns unverified.",
-      "id": 218
+      "id": 218,
+      "icon": "inv_potion_12"
     },
     {
       "group": "Situational utility",
@@ -2419,7 +2638,8 @@
       "effect": "+50% run speed",
       "skill": 60,
       "extra": "Listed two-minute item cooldown; situational movement, not a standing buff.",
-      "id": 219
+      "id": 219,
+      "icon": "inv_potion_95"
     },
     {
       "group": "Situational utility",
@@ -2430,7 +2650,8 @@
       "effect": "18 sec invisibility",
       "skill": 235,
       "extra": "Listed ten-minute item cooldown; verify actual stealth and shared cooldown behavior.",
-      "id": 220
+      "id": 220,
+      "icon": "inv_potion_25"
     },
     {
       "group": "Situational utility",
@@ -2441,7 +2662,8 @@
       "effect": "+50 all magic resistances",
       "skill": 210,
       "extra": "Listed two-minute item cooldown; resistance, not damage absorption. Stacking unverified.",
-      "id": 221
+      "id": 221,
+      "icon": "inv_potion_120"
     },
     {
       "group": "Risky healing potion",
@@ -2452,7 +2674,8 @@
       "effect": "188–212 instant health; 75% returned as delayed damage",
       "skill": 50,
       "extra": "Listed poison (6 sec) or disease (12 sec), two-minute item cooldown. Do not assume cleansing prevents damage or use as routine healing. Manual alternative only; verify current tooltip and damage.",
-      "id": 222
+      "id": 222,
+      "icon": "inv_potion_35"
     },
     {
       "group": "Risky healing potion",
@@ -2463,7 +2686,8 @@
       "effect": "375–425 instant health; 75% returned as delayed damage",
       "skill": 55,
       "extra": "Listed poison (6 sec) or disease (12 sec), two-minute item cooldown. Do not assume cleansing prevents damage or use as routine healing. Manual alternative only; verify current tooltip and damage.",
-      "id": 223
+      "id": 223,
+      "icon": "inv_potion_36"
     },
     {
       "group": "Risky healing potion",
@@ -2474,7 +2698,8 @@
       "effect": "750–850 instant health; 75% returned as delayed damage",
       "skill": 110,
       "extra": "Listed poison (6 sec) or disease (12 sec), two-minute item cooldown. Do not assume cleansing prevents damage or use as routine healing. Manual alternative only; verify current tooltip and damage.",
-      "id": 224
+      "id": 224,
+      "icon": "inv_potion_37"
     },
     {
       "group": "Risky healing potion",
@@ -2485,7 +2710,8 @@
       "effect": "1219–1381 instant health; 75% returned as delayed damage",
       "skill": 155,
       "extra": "Listed poison (6 sec) or disease (12 sec), two-minute item cooldown. Do not assume cleansing prevents damage or use as routine healing. Manual alternative only; verify current tooltip and damage.",
-      "id": 225
+      "id": 225,
+      "icon": "inv_potion_38"
     },
     {
       "group": "Risky healing potion",
@@ -2496,7 +2722,8 @@
       "effect": "1875–2125 instant health; 75% returned as delayed damage",
       "skill": 215,
       "extra": "Listed poison (6 sec) or disease (12 sec), two-minute item cooldown. Do not assume cleansing prevents damage or use as routine healing. Manual alternative only; verify current tooltip and damage.",
-      "id": 226
+      "id": 226,
+      "icon": "inv_potion_39"
     },
     {
       "group": "Risky healing potion",
@@ -2507,7 +2734,8 @@
       "effect": "3281–3719 instant health; 75% returned as delayed damage",
       "skill": 250,
       "extra": "Listed poison (6 sec) or disease (12 sec), two-minute item cooldown. Do not assume cleansing prevents damage or use as routine healing. Manual alternative only; verify current tooltip and damage.",
-      "id": 227
+      "id": 227,
+      "icon": "inv_potion_40"
     },
     {
       "group": "Rejuvenation potion",
@@ -2518,7 +2746,8 @@
       "effect": "112–188 health; 90–150 mana",
       "skill": 40,
       "extra": "Listed two-minute potion cooldown. Manual mana reserve alternative; useful only when both resources are missing.",
-      "id": 228
+      "id": 228,
+      "icon": "inv_potion_02"
     },
     {
       "group": "Rejuvenation potion",
@@ -2529,7 +2758,8 @@
       "effect": "1440–1760 mana; health tooltip disputed",
       "skill": 300,
       "extra": "Listed two-minute cooldown. Item tooltip lists 1440–1760 for both; Dec 1 client-data report gives 2000 base healing versus 1600 base mana. Actual health range unverified; no automatic comparison.",
-      "id": 229
+      "id": 229,
+      "icon": "inv_potion_47"
     },
     {
       "group": "Rejuvenation potion",
@@ -2540,7 +2770,8 @@
       "effect": "1–1875 health and mana (listed)",
       "skill": 225,
       "extra": "Very wide range; no reliable minimum beyond 1. Listed two-minute cooldown; manual alternative only; no prediction of mean or correlation.",
-      "id": 230
+      "id": 230,
+      "icon": "inv_potion_34"
     },
     {
       "group": "Sleep recovery potion",
@@ -2551,7 +2782,8 @@
       "effect": "1500 health; 1200 mana over 12 sec sleep",
       "skill": 230,
       "extra": "Catalogue only; sleep prevents normal activity and may be interrupted. Listed two-minute cooldown. Confirm actual behaviour before use.",
-      "id": 231
+      "id": 231,
+      "icon": "inv_potion_83"
     },
     {
       "group": "Sleep recovery potion",
@@ -2562,7 +2794,8 @@
       "effect": "2624 health; 2100 mana over 12 sec sleep",
       "skill": 275,
       "extra": "Catalogue only. Health rounding and sleep interruption unverified. Listed two-minute cooldown; recipe reportedly Zandalar Tribe Friendly, verify actual access.",
-      "id": 232
+      "id": 232,
+      "icon": "inv_potion_83"
     },
     {
       "group": "Energy recovery",
@@ -2573,7 +2806,8 @@
       "effect": "100 energy (Rogue / Druid)",
       "skill": 60,
       "extra": "Listed five-minute item cooldown. Use when your energy resource is active. Requires learned recipe and cooking fire; no automatic maker. Not a Well Fed buff. Shared recovery cooldown unverified.",
-      "id": 233
+      "id": 233,
+      "icon": "inv_drink_milk_05"
     },
     {
       "group": "Situational utility",
@@ -2584,7 +2818,8 @@
       "effect": "+25 all magic resistances",
       "skill": 110,
       "extra": "Listed two-minute cooldown. Resistance, not damage absorption; overlap with stronger resistance buffs unverified.",
-      "id": 234
+      "id": 234,
+      "icon": "inv_potion_08"
     },
     {
       "group": "Situational utility",
@@ -2595,7 +2830,8 @@
       "effect": "Immune to physical attacks (listed)",
       "skill": 250,
       "extra": "Listed two-minute cooldown; not magic immunity. Threat/encounter behaviour and live interaction unverified. Manual situational alternative only.",
-      "id": 235
+      "id": 235,
+      "icon": "inv_potion_62"
     },
     {
       "group": "Creature-specific combat potions",
@@ -2606,7 +2842,8 @@
       "effect": "+180 attack power against Demons only (listed)",
       "skill": 250,
       "extra": "Listed two-minute item cooldown. December 7 hotfix addresses ranged attack power against Demons. Recipe vendors reported; actual faction access and shared cooldowns unverified. Catalogue only, not an automatic plan choice.",
-      "id": 236
+      "id": 236,
+      "icon": "inv_potion_27"
     },
     {
       "group": "Creature-specific combat potions",
@@ -2617,7 +2854,8 @@
       "effect": "+180 attack power against Beasts only (listed)",
       "skill": 280,
       "extra": "Listed two-minute item cooldown. December 7 hotfix addresses ranged attack power against Beasts. Gettin’ Buzzed is a reported recipe reward; prerequisites and vendor access unverified. Catalogue only, not an automatic plan choice.",
-      "id": 237
+      "id": 237,
+      "icon": "inv_alchemy_80_potion02yellow"
     },
     {
       "group": "Situational combat potions",
@@ -2628,7 +2866,8 @@
       "effect": "10 doses; bleed damage can spread a dose to an enemy within 8 yards; 325 Nature damage per dose on expiry, up to 20 seconds",
       "skill": 275,
       "extra": "Listed two-minute cooldown; conditional damage, not a sustained buff.",
-      "id": 238
+      "id": 238,
+      "icon": "inv_potion_19"
     },
     {
       "group": "Situational combat potions",
@@ -2639,7 +2878,8 @@
       "effect": "280 Fire damage in a narrow forward cone, then 35 every 2 seconds for 8 seconds",
       "skill": 245,
       "extra": "Listed two-minute cooldown; conditional damage, not a sustained buff.",
-      "id": 239
+      "id": 239,
+      "icon": "inv_potion_33"
     },
     {
       "group": "Creature-specific combat potions",
@@ -2650,7 +2890,8 @@
       "effect": "+105 spell damage against Elementals only (listed)",
       "skill": 280,
       "extra": "Listed two-minute cooldown; catalogue only, not an automatic plan choice.",
-      "id": 240
+      "id": 240,
+      "icon": "inv_alchemy_80_potion02blue"
     },
     {
       "group": "Stealth detection reference",
@@ -2661,7 +2902,8 @@
       "effect": "Slightly increases stealth detection; after 3 sec stationary, nearby moving stealthed enemies may reveal a heat trail",
       "skill": 195,
       "extra": "Listed two-minute item cooldown; reported Nether Sorceress recipe drop in Desolace. Catalogue only; no automatic PvP or encounter recommendation.",
-      "id": 241
+      "id": 241,
+      "icon": "trade_alchemy_dpotion_d12"
     },
     {
       "group": "Water breathing draughts",
@@ -2672,7 +2914,8 @@
       "effect": "Underwater breathing",
       "skill": 90,
       "extra": "Listed 3-second item cooldown. Trainer source reported; check actual training and whether a class or racial effect already covers the need. Catalogue only.",
-      "id": 242
+      "id": 242,
+      "icon": "inv_potion_17"
     },
     {
       "group": "Water breathing draughts",
@@ -2683,7 +2926,8 @@
       "effect": "Underwater breathing",
       "skill": 215,
       "extra": "Listed 3-second item cooldown. Trainer source reported; confirm access. Catalogue only.",
-      "id": 243
+      "id": 243,
+      "icon": "inv_potion_05"
     },
     {
       "group": "Water walking draught",
@@ -2694,7 +2938,8 @@
       "effect": "Water walking",
       "skill": 180,
       "extra": "Listed 3-second item cooldown. Recipe item 288206 lists Alchemy 180; 190 is the reported yellow threshold, not a confirmed alternative required skill. Acquisition unverified. Catalogue only.",
-      "id": 244
+      "id": 244,
+      "icon": "inv_potion_15"
     },
     {
       "group": "Creature detection draughts",
@@ -2705,7 +2950,8 @@
       "effect": "Shows nearby undead on minimap",
       "skill": 230,
       "extra": "Listed 3-second item cooldown. Trainer source reported. Does not establish PvP detection, range or stacking. Catalogue only.",
-      "id": 245
+      "id": 245,
+      "icon": "inv_potion_53"
     },
     {
       "group": "Creature detection draughts",
@@ -2716,7 +2962,8 @@
       "effect": "Shows nearby demons on minimap",
       "skill": 250,
       "extra": "Listed 3-second item cooldown. Trainer source reported. Does not establish detection range or stacking. Catalogue only.",
-      "id": 246
+      "id": 246,
+      "icon": "inv_potion_53"
     },
     {
       "group": "Invisibility detection draught",
@@ -2727,7 +2974,8 @@
       "effect": "Detect lesser invisibility",
       "skill": 195,
       "extra": "Listed 3-second item cooldown. Recipe drop reported, acquisition unverified; invisibility detection is not equivalent to stealth detection. Catalogue only.",
-      "id": 247
+      "id": 247,
+      "icon": "inv_potion_01"
     },
     {
       "group": "Stealth detection draught",
@@ -2738,7 +2986,8 @@
       "effect": "Slightly increases stealth detection",
       "skill": 200,
       "extra": "Listed 3-second item cooldown. Trainer source reported. No quantified detection radius, guaranteed reveal or stacking with Predatory Senses inferred. Catalogue only.",
-      "id": 248
+      "id": 248,
+      "icon": "inv_potion_36"
     },
     {
       "group": "Short strength utility",
@@ -2749,7 +2998,8 @@
       "effect": "+8 Strength; increased size",
       "skill": 90,
       "extra": "Listed 3-second item cooldown and two-minute duration, not a normal hour-long elixir. Recipe 6663 reported as a drop; actual access and stacking with ordinary Strength buffs unverified. Also a Forceful Heavy Armor Kit ingredient. Catalogue only.",
-      "id": 249
+      "id": 249,
+      "icon": "inv_potion_10"
     },
     {
       "group": "Area damage utility",
@@ -2760,7 +3010,8 @@
       "effect": "50 fire damage every 3 sec to enemies within 5 yards",
       "skill": 205,
       "extra": "Listed 15-second duration and 3-second item cooldown. Self-centred area damage, not weapon oil. Actual damage, threat, resistance, overlap and trainer access unverified. Catalogue only.",
-      "id": 250
+      "id": 250,
+      "icon": "inv_potion_11"
     },
     {
       "group": "Situational combat potions",
@@ -2771,7 +3022,8 @@
       "effect": "31–35 Nature damage per second to enemies remaining in the cloud for up to 12 seconds",
       "skill": 265,
       "extra": "Two-minute cooldown; ground-targeted damage, not a sustained buff. Recipe requires Honored and 180 Merchant’s Favor.",
-      "id": 251
+      "id": 251,
+      "icon": "trade_alchemy_dpotion_c26"
     },
     {
       "group": "Food: Armor",
@@ -2782,7 +3034,8 @@
       "effect": "+150 armor; +5% experience from kills while Well Fed",
       "skill": 225,
       "extra": "Eat for at least 10 seconds. Armor is not multiplied by Bear Form or Dire Bear Form. Recipe found in Deadwind Pass.",
-      "id": 252
+      "id": 252,
+      "icon": "inv_misc_fish_04"
     },
     {
       "group": "Health regeneration",
@@ -2793,7 +3046,8 @@
       "effect": "+2 health per 5 sec",
       "skill": 15,
       "extra": "Forever buff verified: https://db.icy-veins.com/wow-forever/items/3382",
-      "id": 253
+      "id": 253,
+      "icon": "inv_potion_78"
     },
     {
       "group": "Spirit",
@@ -2804,7 +3058,8 @@
       "effect": "+10 Spirit",
       "skill": 115,
       "extra": "Forever buff verified: https://db.icy-veins.com/wow-forever/items/250346",
-      "id": 254
+      "id": 254,
+      "icon": "inv_potion_115"
     },
     {
       "group": "Intellect",
@@ -2815,7 +3070,8 @@
       "effect": "+10 Intellect",
       "skill": 135,
       "extra": "Forever buff verified: https://db.icy-veins.com/wow-forever/items/250354",
-      "id": 255
+      "id": 255,
+      "icon": "inv_potion_44"
     },
     {
       "group": "Strength",
@@ -2826,7 +3082,8 @@
       "effect": "+10 Strength",
       "skill": 150,
       "extra": "Forever buff verified: https://db.icy-veins.com/wow-forever/items/250349",
-      "id": 256
+      "id": 256,
+      "icon": "inv_potion_58"
     },
     {
       "group": "Food: Intellect",
@@ -2837,7 +3094,8 @@
       "effect": "+3 Intellect",
       "skill": 75,
       "extra": "Well Fed after 10 sec eating. Forever buff verified: https://db.icy-veins.com/wow-forever/items/2683",
-      "id": 257
+      "id": 257,
+      "icon": "inv_misc_food_08"
     },
     {
       "group": "Food: Strength",
@@ -2848,7 +3106,8 @@
       "effect": "+3 Strength",
       "skill": 80,
       "extra": "Well Fed after 10 sec eating. Forever buff verified: https://db.icy-veins.com/wow-forever/items/2687",
-      "id": 258
+      "id": 258,
+      "icon": "inv_misc_food_48"
     },
     {
       "group": "Food: Stamina",
@@ -2859,7 +3118,8 @@
       "effect": "+1 Stamina",
       "skill": 25,
       "extra": "Well Fed after 10 sec eating. Forever buff verified: https://db.icy-veins.com/wow-forever/items/263509",
-      "id": 259
+      "id": 259,
+      "icon": "inv_misc_food_cooked_fishcake"
     },
     {
       "group": "Food: Strength",
@@ -2870,7 +3130,8 @@
       "effect": "+1 Strength",
       "skill": 25,
       "extra": "Well Fed after 10 sec eating. Forever buff verified: https://db.icy-veins.com/wow-forever/items/2888",
-      "id": 260
+      "id": 260,
+      "icon": "inv_misc_food_48"
     },
     {
       "group": "Food: Stamina",
@@ -2881,7 +3142,8 @@
       "effect": "+1 Stamina",
       "skill": 35,
       "extra": "Well Fed after 10 sec eating. Forever buff verified: https://db.icy-veins.com/wow-forever/items/5474",
-      "id": 261
+      "id": 261,
+      "icon": "inv_misc_food_60"
     },
     {
       "group": "Food: Strength",
@@ -2892,7 +3154,8 @@
       "effect": "+1 Strength",
       "skill": 40,
       "extra": "Well Fed after 10 sec eating. Forever buff verified: https://db.icy-veins.com/wow-forever/items/6890",
-      "id": 262
+      "id": 262,
+      "icon": "inv_misc_food_13"
     },
     {
       "group": "Food: Intellect",
@@ -2903,7 +3166,8 @@
       "effect": "+1 Intellect",
       "skill": 50,
       "extra": "Well Fed after 10 sec eating. Forever buff verified: https://db.icy-veins.com/wow-forever/items/5477",
-      "id": 263
+      "id": 263,
+      "icon": "inv_misc_bowl_01"
     },
     {
       "group": "Food: Strength",
@@ -2914,7 +3178,8 @@
       "effect": "+3 Strength",
       "skill": 60,
       "extra": "Well Fed after 10 sec eating. Forever buff verified: https://db.icy-veins.com/wow-forever/items/3220",
-      "id": 264
+      "id": 264,
+      "icon": "inv_misc_food_49"
     },
     {
       "group": "Food: Stamina",
@@ -2925,7 +3190,8 @@
       "effect": "+3 Stamina",
       "skill": 75,
       "extra": "Well Fed after 10 sec eating. Forever buff verified: https://db.icy-veins.com/wow-forever/items/250080",
-      "id": 265
+      "id": 265,
+      "icon": "inv_misc_food_cooked_fishcake"
     },
     {
       "group": "Food: Intellect",
@@ -2936,7 +3202,8 @@
       "effect": "+3 Intellect",
       "skill": 75,
       "extra": "Well Fed after 10 sec eating. Forever buff verified: https://db.icy-veins.com/wow-forever/items/250077",
-      "id": 266
+      "id": 266,
+      "icon": "inv_misc_food_legion_saltpeppershank"
     },
     {
       "group": "Food: Stamina",
@@ -2947,7 +3214,8 @@
       "effect": "+3 Stamina",
       "skill": 100,
       "extra": "Well Fed after 10 sec eating. Forever buff verified: https://db.icy-veins.com/wow-forever/items/5479",
-      "id": 267
+      "id": 267,
+      "icon": "inv_misc_food_17"
     },
     {
       "group": "Food: Strength",
@@ -2958,7 +3226,8 @@
       "effect": "+3 Strength",
       "skill": 110,
       "extra": "Well Fed after 10 sec eating. Forever buff verified: https://db.icy-veins.com/wow-forever/items/3726",
-      "id": 268
+      "id": 268,
+      "icon": "inv_misc_food_47"
     },
     {
       "group": "Food: Strength",
@@ -2969,7 +3238,8 @@
       "effect": "+5 Strength",
       "skill": 110,
       "extra": "Well Fed after 10 sec eating. Forever buff verified: https://db.icy-veins.com/wow-forever/items/5480",
-      "id": 269
+      "id": 269,
+      "icon": "inv_misc_food_72"
     },
     {
       "group": "Food: Agility",
@@ -2980,7 +3250,8 @@
       "effect": "+5 Agility",
       "skill": 120,
       "extra": "Well Fed after 10 sec eating. Forever buff verified: https://db.icy-veins.com/wow-forever/items/3664",
-      "id": 270
+      "id": 270,
+      "icon": "inv_misc_bowl_01"
     },
     {
       "group": "Food: Agility",
@@ -2991,7 +3262,8 @@
       "effect": "+5 Agility",
       "skill": 125,
       "extra": "Well Fed after 10 sec eating. Forever buff verified: https://db.icy-veins.com/wow-forever/items/3727",
-      "id": 271
+      "id": 271,
+      "icon": "inv_misc_food_18"
     },
     {
       "group": "Food: Agility",
@@ -3002,7 +3274,8 @@
       "effect": "+10 Agility",
       "skill": 175,
       "extra": "Well Fed after 10 sec eating. Forever buff verified: https://db.icy-veins.com/wow-forever/items/13851",
-      "id": 272
+      "id": 272,
+      "icon": "inv_misc_food_48"
     },
     {
       "group": "Food: Strength",
@@ -3013,7 +3286,8 @@
       "effect": "+10 Strength",
       "skill": 185,
       "extra": "Well Fed after 10 sec eating. Forever buff verified: https://db.icy-veins.com/wow-forever/items/274976",
-      "id": 273
+      "id": 273,
+      "icon": "inv_misc_food_16"
     },
     {
       "group": "Food: Stamina",
@@ -3024,7 +3298,8 @@
       "effect": "+10 Stamina",
       "skill": 200,
       "extra": "Well Fed after 10 sec eating. Forever buff verified: https://db.icy-veins.com/wow-forever/items/12215",
-      "id": 274
+      "id": 274,
+      "icon": "inv_drink_19"
     },
     {
       "group": "Food: Stamina",
@@ -3035,7 +3310,8 @@
       "effect": "+15 Stamina",
       "skill": 225,
       "extra": "Well Fed after 10 sec eating. Forever buff verified: https://db.icy-veins.com/wow-forever/items/12218",
-      "id": 275
+      "id": 275,
+      "icon": "inv_misc_food_06"
     },
     {
       "group": "Food: Intellect",
@@ -3046,7 +3322,8 @@
       "effect": "+10 Intellect",
       "skill": 225,
       "extra": "Well Fed after 10 sec eating. Forever buff verified: https://db.icy-veins.com/wow-forever/items/12216",
-      "id": 276
+      "id": 276,
+      "icon": "inv_misc_food_48"
     },
     {
       "group": "Food: Agility",
@@ -3057,7 +3334,8 @@
       "effect": "+15 Agility",
       "skill": 225,
       "extra": "Well Fed after 10 sec eating. Forever buff verified: https://db.icy-veins.com/wow-forever/items/18045",
-      "id": 277
+      "id": 277,
+      "icon": "inv_misc_food_47"
     },
     {
       "group": "Food: Intellect",
@@ -3068,7 +3346,8 @@
       "effect": "+10 Intellect",
       "skill": 275,
       "extra": "Well Fed after 10 sec eating. Forever buff verified: https://db.icy-veins.com/wow-forever/items/250073",
-      "id": 278
+      "id": 278,
+      "icon": "inv_misc_food_legion_spicedribroast"
     },
     {
       "group": "Food: Intellect",
@@ -3079,7 +3358,8 @@
       "effect": "+20 Intellect",
       "skill": 275,
       "extra": "Well Fed after 10 sec eating. Forever buff verified: https://db.icy-veins.com/wow-forever/items/250075",
-      "id": 279
+      "id": 279,
+      "icon": "inv_misc_food_124_skewer"
     },
     {
       "group": "Food: Intellect",
@@ -3090,7 +3370,8 @@
       "effect": "+15 Intellect",
       "skill": 275,
       "extra": "Well Fed after 10 sec eating. Forever buff verified: https://db.icy-veins.com/wow-forever/items/18254",
-      "id": 280
+      "id": 280,
+      "icon": "inv_misc_food_63"
     }
   ],
   "itemIds": {
