@@ -2957,9 +2957,9 @@ function accountPlanUI(){
  function refresh(){try{const p=currentPlan(),cs=previewRoster.characters;if(!draftDirty)writeFields(p);showDraft(p);
   $('planSelection').innerHTML=cs.map(c=>'<label><input type="checkbox" data-plan-select="'+c.id+'" '+(p.selected===null||p.selected.includes(c.id)?'checked':'')+'> '+esc(label(c))+'</label>').join('')||'<p>Add a character first.</p>';
   if(!cs.some(c=>c.id===selectedHolder))selectedHolder=cs[0]?.id||'';holder.innerHTML=options(cs.map(c=>[c.id,label(c)]),selectedHolder);
-  const c=cs.find(c=>c.id===selectedHolder);$('planRows').replaceChildren();$('planExtras').replaceChildren();if(!c)return;
+  const c=cs.find(c=>c.id===selectedHolder);$('planRows').replaceChildren();$('planExtras').replaceChildren();if(!c){moveAccountGuidance();return;}
   const r=previewAccount(previewRoster,p.activity,p.hours,JSON.parse(previewStorage.getItem(stockKey)),currentCraft(),JSON.parse(previewStorage.getItem(marketKey)),{...projectEditablePreparation(previewRoster,p),selected:p.selected===null||p.selected.includes(c.id)?p.selected:[c.id],inspect:true},JSON.parse(previewStorage.getItem(vendorKey)));
-  $('planRows').innerHTML=(r.preparationRows||[]).filter(row=>row.holder===c.id).map(row=>'<div class="panel"><strong>'+esc(row.name)+'</strong> '+dailyBuffBadges(row,r)+' · '+row.quantity+' estimated use(s)'+(row.deferred?' · Budget deferred':'')+'<label>Alternative<select data-plan-choice="'+esc(row.key)+'" aria-label="Alternative for '+esc(row.name)+'">'+options(row.options,row.choiceId)+'</select></label><p>'+esc(row.effect)+' · '+esc(row.duration)+' · Estimated buy: '+(row.buyCost===null?'Unknown':money(row.buyCost))+' · '+esc(row.priceSource)+'</p>'+row.recipe+'<label><input type="checkbox" data-plan-include="'+esc(row.key)+'" '+(row.enabled?'checked':'')+'> Include</label><label><input type="checkbox" data-plan-check="'+esc(row.key+'|'+row.choiceId)+'" '+(row.checked?'checked':'')+' '+(row.active?'':'disabled')+'> Prepared</label></div>').join('')||'<p>No eligible consumables.</p>';if(p.selected!==null&&!p.selected.includes(c.id))$('planRows').insertAdjacentHTML('afterbegin','<p class=muted>Preview only: this character is not selected for account shopping.</p>');$('planRows').insertAdjacentHTML('beforeend',overlapReviewHtml((r.preparationRows||[]).filter(row=>row.holder===c.id),{...c,freeEffects:p.freeEffects[c.id]||{}}));$('planRows').insertAdjacentHTML('beforeend',classPreparationHtml(c,p.activity));$('planRows').insertAdjacentHTML('beforeend',r.upcomingByHolder?.[c.id]||'');bindEncounterLookup($('planRows'),c.level,p.activity,{snapshot:safeReferenceSnapshot,apply:school=>change(next=>{if(next.activity!==p.activity||selectedHolder!==c.id)throw Error('Preparation changed; select the encounter again.');const key=p.activity==='raid'?'raidSchool':'dungeonSchool';next[key][c.id]=school;})});
+  $('planRows').innerHTML=(r.preparationRows||[]).filter(row=>row.holder===c.id).map(row=>'<div class="panel"><strong>'+esc(row.name)+'</strong> '+dailyBuffBadges(row,r)+' · '+row.quantity+' estimated use(s)'+(row.deferred?' · Budget deferred':'')+'<label>Alternative<select data-plan-choice="'+esc(row.key)+'" aria-label="Alternative for '+esc(row.name)+'">'+options(row.options,row.choiceId)+'</select></label><p>'+esc(row.effect)+' · '+esc(row.duration)+' · Estimated buy: '+(row.buyCost===null?'Unknown':money(row.buyCost))+' · '+esc(row.priceSource)+'</p>'+row.recipe+'<label><input type="checkbox" data-plan-include="'+esc(row.key)+'" '+(row.enabled?'checked':'')+'> Include</label><label><input type="checkbox" data-plan-check="'+esc(row.key+'|'+row.choiceId)+'" '+(row.checked?'checked':'')+' '+(row.active?'':'disabled')+'> Prepared</label></div>').join('')||'<p>No eligible consumables.</p>';if(p.selected!==null&&!p.selected.includes(c.id))$('planRows').insertAdjacentHTML('afterbegin','<p class=muted>Preview only: this character is not selected for account shopping.</p>');$('planRows').insertAdjacentHTML('beforeend',overlapReviewHtml((r.preparationRows||[]).filter(row=>row.holder===c.id),{...c,freeEffects:p.freeEffects[c.id]||{}}));$('planRows').insertAdjacentHTML('beforeend',classPreparationHtml(c,p.activity));$('planRows').insertAdjacentHTML('beforeend',r.upcomingByHolder?.[c.id]||'');bindEncounterLookup($('planRows'),c.level,p.activity,{snapshot:safeReferenceSnapshot,apply:school=>change(next=>{if(next.activity!==p.activity||selectedHolder!==c.id)throw Error('Preparation changed; select the encounter again.');const key=p.activity==='raid'?'raidSchool':'dungeonSchool';next[key][c.id]=school;})});moveAccountGuidance();
   $('planExtras').innerHTML='<label>Dungeon damage school<select id="planDungeon">'+options(dungeonSchools.map(v=>[v,v]),p.dungeonSchool[c.id]||'None')+'</select></label><label>Raid damage school<select id="planRaid">'+options(dungeonSchools.map(v=>[v,v]),p.raidSchool[c.id]||'None')+'</select></label><h3>Free effects already available</h3><p class="muted">Only tick an effect if an equivalent or stronger buff is actually available throughout this planned session. Untick it when the provider or buff is unavailable. World buffs are lost on raid entry; do not count them as raid coverage. These selections suppress matching consumable groups, not just duplicate purchases.</p>'+freeGroups.map(g=>'<label><input type="checkbox" data-plan-free="'+esc(g)+'" '+(p.freeEffects[c.id]?.[g]?'checked':'')+'> '+esc(g)+'</label>').join('')+'<h3>Permanent upgrades</h3><label>Slot<select id="planGearSlot">'+options(gearSlots.map(g=>[g,g]),gearSlot)+'</select></label>'+gearSavedHtml(p.gearUpgrades[c.id]||{})+'<label>Target item level (optional)<input id="planGearTarget" type="number" min="1" step="1"></label><label>Target equipment type<select id="planGearType">'+gearTypeOptions()+'</select></label><label>Reference<select id="planGearReference"></select></label><p id="planGearDetails" class="muted" aria-live="polite"></p><button id="planGearDraft" disabled>Use as draft</button><label>Name<input id="planGearName" maxlength="120"></label><label>Status<select id="planGearStatus">'+options(['unknown','planned','applied'].map(v=>[v,v]),'unknown')+'</select></label><label>Cost (copper, blank if unknown)<input id="planGearCost" type="number" min="0" step="1"></label><button id="planGearSave">Save upgrade</button> <button id="planGearRemove">Remove upgrade</button>';
   $('planDungeon').onchange=()=>change(p=>p.dungeonSchool[c.id]=$('planDungeon').value);$('planRaid').onchange=()=>change(p=>p.raidSchool[c.id]=$('planRaid').value);
   const loadGear=()=>{const g=p.gearUpgrades[c.id]?.[$('planGearSlot').value];$('planGearName').value=g?.name||'';$('planGearStatus').value=g?.status||'unknown';$('planGearCost').value=g?.cost??'';$('planGearTarget').value='';$('planGearType').value='';$('planGearReference').value='';gearDraftControls($('planGearSlot').value,c.level);};$('planGearTarget').onchange=$('planGearType').onchange=()=>gearDraftControls($('planGearSlot').value,c.level);$('planGearSlot').onchange=()=>{gearSlot=$('planGearSlot').value;loadGear();};loadGear();
@@ -3336,6 +3336,12 @@ function plannerLayoutRoute(el){
  if(mode)root.dataset.plannerMode=mode;
  if(view)root.querySelector('#'+(view==='admin'?'adminTab':'dailyTab'))?.click();
 }
+function moveAccountGuidance(){
+ const target=$('accountGuidance'),rows=$('planRows');if(!target||!rows)return;
+ const panels=Array.from(rows.children).filter(n=>n.tagName==='DETAILS');
+ target.replaceChildren(...panels);
+ target.hidden=!panels.length;
+}
 function installTwoViewLayout(){
  const main=document.querySelector('main'),account=$('accountTools'),scope=$('scopeAccount'),controls=$('scopeControls');
  const node=(tag,id,cls,view,mode)=>{const el=document.createElement(tag);if(id)el.id=id;if(cls)el.className=cls;if(view)el.dataset.layoutView=view;if(mode)el.dataset.layoutMode=mode;return el;};
@@ -3393,17 +3399,18 @@ function installTwoViewLayout(){
  if(extras)guidelines.append(extras);mark(extras,'admin');if(extras)delete extras.dataset.layoutMode;
  if(timers){guidelines.append(timers);mark(timers,'admin');delete timers.dataset.layoutMode;}
  // References above are active-account tools only when the original account is active.
- const adminAccountExtras=group('adminAccountExtras','Additional preparation tools');adminAccountExtras.append(...[extras,timers].filter(Boolean));scope.append(adminAccountExtras);
+ const adminAccountExtras=group('adminAccountExtras','Additional preparation tools');const accountGuidance=node('div','accountGuidance');adminAccountExtras.append(accountGuidance,...[extras,timers].filter(Boolean));scope.append(adminAccountExtras);moveAccountGuidance();
  scope.prepend(prep,shopping,importGroup,adminChars,adminPrices);
- // Catalogue must remain usable even if no account exists.
- adminPrices.removeChild(catalogue);catalogue.dataset.layoutView='admin';
- adminPrices.after(catalogue); // move outside the hidden account container below
- main.append(catalogue,guidelines);
+ // Catalogue stays within its Admin price group, even with no account selected.
+ const priceOverrides=node('div','adminAccountPriceOverrides');priceOverrides.hidden=scope.hidden;
+ for(const child of Array.from(adminPrices.children))if(child!==catalogue&&child.tagName!=='H2')priceOverrides.append(child);
+ adminPrices.append(priceOverrides);
+ main.append(adminPrices,guidelines);
  // Move the account-only extras back into their original active-scope ancestry.
  if(adminAccountExtras.children.length)scope.append(adminAccountExtras);
  const search=document.querySelector('.planner-search');mark(search,'admin');nav.after(search);
  const backup=node('details','adminBackup','panel','admin');backup.append(heading('Backup & Recovery','summary'));
- const backupField=node('fieldset','adminBackupField');backupField.disabled=controls.disabled;backupField.append($('scopeBackupPanel'));$('scopeBackupPanel').open=true;backup.append(backupField,$('scopeRecovery'),$('originalPlanPanel'));main.append(backup);
+ const backupField=node('fieldset','adminBackupField');backupField.disabled=controls.disabled;const backupPanel=$('scopeBackupPanel');backupPanel.open=true;backupField.append(backupPanel);backup.append(backupField,$('scopeRecovery'),$('originalPlanPanel'));main.append(backup);
  // Original transfer is account-specific; its own hidden state is maintained by existing code.
  const quick=node('section','dailyQuickView','', 'daily','quick');quick.append($('quickTools'),$('quickStatus'),heading('Recommended Buffs'),$('qresult'));account.after(quick);
  const quickIntro=node('p','quickModeNote','muted');quickIntro.textContent='Quick Planner estimates do not use account stock or recipe knowledge.';quick.prepend(quickIntro);
@@ -3412,7 +3419,7 @@ function installTwoViewLayout(){
  moveQuickGuidance();new MutationObserver(moveQuickGuidance).observe($('qresult'),{childList:true});
  let hadCharacters=!scope.hidden&&previewRoster.characters.length>0;
  function syncMode(){
-  const active=!scope.hidden,hasCharacters=active&&previewRoster.characters.length>0;
+  const active=!scope.hidden,hasCharacters=active&&previewRoster.characters.length>0;priceOverrides.hidden=!active;
   if(!hasCharacters)main.dataset.plannerMode='quick';else if(!hadCharacters)main.dataset.plannerMode='account';hadCharacters=hasCharacters;
   charMode.hidden=!hasCharacters;quickMode.hidden=!hasCharacters;setup.hidden=hasCharacters;
   charMode.setAttribute('aria-pressed',String(main.dataset.plannerMode==='account'));
