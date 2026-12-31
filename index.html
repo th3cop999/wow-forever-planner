@@ -3428,8 +3428,8 @@ function installTwoViewLayout(){
  document.querySelector('nav.jumpnav').replaceWith(nav);
  const header=document.querySelector('main>header'),headerNotes=Array.from(header.querySelectorAll('p'));
  account.querySelector('h2').remove();account.querySelector('.account-shortcuts')?.remove();
- const bar=node('section','plannerAccountBar','panel');
- const switcher=controls.querySelector('.account-switch');mark(switcher,'admin');bar.append(switcher);
+ const bar=node('section','plannerAccountBar','panel','daily');
+ const switcher=controls.querySelector('.account-switch');mark(switcher,'admin');
  const actions=node('div','dailyModeActions','', 'daily');
  const modeButton=(id,label)=>{const b=node('button',id);b.type='button';b.textContent=label;actions.append(b);return b;};
  const charMode=modeButton('dailyAccountMode','My characters'),quickMode=modeButton('dailyQuickMode','Quick Planner'),setup=modeButton('dailySetup','Set up account');
@@ -3438,16 +3438,16 @@ function installTwoViewLayout(){
  const welcome=node('section','firstTimeWelcome','panel','daily');welcome.hidden=true;welcome.append(heading('Welcome to WoW Forever Buff Planner'));
  const steps=node('ol');for(const text of ['Create your account (Alliance or Horde).','Import OneForAll.lua and Auctionator.lua in Admin & Setup.','Pick your character and a session preset.']){const li=node('li');li.textContent=text;steps.append(li);}welcome.append(steps);const privacy=node('p',null,'muted');privacy.textContent='Your account and imported data stay private in your own browser.';welcome.append(privacy);bar.before(welcome);
  const start=node('button');start.type='button';start.className='primary';start.textContent='Create your account';start.onclick=()=>setup.click();welcome.append(start);
- const setupGroup=group('adminAccountSetup','Quick Sync');
- const quickSync=account.querySelector('.quick-sync');quickSync.querySelector(':scope > strong')?.remove();setupGroup.append(firstHelp,existingCreate,quickSync);
+ const setupGroup=group('adminAccountSetup','Account & Addon Sync');
+ const quickSync=account.querySelector('.quick-sync');quickSync.querySelector(':scope > strong')?.remove();quickSync.querySelector('.row').hidden=true;setupGroup.append(switcher,firstHelp,existingCreate,quickSync);
  // Saved account selection and setup remain in Admin & Setup.
  bar.after(setupGroup);
  const importPanel=scope.querySelector('.import-panel'),auction=bySummary(scope,'Auctionator prices');
  const rename=bySummary(scope,'Rename account');
  const adminChars=group('adminCharacters','Characters & Stock');
  const adminPrices=group('adminPrices','Item Catalogue & Prices');
- const importGroup=group('adminImports','Import files');
- if(importPanel)importGroup.append(importPanel);if(auction)importGroup.append(auction);
+ const addonImports=node('div','accountAddonImports');addonImports.hidden=scope.hidden;
+ if(importPanel){importPanel.open=true;importPanel.querySelector(':scope > summary').textContent='Import OneForAll.lua';addonImports.append(importPanel);}if(auction){auction.open=true;auction.querySelector(':scope > summary').textContent='Import Auctionator.lua';addonImports.append(auction);}setupGroup.append(addonImports);
  const charElements=[$('scopeActive'),$('emptyRosterHelp'),rename,Array.from(scope.children).find(n=>n.tagName==='P'&&n.textContent.startsWith('Your characters,')),$('characterForm'),$('astatus'),$('rosterSearch').closest('label'),$('rosterSearchStatus'),$('alist'),bySummary(scope,'Available account stock'),$('capdetails')];
  for(const e of charElements)if(e)adminChars.append(e);
  for(const e of [$('manualPricePanel'),bySummary(scope,'Confirmed vendor prices')])if(e)adminPrices.append(e);
@@ -3470,14 +3470,12 @@ function installTwoViewLayout(){
  const shoppingActions=scope.querySelector('.account-shopping-actions');
  if(shoppingActions)shoppingActions.hidden=true;
  shopping.append($('planAll'),$('planNone'),$('planSelection'),$('shoppingSession'),$('shoppingSessionWarning'),...(shoppingActions?[shoppingActions]:[]),$('aresult'));
- const extras=$('planExtras').closest('details');if(extras)mark(extras,'daily','account');
- const timers=$('accountTimers');mark(timers,'daily','account');
- // Keep optional gameplay tools available without cluttering the daily page.
- mark(extras,'admin');if(extras)delete extras.dataset.layoutMode;
- if(timers){mark(timers,'admin');delete timers.dataset.layoutMode;}
- // References above are active-account tools only when the original account is active.
- const adminAccountExtras=group('adminAccountExtras','Additional preparation tools');const accountGuidance=node('div','accountGuidance');adminAccountExtras.append(accountGuidance,...[extras,timers].filter(Boolean));scope.append(adminAccountExtras);moveAccountGuidance();
- scope.prepend(prep,shopping,importGroup,adminChars,adminPrices);
+ // Retire manual preparation and reference controls from both visible views.
+ // Keep their bound DOM nodes available to existing renderers and storage handlers.
+ const extras=$('planExtras').closest('details'),timers=$('accountTimers');
+ const retiredTools=node('div','retiredPreparationTools');retiredTools.hidden=true;
+ const accountGuidance=node('div','accountGuidance');retiredTools.append(accountGuidance,...[extras,timers].filter(Boolean));scope.append(retiredTools);moveAccountGuidance();
+ scope.prepend(prep,shopping,adminChars,adminPrices);
  // Catalogue stays within its Admin price group, even with no account selected.
  const priceOverrides=node('details','adminAccountPriceOverrides');priceOverrides.hidden=scope.hidden;priceOverrides.append(heading('Manual Price & Stock Overrides','summary'));
  for(const child of Array.from(adminPrices.children))if(child!==catalogue&&child.tagName!=='SUMMARY'){child.open=false;priceOverrides.append(child);}const bulk=$('bulkStockPanel');if(bulk){bulk.open=false;priceOverrides.append(bulk);}priceOverrides.open=false;
@@ -3489,11 +3487,24 @@ function installTwoViewLayout(){
  try{textarea.value=localStorage.getItem(notesKey)||'';}catch(e){notesStatus.textContent='Saved notes unavailable in this browser.';}
  textarea.addEventListener('input',()=>{try{localStorage.setItem(notesKey,textarea.value);notesStatus.textContent='Saved in this browser.';}catch(e){notesStatus.textContent='Notes not saved. Copy them before leaving.';}});
  notes.append(textarea,notesStatus);main.append(notes);
- // Move the account-only extras back into their original active-scope ancestry.
- if(adminAccountExtras.children.length)scope.append(adminAccountExtras);
- const search=document.querySelector('.planner-search');mark(search,'admin');nav.after(search);
+ // Keep legacy nodes connected for existing handlers, without exposing their controls.
+ const retiredSetup=node('div','retiredSetupTools');retiredSetup.hidden=true;
+ const search=document.querySelector('.planner-search');search.hidden=true;
+ retiredSetup.append(search,$('scopeRecovery'),$('originalPlanPanel'));main.append(retiredSetup);
  const backup=node('details','adminBackup','panel','admin');backup.append(heading('Backup & Recovery','summary'));
- const backupField=node('fieldset','adminBackupField');backupField.disabled=controls.disabled;const backupPanel=$('scopeBackupPanel');backupPanel.open=true;backupField.append(backupPanel);backup.append(backupField,$('scopeRecovery'),$('originalPlanPanel'));main.append(backup);
+ const backupField=node('fieldset','adminBackupField');backupField.disabled=controls.disabled;const backupPanel=$('scopeBackupPanel');backupPanel.open=true;
+ backupPanel.querySelector(':scope > summary').hidden=true;
+ for(const id of ['scopeExport','scopePastePanel','scopeReview'])$(id).hidden=true;
+ $('scopeDownload').textContent='Download Backup File';$('scopeRestore').textContent='Restore Backup File';
+ backupField.append(backupPanel);backup.append(backupField);
+ // Use the existing validated file-restore handler if normal account storage cannot be read.
+ if(controls.disabled&&!$('scopeCorrupt').hidden){
+  backupField.hidden=true;
+  const recoveryLabel=node('label');recoveryLabel.textContent='Choose backup file ';recoveryLabel.append($('scopeRecoveryFile'));
+  $('scopeRecoveryApply').textContent='Restore Backup File';
+  backup.append(recoveryLabel,$('scopeRecoveryApply'),$('scopeRecoveryStatus'));
+ }
+ main.append(backup);
  // Original transfer is account-specific; its own hidden state is maintained by existing code.
  const quick=node('section','dailyQuickView','', 'daily','quick');const quickSession=accordion('quickSession','Session Settings'),quickBuffs=accordion('quickBuffs','Recommended Buffs',true);quickSession.append($('quickTools'));quickBuffs.append($('quickStatus'),$('qresult'));quick.append(quickSession,quickBuffs);account.after(quick);
  const quickIntro=node('p','quickModeNote','muted');quickIntro.textContent='Quick Planner estimates do not use account stock or recipe knowledge.';quick.prepend(quickIntro);
@@ -3521,13 +3532,13 @@ function installTwoViewLayout(){
 
  let hadCharacters=!scope.hidden&&previewRoster.characters.length>0;
  function syncMode(){
-  const active=!scope.hidden,hasCharacters=active&&previewRoster.characters.length>0;priceOverrides.hidden=!active;
+  const active=!scope.hidden,hasCharacters=active&&previewRoster.characters.length>0;priceOverrides.hidden=!active;addonImports.hidden=!active;
   main.dataset.plannerMode=hasCharacters?'account':'quick';hadCharacters=hasCharacters;
   const isDaily=main.dataset.plannerView==='daily';
   welcome.hidden=!isDaily||firstHelp.hidden||controls.disabled;
-  bar.hidden=isDaily?hasCharacters:($('scopeSavedLabel').hidden);
+  bar.hidden=!isDaily||hasCharacters;
   quick.hidden=!isDaily||hasCharacters;
-  search.hidden=isDaily;setupGroup.hidden=isDaily;backup.hidden=isDaily;
+  setupGroup.hidden=isDaily;backup.hidden=isDaily;
   charMode.hidden=true;quickMode.hidden=true;setup.hidden=hasCharacters;actions.hidden=hasCharacters;
   charMode.setAttribute('aria-pressed',String(main.dataset.plannerMode==='account'));
   quickMode.setAttribute('aria-pressed',String(main.dataset.plannerMode==='quick'));
