@@ -3421,7 +3421,7 @@ function installTwoViewLayout(){
  const header=document.querySelector('main>header'),headerNotes=Array.from(header.querySelectorAll('p'));
  account.querySelector('h2').remove();account.querySelector('.account-shortcuts')?.remove();
  const bar=node('section','plannerAccountBar','panel');
- const switcher=controls.querySelector('.account-switch');bar.append(switcher);
+ const switcher=controls.querySelector('.account-switch');mark(switcher,'admin');bar.append(switcher);
  const actions=node('div','dailyModeActions','', 'daily');
  const modeButton=(id,label)=>{const b=node('button',id);b.type='button';b.textContent=label;actions.append(b);return b;};
  const charMode=modeButton('dailyAccountMode','My characters'),quickMode=modeButton('dailyQuickMode','Quick Planner'),setup=modeButton('dailySetup','Set up account');
@@ -3432,7 +3432,7 @@ function installTwoViewLayout(){
  const start=node('button');start.type='button';start.className='primary';start.textContent='Create your account';start.onclick=()=>setup.click();welcome.append(start);
  const setupGroup=group('adminAccountSetup','Quick Sync');
  const quickSync=account.querySelector('.quick-sync');quickSync.querySelector(':scope > strong')?.remove();setupGroup.append(firstHelp,existingCreate,quickSync);
- // Account switch is shared between the two views, setup remains under the original fieldset.
+ // Saved account selection and setup remain in Admin & Setup.
  bar.after(setupGroup);
  const importPanel=scope.querySelector('.import-panel'),auction=bySummary(scope,'Auctionator prices');
  const rename=bySummary(scope,'Rename account');
@@ -3459,8 +3459,9 @@ function installTwoViewLayout(){
  const hoursNotice=node('p','dailyHoursNotice','muted');hoursNotice.textContent='Changing hours clears prepared marks. Save changes to update the plan.';fields.after(hoursNotice);
  const shopping=accordion('dailyShopping','Combined Shopping List',true,'daily','account');
  const selectionHeading=Array.from(prep.children).find(n=>n.tagName==='H3'&&n.textContent==='Characters in combined shopping');if(selectionHeading)shopping.append(selectionHeading);
- shopping.append($('planAll'),$('planNone'),$('planSelection'),$('shoppingSession'),$('shoppingSessionWarning'),scope.querySelector('.account-shopping-actions'),$('aresult'));
- scope.querySelector('.account-shopping-actions').hidden=true;
+ const shoppingActions=scope.querySelector('.account-shopping-actions');
+ if(shoppingActions)shoppingActions.hidden=true;
+ shopping.append($('planAll'),$('planNone'),$('planSelection'),$('shoppingSession'),$('shoppingSessionWarning'),...(shoppingActions?[shoppingActions]:[]),$('aresult'));
  const extras=$('planExtras').closest('details');if(extras)mark(extras,'daily','account');
  const timers=$('accountTimers');mark(timers,'daily','account');
  // Keep optional gameplay tools available without cluttering the daily page.
@@ -3507,14 +3508,18 @@ function installTwoViewLayout(){
     try{localStorage.setItem(presetKey,JSON.stringify({activity,hours}));}catch(e){$('quickStatus').textContent+=' · Session not saved in this browser.';}
    }
   };bar.append(b);}return bar;};
- session.before(presetBar('account'));quickSession.before(presetBar('quick'));
+ holderBar.after(presetBar('account'));quickSession.before(presetBar('quick'));
  try{const saved=JSON.parse(localStorage.getItem(presetKey)||'null');if(saved&&presetValues.some(([,a,h])=>a===saved.activity&&h===saved.hours)){$('qactivity').value=saved.activity;$('qhours').value=saved.hours;$('qhours').dispatchEvent(new Event('change',{bubbles:true}));}}catch(e){}
 
  let hadCharacters=!scope.hidden&&previewRoster.characters.length>0;
  function syncMode(){
   const active=!scope.hidden,hasCharacters=active&&previewRoster.characters.length>0;priceOverrides.hidden=!active;
   main.dataset.plannerMode=hasCharacters?'account':'quick';hadCharacters=hasCharacters;
-  welcome.hidden=firstHelp.hidden||controls.disabled;
+  const isDaily=main.dataset.plannerView==='daily';
+  welcome.hidden=!isDaily||firstHelp.hidden||controls.disabled;
+  bar.hidden=isDaily?hasCharacters:($('scopeSavedLabel').hidden);
+  quick.hidden=!isDaily||hasCharacters;
+  search.hidden=isDaily;setupGroup.hidden=isDaily;backup.hidden=isDaily;
   charMode.hidden=true;quickMode.hidden=true;setup.hidden=hasCharacters;actions.hidden=hasCharacters;
   charMode.setAttribute('aria-pressed',String(main.dataset.plannerMode==='account'));
   quickMode.setAttribute('aria-pressed',String(main.dataset.plannerMode==='quick'));
