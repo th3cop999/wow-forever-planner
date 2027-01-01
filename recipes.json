@@ -3372,6 +3372,821 @@
       "extra": "Well Fed after 10 sec eating. Forever buff verified: https://db.icy-veins.com/wow-forever/items/18254",
       "id": 280,
       "icon": "inv_misc_food_63"
+    },
+    {
+      "group": "Food: Stamina",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Boiled Clams",
+      "level": 1,
+      "effect": "+1 Stamina",
+      "skill": 50,
+      "extra": "Well Fed; +5% experience from kills. ",
+      "id": 281,
+      "icon": "inv_misc_shell_02"
+    },
+    {
+      "group": "Food: Stamina",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Goblin Deviled Clams",
+      "level": 15,
+      "effect": "+5 Stamina",
+      "skill": 125,
+      "extra": "Well Fed; +5% experience from kills. ",
+      "id": 282,
+      "icon": "inv_misc_shell_01"
+    },
+    {
+      "group": "Food: Stamina",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Soothing Turtle Bisque",
+      "level": 15,
+      "effect": "+5 Stamina",
+      "skill": 175,
+      "extra": "Well Fed; +5% experience from kills. ",
+      "id": 283,
+      "icon": "inv_misc_bowl_01"
+    },
+    {
+      "group": "Food: Stamina",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Giant Clam Scorcho",
+      "level": 25,
+      "effect": "+10 Stamina",
+      "skill": 175,
+      "extra": "Well Fed; +5% experience from kills. ",
+      "id": 284,
+      "icon": "inv_ammo_firetar"
+    },
+    {
+      "group": "Food: Stamina",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Carrion Surprise",
+      "level": 5,
+      "effect": "+3 Stamina",
+      "skill": 175,
+      "extra": "Well Fed; +5% experience from kills. ",
+      "id": 285,
+      "icon": "inv_misc_food_49"
+    },
+    {
+      "group": "Food: Stamina",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Mystery Stew",
+      "level": 15,
+      "effect": "+5 Stamina",
+      "skill": 175,
+      "extra": "Well Fed; +5% experience from kills. ",
+      "id": 286,
+      "icon": "inv_drink_19"
+    },
+    {
+      "group": "Food: Stamina",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Undermine Clam Chowder",
+      "level": 35,
+      "effect": "+15 Stamina",
+      "skill": 225,
+      "extra": "Well Fed; +5% experience from kills. ",
+      "id": 287,
+      "icon": "inv_drink_17"
+    },
+    {
+      "group": "Food: Stamina",
+      "prof": "Loot / vendor",
+      "dur": 15,
+      "name": "Clamlette Surprise",
+      "level": 40,
+      "effect": "+12 Stamina and Spirit",
+      "skill": null,
+      "extra": "Quest reward; no crafting recipe.",
+      "id": 288,
+      "icon": "inv_misc_shell_03"
+    },
+    {
+      "group": "Food: Intellect",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Pincer Bites",
+      "level": 5,
+      "effect": "+1 Intellect",
+      "skill": 35,
+      "extra": "Well Fed; +5% experience from kills. ",
+      "id": 289,
+      "icon": "inv_misc_claw_deepcrab_purple"
+    },
+    {
+      "group": "Utility: Movement food",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Westfall Stew",
+      "level": 5,
+      "effect": "+15% movement speed in Westfall",
+      "skill": 75,
+      "extra": "Well Fed; +5% experience from kills. Choose instead of combat food, not together.",
+      "id": 290,
+      "icon": "inv_misc_bowl_01"
+    },
+    {
+      "group": "Utility: Movement food",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Sweetpaw Jam",
+      "level": 55,
+      "effect": "+15% movement speed in Hyjal",
+      "skill": 275,
+      "extra": "Well Fed; +5% experience from kills. Choose instead of combat food, not together.",
+      "id": 291,
+      "icon": "inv_misc_bowl_01"
+    },
+    {
+      "group": "Utility: Fishing food",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Loch Frenzy Delight",
+      "level": 5,
+      "effect": "+3 Fishing skill",
+      "skill": 50,
+      "extra": "Well Fed; +5% experience from kills. Choose instead of combat food, not together.",
+      "id": 292,
+      "icon": "inv_potion_01"
+    },
+    {
+      "group": "Utility: Fishing food",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Bristle Whisker Catfish",
+      "level": 15,
+      "effect": "+8 Fishing skill",
+      "skill": 100,
+      "extra": "Well Fed; +5% experience from kills. Choose instead of combat food, not together.",
+      "id": 293,
+      "icon": "inv_misc_fish_30"
+    },
+    {
+      "group": "Utility: Fishing food",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Fillet of Frenzy",
+      "level": 5,
+      "effect": "+5 Fishing skill",
+      "skill": 50,
+      "extra": "Well Fed; +5% experience from kills. Choose instead of combat food, not together.",
+      "id": 294,
+      "icon": "inv_misc_fish_05"
+    },
+    {
+      "group": "Utility: Fishing food",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Rockscale Cod",
+      "level": 25,
+      "effect": "+12 Fishing skill",
+      "skill": 175,
+      "extra": "Well Fed; +5% experience from kills. Choose instead of combat food, not together.",
+      "id": 295,
+      "icon": "inv_misc_fish_04"
+    },
+    {
+      "group": "Utility: Fishing food",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Spinefin Halibut",
+      "level": 45,
+      "effect": "+18 Fishing skill",
+      "skill": 210,
+      "extra": "Well Fed; +5% experience from kills. Choose instead of combat food, not together.",
+      "id": 296,
+      "icon": "inv_misc_fish_22"
+    },
+    {
+      "group": "Utility: Fishing food",
+      "prof": "Cooking",
+      "dur": 15,
+      "name": "Filet of Redgill",
+      "level": 35,
+      "effect": "+18 Fishing skill",
+      "skill": 225,
+      "extra": "Well Fed; +5% experience from kills. Choose instead of combat food, not together.",
+      "id": 297,
+      "icon": "inv_misc_fish_06"
+    },
+    {
+      "group": "Scroll: Protection",
+      "prof": "Loot / vendor",
+      "dur": 30,
+      "name": "Scroll of Protection",
+      "level": 1,
+      "effect": "+60 Armor",
+      "skill": null,
+      "extra": "Check overlap with class buffs.",
+      "id": 298,
+      "icon": "inv_scroll_07"
+    },
+    {
+      "group": "Scroll: Protection",
+      "prof": "Loot / vendor",
+      "dur": 30,
+      "name": "Scroll of Protection II",
+      "level": 15,
+      "effect": "+120 Armor",
+      "skill": null,
+      "extra": "Check overlap with class buffs.",
+      "id": 299,
+      "icon": "inv_scroll_07"
+    },
+    {
+      "group": "Scroll: Protection",
+      "prof": "Loot / vendor",
+      "dur": 30,
+      "name": "Scroll of Protection III",
+      "level": 30,
+      "effect": "+180 Armor",
+      "skill": null,
+      "extra": "Check overlap with class buffs.",
+      "id": 300,
+      "icon": "inv_scroll_07"
+    },
+    {
+      "group": "Scroll: Protection",
+      "prof": "Loot / vendor",
+      "dur": 30,
+      "name": "Scroll of Protection IV",
+      "level": 45,
+      "effect": "+240 Armor",
+      "skill": null,
+      "extra": "Check overlap with class buffs.",
+      "id": 301,
+      "icon": "inv_scroll_07"
+    },
+    {
+      "group": "Scroll: Spirit",
+      "prof": "Loot / vendor",
+      "dur": 30,
+      "name": "Scroll of Spirit",
+      "level": 1,
+      "effect": "+3 Spirit",
+      "skill": null,
+      "extra": "Check overlap with class buffs.",
+      "id": 302,
+      "icon": "inv_scroll_01"
+    },
+    {
+      "group": "Scroll: Spirit",
+      "prof": "Loot / vendor",
+      "dur": 30,
+      "name": "Scroll of Spirit II",
+      "level": 15,
+      "effect": "+7 Spirit",
+      "skill": null,
+      "extra": "Check overlap with class buffs.",
+      "id": 303,
+      "icon": "inv_scroll_01"
+    },
+    {
+      "group": "Scroll: Spirit",
+      "prof": "Loot / vendor",
+      "dur": 30,
+      "name": "Scroll of Spirit III",
+      "level": 30,
+      "effect": "+11 Spirit",
+      "skill": null,
+      "extra": "Check overlap with class buffs.",
+      "id": 304,
+      "icon": "inv_scroll_01"
+    },
+    {
+      "group": "Scroll: Spirit",
+      "prof": "Loot / vendor",
+      "dur": 30,
+      "name": "Scroll of Spirit IV",
+      "level": 45,
+      "effect": "+15 Spirit",
+      "skill": null,
+      "extra": "Check overlap with class buffs.",
+      "id": 305,
+      "icon": "inv_scroll_01"
+    },
+    {
+      "group": "First Aid: Bandage",
+      "prof": "First Aid",
+      "dur": 0.1,
+      "name": "Linen Bandage",
+      "level": 1,
+      "effect": "Restores 84 health over 6 sec",
+      "skill": 1,
+      "extra": "Requires First Aid 1 to use; interrupted by damage.",
+      "id": 306,
+      "icon": "inv_misc_bandage_15",
+      "useSkill": 1
+    },
+    {
+      "group": "First Aid: Bandage",
+      "prof": "First Aid",
+      "dur": 0.1,
+      "name": "Heavy Linen Bandage",
+      "level": 1,
+      "effect": "Restores 144 health over 6 sec",
+      "skill": 40,
+      "extra": "Requires First Aid 20 to use; interrupted by damage.",
+      "id": 307,
+      "icon": "inv_misc_questionmark",
+      "useSkill": 20
+    },
+    {
+      "group": "First Aid: Bandage",
+      "prof": "First Aid",
+      "dur": 0.11666666666666667,
+      "name": "Wool Bandage",
+      "level": 1,
+      "effect": "Restores 203 health over 7 sec",
+      "skill": 80,
+      "extra": "Requires First Aid 50 to use; interrupted by damage.",
+      "id": 308,
+      "icon": "inv_misc_bandage_14",
+      "useSkill": 50
+    },
+    {
+      "group": "First Aid: Bandage",
+      "prof": "First Aid",
+      "dur": 0.11666666666666667,
+      "name": "Heavy Wool Bandage",
+      "level": 1,
+      "effect": "Restores 378 health over 7 sec",
+      "skill": 115,
+      "extra": "Requires First Aid 75 to use; interrupted by damage.",
+      "id": 309,
+      "icon": "inv_misc_questionmark",
+      "useSkill": 75
+    },
+    {
+      "group": "First Aid: Bandage",
+      "prof": "First Aid",
+      "dur": 0.13333333333333333,
+      "name": "Silk Bandage",
+      "level": 1,
+      "effect": "Restores 504 health over 8 sec",
+      "skill": 150,
+      "extra": "Requires First Aid 100 to use; interrupted by damage.",
+      "id": 310,
+      "icon": "inv_misc_bandage_01",
+      "useSkill": 100
+    },
+    {
+      "group": "First Aid: Bandage",
+      "prof": "First Aid",
+      "dur": 0.13333333333333333,
+      "name": "Heavy Silk Bandage",
+      "level": 1,
+      "effect": "Restores 800 health over 8 sec",
+      "skill": 180,
+      "extra": "Requires First Aid 125 to use; interrupted by damage.",
+      "id": 311,
+      "icon": "inv_misc_questionmark",
+      "useSkill": 125
+    },
+    {
+      "group": "First Aid: Bandage",
+      "prof": "First Aid",
+      "dur": 0.13333333333333333,
+      "name": "Mageweave Bandage",
+      "level": 1,
+      "effect": "Restores 1000 health over 8 sec",
+      "skill": 210,
+      "extra": "Requires First Aid 150 to use; interrupted by damage.",
+      "id": 312,
+      "icon": "inv_misc_bandage_19",
+      "useSkill": 150
+    },
+    {
+      "group": "First Aid: Bandage",
+      "prof": "First Aid",
+      "dur": 0.13333333333333333,
+      "name": "Heavy Mageweave Bandage",
+      "level": 1,
+      "effect": "Restores 1384 health over 8 sec",
+      "skill": 240,
+      "extra": "Requires First Aid 175 to use; interrupted by damage.",
+      "id": 313,
+      "icon": "inv_misc_questionmark",
+      "useSkill": 175
+    },
+    {
+      "group": "First Aid: Bandage",
+      "prof": "First Aid",
+      "dur": 0.13333333333333333,
+      "name": "Runecloth Bandage",
+      "level": 1,
+      "effect": "Restores 1704 health over 8 sec",
+      "skill": 260,
+      "extra": "Requires First Aid 200 to use; interrupted by damage.",
+      "id": 314,
+      "icon": "inv_misc_questionmark",
+      "useSkill": 200
+    },
+    {
+      "group": "First Aid: Bandage",
+      "prof": "First Aid",
+      "dur": 0.13333333333333333,
+      "name": "Heavy Runecloth Bandage",
+      "level": 1,
+      "effect": "Restores 2504 health over 8 sec",
+      "skill": 290,
+      "extra": "Requires First Aid 225 to use; interrupted by damage.",
+      "id": 315,
+      "icon": "inv_misc_bandage_12",
+      "useSkill": 225
+    },
+    {
+      "group": "First Aid: Disease",
+      "prof": "First Aid",
+      "dur": 0,
+      "name": "Simple Poultice",
+      "level": 1,
+      "effect": "Removes disease effects up to level 25",
+      "skill": 90,
+      "extra": "One minute cooldown; outside combat only.",
+      "id": 316,
+      "icon": "inv_misc_questionmark"
+    },
+    {
+      "group": "First Aid: Disease",
+      "prof": "First Aid",
+      "dur": 0,
+      "name": "Clever Poultice",
+      "level": 1,
+      "effect": "Removes disease effects up to level 35",
+      "skill": 140,
+      "extra": "One minute cooldown; outside combat only.",
+      "id": 317,
+      "icon": "inv_misc_questionmark"
+    },
+    {
+      "group": "First Aid: Disease",
+      "prof": "First Aid",
+      "dur": 0,
+      "name": "Superior Poultice",
+      "level": 1,
+      "effect": "Removes disease effects up to level 45",
+      "skill": 210,
+      "extra": "One minute cooldown; outside combat only.",
+      "id": 318,
+      "icon": "inv_misc_questionmark"
+    },
+    {
+      "group": "First Aid: Disease",
+      "prof": "First Aid",
+      "dur": 0,
+      "name": "Powerful Poultice",
+      "level": 1,
+      "effect": "Removes disease effects up to level 65",
+      "skill": 280,
+      "extra": "One minute cooldown; outside combat only.",
+      "id": 319,
+      "icon": "inv_misc_questionmark"
+    },
+    {
+      "group": "First Aid: Bleed",
+      "prof": "First Aid",
+      "dur": 0,
+      "name": "Woolen Tourniquet",
+      "level": 1,
+      "effect": "Removes bleed effects up to level 30",
+      "skill": 120,
+      "extra": "One minute cooldown; outside combat only.",
+      "id": 320,
+      "icon": "inv_misc_questionmark"
+    },
+    {
+      "group": "First Aid: Bleed",
+      "prof": "First Aid",
+      "dur": 0,
+      "name": "Leather Tourniquet",
+      "level": 1,
+      "effect": "Removes bleed effects up to level 45",
+      "skill": 200,
+      "extra": "One minute cooldown; outside combat only.",
+      "id": 321,
+      "icon": "inv_misc_questionmark"
+    },
+    {
+      "group": "First Aid: Bleed",
+      "prof": "First Aid",
+      "dur": 0,
+      "name": "Surgical Tourniquet",
+      "level": 1,
+      "effect": "Removes bleed effects up to level 65",
+      "skill": 265,
+      "extra": "One minute cooldown; outside combat only.",
+      "id": 322,
+      "icon": "inv_misc_questionmark"
+    },
+    {
+      "group": "First Aid: Poison",
+      "prof": "First Aid",
+      "dur": 0,
+      "name": "Anti-Venom",
+      "level": 1,
+      "effect": "Removes poison effects up to level 25",
+      "skill": 80,
+      "extra": "One minute cooldown; check combat availability.",
+      "id": 323,
+      "icon": "inv_misc_questionmark"
+    },
+    {
+      "group": "First Aid: Poison",
+      "prof": "First Aid",
+      "dur": 0,
+      "name": "Strong Anti-Venom",
+      "level": 1,
+      "effect": "Removes poison effects up to level 35",
+      "skill": 130,
+      "extra": "One minute cooldown; check combat availability.",
+      "id": 324,
+      "icon": "inv_misc_questionmark"
+    },
+    {
+      "group": "First Aid: Poison",
+      "prof": "First Aid",
+      "dur": 0,
+      "name": "Potent Anti-Venom",
+      "level": 1,
+      "effect": "Removes poison effects up to level 45",
+      "skill": 215,
+      "extra": "One minute cooldown; check combat availability.",
+      "id": 325,
+      "icon": "inv_misc_questionmark"
+    },
+    {
+      "group": "First Aid: Poison",
+      "prof": "First Aid",
+      "dur": 0,
+      "name": "Powerful Anti-Venom",
+      "level": 1,
+      "effect": "Removes poison effects up to level 65",
+      "skill": 300,
+      "extra": "One minute cooldown; check combat availability.",
+      "id": 326,
+      "icon": "inv_misc_questionmark",
+      "useSkill": 300
+    },
+    {
+      "group": "Mage scroll: Staff",
+      "prof": "Loot / vendor",
+      "dur": 60,
+      "name": "Scroll of Imbue Lesser Flame",
+      "level": 5,
+      "effect": "Staff: up to +4 Fire spell damage",
+      "skill": null,
+      "extra": "Mage only. Check Comprehension and weapon requirements; deciphered consumable, not a learned spell.",
+      "id": 327,
+      "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez_color2"
+    },
+    {
+      "group": "Mage scroll: Dagger",
+      "prof": "Loot / vendor",
+      "dur": 60,
+      "name": "Scroll of Imbue Chillknife",
+      "level": 5,
+      "effect": "Dagger: chance to chill on hit",
+      "skill": null,
+      "extra": "Mage only. Check Comprehension and weapon requirements; deciphered consumable, not a learned spell.",
+      "id": 328,
+      "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez"
+    },
+    {
+      "group": "Mage scroll: Familiar",
+      "prof": "Loot / vendor",
+      "dur": 60,
+      "name": "Scroll of Rat Familiar",
+      "level": 5,
+      "effect": "+2 Intellect",
+      "skill": null,
+      "extra": "Mage only. Check Comprehension and weapon requirements; deciphered consumable, not a learned spell.",
+      "id": 329,
+      "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez_color1"
+    },
+    {
+      "group": "Mage scroll: Familiar",
+      "prof": "Loot / vendor",
+      "dur": 60,
+      "name": "Scroll of Frog Familiar",
+      "level": 16,
+      "effect": "+6 Intellect",
+      "skill": null,
+      "extra": "Mage only. Check Comprehension and weapon requirements; deciphered consumable, not a learned spell.",
+      "id": 330,
+      "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez_color1"
+    },
+    {
+      "group": "Mage scroll: Familiar",
+      "prof": "Loot / vendor",
+      "dur": 60,
+      "name": "Scroll of Cat Familiar",
+      "level": 25,
+      "effect": "+12 Intellect",
+      "skill": null,
+      "extra": "Mage only. Check Comprehension and weapon requirements; deciphered consumable, not a learned spell.",
+      "id": 331,
+      "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez_color1"
+    },
+    {
+      "group": "Mage scroll: Staff",
+      "prof": "Loot / vendor",
+      "dur": 60,
+      "name": "Scroll of Imbue Frost",
+      "level": 16,
+      "effect": "Staff: up to +8 Frost spell damage",
+      "skill": null,
+      "extra": "Mage only. Check Comprehension and weapon requirements; deciphered consumable, not a learned spell.",
+      "id": 332,
+      "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez"
+    },
+    {
+      "group": "Mage scroll: Staff",
+      "prof": "Loot / vendor",
+      "dur": 60,
+      "name": "Scroll of Imbue Striking",
+      "level": 16,
+      "effect": "Staff: chance to fire Arcane Missile on spell damage",
+      "skill": null,
+      "extra": "Mage only. Check Comprehension and weapon requirements; deciphered consumable, not a learned spell.",
+      "id": 333,
+      "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez_color4"
+    },
+    {
+      "group": "Mage scroll: Staff",
+      "prof": "Loot / vendor",
+      "dur": 60,
+      "name": "Scroll of Imbue Baleflame",
+      "level": 16,
+      "effect": "Staff: -2 Fire resistance on spell targets",
+      "skill": null,
+      "extra": "Mage only. Check Comprehension and weapon requirements; deciphered consumable, not a learned spell.",
+      "id": 334,
+      "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez_color2"
+    },
+    {
+      "group": "Mage scroll: Dagger",
+      "prof": "Loot / vendor",
+      "dur": 60,
+      "name": "Scroll of Imbue Iceknife",
+      "level": 16,
+      "effect": "Dagger: chance to freeze on hit",
+      "skill": null,
+      "extra": "Mage only. Check Comprehension and weapon requirements; deciphered consumable, not a learned spell.",
+      "id": 335,
+      "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez"
+    },
+    {
+      "group": "Mage scroll: Sword",
+      "prof": "Loot / vendor",
+      "dur": 60,
+      "name": "Scroll of Imbue Spark",
+      "level": 16,
+      "effect": "Sword: chance to reset Fire Blast cooldown when hit in melee",
+      "skill": null,
+      "extra": "Mage only. Check Comprehension and weapon requirements; deciphered consumable, not a learned spell.",
+      "id": 336,
+      "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez_color2"
+    },
+    {
+      "group": "Mage scroll: Staff",
+      "prof": "Loot / vendor",
+      "dur": 60,
+      "name": "Scroll of Imbue Accuracy",
+      "level": 25,
+      "effect": "Staff: +0.5% spell hit",
+      "skill": null,
+      "extra": "Mage only. Check Comprehension and weapon requirements; deciphered consumable, not a learned spell.",
+      "id": 337,
+      "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez_color4"
+    },
+    {
+      "group": "Mage scroll: Staff",
+      "prof": "Loot / vendor",
+      "dur": 60,
+      "name": "Scroll of Imbue Quickening",
+      "level": 25,
+      "effect": "Staff: damaging spells can increase wand attack speed",
+      "skill": null,
+      "extra": "Mage only. Check Comprehension and weapon requirements; deciphered consumable, not a learned spell.",
+      "id": 338,
+      "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez_color4"
+    },
+    {
+      "group": "Mage scroll: Staff",
+      "prof": "Loot / vendor",
+      "dur": 60,
+      "name": "Scroll of Imbue Balefrost",
+      "level": 25,
+      "effect": "Staff: -3 Frost resistance on spell targets",
+      "skill": null,
+      "extra": "Mage only. Check Comprehension and weapon requirements; deciphered consumable, not a learned spell.",
+      "id": 339,
+      "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez"
+    },
+    {
+      "group": "Mage scroll: Staff",
+      "prof": "Loot / vendor",
+      "dur": 60,
+      "name": "Scroll of Imbue Flame",
+      "level": 25,
+      "effect": "Staff: up to +12 Fire spell damage",
+      "skill": null,
+      "extra": "Mage only. Check Comprehension and weapon requirements; deciphered consumable, not a learned spell.",
+      "id": 340,
+      "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez_color2"
+    },
+    {
+      "group": "Mage scroll: Dagger",
+      "prof": "Loot / vendor",
+      "dur": 60,
+      "name": "Scroll of Imbue Manablade",
+      "level": 25,
+      "effect": "Dagger: chance to restore mana on hit",
+      "skill": null,
+      "extra": "Mage only. Check Comprehension and weapon requirements; deciphered consumable, not a learned spell.",
+      "id": 341,
+      "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez_color4"
+    },
+    {
+      "group": "Mage scroll: Staff",
+      "prof": "Loot / vendor",
+      "dur": 60,
+      "name": "Scroll of Imbue Greater Flame",
+      "level": 46,
+      "effect": "Staff: up to +20 Fire spell damage",
+      "skill": null,
+      "extra": "Mage only. Check Comprehension and weapon requirements; deciphered consumable, not a learned spell.",
+      "id": 342,
+      "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez_color2"
+    },
+    {
+      "group": "Mage scroll: Staff",
+      "prof": "Loot / vendor",
+      "dur": 60,
+      "name": "Scroll of Imbue Greater Frost",
+      "level": 46,
+      "effect": "Staff: up to +20 Frost spell damage",
+      "skill": null,
+      "extra": "Mage only. Check Comprehension and weapon requirements; deciphered consumable, not a learned spell.",
+      "id": 343,
+      "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez"
+    },
+    {
+      "group": "Mage scroll: Staff",
+      "prof": "Loot / vendor",
+      "dur": 60,
+      "name": "Scroll of Imbue Precision",
+      "level": 46,
+      "effect": "Staff: +1% critical hit chance",
+      "skill": null,
+      "extra": "Mage only. Check Comprehension and weapon requirements; deciphered consumable, not a learned spell.",
+      "id": 344,
+      "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez_color4"
+    },
+    {
+      "group": "Mage scroll: Combat",
+      "prof": "Loot / vendor",
+      "dur": 0,
+      "name": "Scroll of Cryoblast",
+      "level": 16,
+      "effect": "115–129 Frost damage in a 5 yd radius at level 25",
+      "skill": null,
+      "extra": "Mage only. Check Comprehension and weapon requirements; deciphered consumable, not a learned spell.",
+      "id": 345,
+      "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez"
+    },
+    {
+      "group": "Mage scroll: Combat",
+      "prof": "Loot / vendor",
+      "dur": 0,
+      "name": "Scroll of Greater Cryoblast",
+      "level": 46,
+      "effect": "448–568 Frost damage in a 5 yd radius",
+      "skill": null,
+      "extra": "Mage only. Check Comprehension and weapon requirements; deciphered consumable, not a learned spell.",
+      "id": 346,
+      "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez"
+    },
+    {
+      "group": "Mage scroll: Recovery",
+      "prof": "Loot / vendor",
+      "dur": 0.06666666666666667,
+      "name": "Scroll of Minor Evocation",
+      "level": 1,
+      "effect": "Restores 300 mana over 4 sec",
+      "skill": null,
+      "extra": "Mage only. Check Comprehension and weapon requirements; deciphered consumable, not a learned spell.",
+      "id": 347,
+      "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez_color3"
     }
   ],
   "itemIds": {
@@ -3655,7 +4470,74 @@
     "Tender Wolf Steak": 18045,
     "Raging Raptor Ribs": 250073,
     "Prehistoric Pulled Raptor": 250075,
-    "Runn Tum Tuber Surprise": 18254
+    "Runn Tum Tuber Surprise": 18254,
+    "Boiled Clams": 5525,
+    "Goblin Deviled Clams": 5527,
+    "Soothing Turtle Bisque": 3729,
+    "Giant Clam Scorcho": 6038,
+    "Carrion Surprise": 12213,
+    "Mystery Stew": 12214,
+    "Undermine Clam Chowder": 16766,
+    "Clamlette Surprise": 16971,
+    "Pincer Bites": 263512,
+    "Westfall Stew": 733,
+    "Sweetpaw Jam": 267341,
+    "Loch Frenzy Delight": 6316,
+    "Bristle Whisker Catfish": 4593,
+    "Fillet of Frenzy": 5476,
+    "Rockscale Cod": 4594,
+    "Spinefin Halibut": 8957,
+    "Filet of Redgill": 13930,
+    "Scroll of Protection": 3013,
+    "Scroll of Protection II": 1478,
+    "Scroll of Protection III": 4421,
+    "Scroll of Protection IV": 10305,
+    "Scroll of Spirit": 1181,
+    "Scroll of Spirit II": 1712,
+    "Scroll of Spirit III": 4424,
+    "Scroll of Spirit IV": 10306,
+    "Linen Bandage": 1251,
+    "Heavy Linen Bandage": 2581,
+    "Wool Bandage": 3530,
+    "Heavy Wool Bandage": 3531,
+    "Silk Bandage": 6450,
+    "Heavy Silk Bandage": 6451,
+    "Mageweave Bandage": 8544,
+    "Heavy Mageweave Bandage": 8545,
+    "Runecloth Bandage": 14529,
+    "Heavy Runecloth Bandage": 14530,
+    "Simple Poultice": 255716,
+    "Clever Poultice": 255717,
+    "Superior Poultice": 255718,
+    "Powerful Poultice": 255719,
+    "Woolen Tourniquet": 255720,
+    "Leather Tourniquet": 255721,
+    "Surgical Tourniquet": 255722,
+    "Anti-Venom": 6452,
+    "Strong Anti-Venom": 6453,
+    "Potent Anti-Venom": 255715,
+    "Powerful Anti-Venom": 19440,
+    "Scroll of Imbue Lesser Flame": 274947,
+    "Scroll of Imbue Chillknife": 275067,
+    "Scroll of Rat Familiar": 275069,
+    "Scroll of Frog Familiar": 277483,
+    "Scroll of Cat Familiar": 277493,
+    "Scroll of Imbue Frost": 277485,
+    "Scroll of Imbue Striking": 277486,
+    "Scroll of Imbue Baleflame": 277487,
+    "Scroll of Imbue Iceknife": 277488,
+    "Scroll of Imbue Spark": 277489,
+    "Scroll of Imbue Accuracy": 277494,
+    "Scroll of Imbue Quickening": 277495,
+    "Scroll of Imbue Balefrost": 277496,
+    "Scroll of Imbue Flame": 277497,
+    "Scroll of Imbue Manablade": 277498,
+    "Scroll of Imbue Greater Flame": 277500,
+    "Scroll of Imbue Greater Frost": 277501,
+    "Scroll of Imbue Precision": 277502,
+    "Scroll of Cryoblast": 217495,
+    "Scroll of Greater Cryoblast": 277499,
+    "Scroll of Minor Evocation": 213564
   },
   "materialIds": {
     "Oily Blackmouth": 6358,
@@ -3803,7 +4685,35 @@
     "Thunder Lizard Tail": 5470,
     "Heavy Kodo Meat": 12204,
     "Tender Wolf Meat": 12208,
-    "Runn Tum Tuber": 18255
+    "Runn Tum Tuber": 18255,
+    "Tangy Clam Meat": 5504,
+    "Giant Clam Meat": 4655,
+    "Skin of Dwarven Stout": 2596,
+    "Stringy Vulture Meat": 729,
+    "Goretusk Snout": 731,
+    "Hyjal Berries": 249796,
+    "Raw Loch Frenzy": 6317,
+    "Raw Bristle Whisker Catfish": 6308,
+    "Soft Frenzy Flesh": 5468,
+    "Raw Rockscale Cod": 6362,
+    "Raw Spinefin Halibut": 8959,
+    "Raw Redgill": 13758,
+    "Linen Cloth": 2589,
+    "Wool Cloth": 2592,
+    "Silk Cloth": 4306,
+    "Mageweave Cloth": 4338,
+    "Runecloth": 14047,
+    "Bottle of Dalaran Noir": 2723,
+    "Thunder Ale": 2686,
+    "Essence of Water": 7080,
+    "Flagon of Dwarven Honeymead": 2594,
+    "Fine Thread": 2321,
+    "Thick Leather": 4304,
+    "Silken Thread": 4291,
+    "Rugged Leather": 8170,
+    "Heavy Silken Thread": 8343,
+    "Swollen Venom Sac": 255645,
+    "Huge Venom Sac": 19441
   },
   "recipes": {
     "Elixir of Giant Growth": [
@@ -5906,6 +6816,291 @@
         "Soothing Spices": 1
       },
       22761
+    ],
+    "Boiled Clams": [
+      1,
+      {
+        "Clam Meat": 1,
+        "Refreshing Spring Water": 1
+      },
+      6499
+    ],
+    "Goblin Deviled Clams": [
+      1,
+      {
+        "Tangy Clam Meat": 1,
+        "Hot Spices": 1
+      },
+      6500
+    ],
+    "Soothing Turtle Bisque": [
+      1,
+      {
+        "Turtle Meat": 1,
+        "Soothing Spices": 1
+      },
+      3400
+    ],
+    "Giant Clam Scorcho": [
+      1,
+      {
+        "Giant Clam Meat": 1,
+        "Hot Spices": 1
+      },
+      7213
+    ],
+    "Carrion Surprise": [
+      1,
+      {
+        "Mystery Meat": 1,
+        "Hot Spices": 1
+      },
+      15863
+    ],
+    "Mystery Stew": [
+      1,
+      {
+        "Mystery Meat": 1,
+        "Skin of Dwarven Stout": 1
+      },
+      15865
+    ],
+    "Undermine Clam Chowder": [
+      2,
+      {
+        "Zesty Clam Meat": 2,
+        "Hot Spices": 1,
+        "Ice Cold Milk": 1
+      },
+      20626
+    ],
+    "Pincer Bites": [
+      1,
+      {
+        "Crawler Claw": 1,
+        "Mild Spices": 1
+      },
+      1270635
+    ],
+    "Westfall Stew": [
+      1,
+      {
+        "Stringy Vulture Meat": 1,
+        "Murloc Eye": 1,
+        "Goretusk Snout": 1
+      },
+      2543
+    ],
+    "Sweetpaw Jam": [
+      1,
+      {
+        "Hyjal Berries": 3,
+        "Soothing Spices": 1
+      },
+      1294014
+    ],
+    "Loch Frenzy Delight": [
+      1,
+      {
+        "Raw Loch Frenzy": 1,
+        "Mild Spices": 1
+      },
+      7754
+    ],
+    "Bristle Whisker Catfish": [
+      1,
+      {
+        "Raw Bristle Whisker Catfish": 1
+      },
+      7755
+    ],
+    "Fillet of Frenzy": [
+      2,
+      {
+        "Soft Frenzy Flesh": 1,
+        "Mild Spices": 1
+      },
+      6415
+    ],
+    "Rockscale Cod": [
+      1,
+      {
+        "Raw Rockscale Cod": 1
+      },
+      7828
+    ],
+    "Spinefin Halibut": [
+      1,
+      {
+        "Raw Spinefin Halibut": 1
+      },
+      1247741
+    ],
+    "Filet of Redgill": [
+      1,
+      {
+        "Raw Redgill": 1
+      },
+      18241
+    ],
+    "Linen Bandage": [
+      1,
+      {
+        "Linen Cloth": 1
+      },
+      3275
+    ],
+    "Heavy Linen Bandage": [
+      1,
+      {
+        "Linen Cloth": 2
+      },
+      3276
+    ],
+    "Wool Bandage": [
+      1,
+      {
+        "Wool Cloth": 1
+      },
+      3277
+    ],
+    "Heavy Wool Bandage": [
+      1,
+      {
+        "Wool Cloth": 2
+      },
+      3278
+    ],
+    "Silk Bandage": [
+      1,
+      {
+        "Silk Cloth": 1
+      },
+      7928
+    ],
+    "Heavy Silk Bandage": [
+      1,
+      {
+        "Silk Cloth": 2
+      },
+      7929
+    ],
+    "Mageweave Bandage": [
+      1,
+      {
+        "Mageweave Cloth": 1
+      },
+      10840
+    ],
+    "Heavy Mageweave Bandage": [
+      1,
+      {
+        "Mageweave Cloth": 2
+      },
+      10841
+    ],
+    "Runecloth Bandage": [
+      1,
+      {
+        "Runecloth": 1
+      },
+      18629
+    ],
+    "Heavy Runecloth Bandage": [
+      1,
+      {
+        "Runecloth": 2
+      },
+      18630
+    ],
+    "Simple Poultice": [
+      3,
+      {
+        "Spider Ichor": 1,
+        "Mild Spices": 1,
+        "Bottle of Dalaran Noir": 1
+      },
+      1259342
+    ],
+    "Clever Poultice": [
+      3,
+      {
+        "Murloc Fin": 1,
+        "Soothing Spices": 1,
+        "Thunder Ale": 1
+      },
+      1259343
+    ],
+    "Superior Poultice": [
+      3,
+      {
+        "Elemental Water": 1,
+        "Hot Spices": 1,
+        "Skin of Dwarven Stout": 1
+      },
+      1259344
+    ],
+    "Powerful Poultice": [
+      3,
+      {
+        "Essence of Water": 1,
+        "Hot Spices": 1,
+        "Flagon of Dwarven Honeymead": 1
+      },
+      1259345
+    ],
+    "Woolen Tourniquet": [
+      1,
+      {
+        "Wool Cloth": 2,
+        "Fine Thread": 2
+      },
+      1259347
+    ],
+    "Leather Tourniquet": [
+      1,
+      {
+        "Thick Leather": 2,
+        "Silken Thread": 2
+      },
+      1259348
+    ],
+    "Surgical Tourniquet": [
+      1,
+      {
+        "Rugged Leather": 2,
+        "Runecloth": 2,
+        "Heavy Silken Thread": 2
+      },
+      1259349
+    ],
+    "Anti-Venom": [
+      3,
+      {
+        "Small Venom Sac": 1
+      },
+      7934
+    ],
+    "Strong Anti-Venom": [
+      3,
+      {
+        "Large Venom Sac": 1
+      },
+      7935
+    ],
+    "Potent Anti-Venom": [
+      3,
+      {
+        "Swollen Venom Sac": 1
+      },
+      1259341
+    ],
+    "Powerful Anti-Venom": [
+      3,
+      {
+        "Huge Venom Sac": 1
+      },
+      23787
     ]
   },
   "intermediateRecipeItems": [
@@ -8406,6 +9601,365 @@
         "8845": 1,
         "8925": 1
       }
+    ],
+    "Boiled Clams": [
+      "Cooking",
+      6499,
+      50,
+      1,
+      {
+        "159": 1,
+        "5503": 1
+      }
+    ],
+    "Goblin Deviled Clams": [
+      "Cooking",
+      6500,
+      125,
+      1,
+      {
+        "2692": 1,
+        "5504": 1
+      }
+    ],
+    "Soothing Turtle Bisque": [
+      "Cooking",
+      3400,
+      175,
+      1,
+      {
+        "3712": 1,
+        "3713": 1
+      }
+    ],
+    "Giant Clam Scorcho": [
+      "Cooking",
+      7213,
+      175,
+      1,
+      {
+        "2692": 1,
+        "4655": 1
+      }
+    ],
+    "Carrion Surprise": [
+      "Cooking",
+      15863,
+      175,
+      1,
+      {
+        "2692": 1,
+        "12037": 1
+      }
+    ],
+    "Mystery Stew": [
+      "Cooking",
+      15865,
+      175,
+      1,
+      {
+        "2596": 1,
+        "12037": 1
+      }
+    ],
+    "Undermine Clam Chowder": [
+      "Cooking",
+      20626,
+      225,
+      2,
+      {
+        "1179": 1,
+        "2692": 1,
+        "7974": 2
+      }
+    ],
+    "Pincer Bites": [
+      "Cooking",
+      1270635,
+      35,
+      1,
+      {
+        "2675": 1,
+        "2678": 1
+      }
+    ],
+    "Westfall Stew": [
+      "Cooking",
+      2543,
+      75,
+      1,
+      {
+        "729": 1,
+        "730": 1,
+        "731": 1
+      }
+    ],
+    "Sweetpaw Jam": [
+      "Cooking",
+      1294014,
+      275,
+      1,
+      {
+        "3713": 1,
+        "249796": 3
+      }
+    ],
+    "Loch Frenzy Delight": [
+      "Cooking",
+      7754,
+      50,
+      1,
+      {
+        "2678": 1,
+        "6317": 1
+      }
+    ],
+    "Bristle Whisker Catfish": [
+      "Cooking",
+      7755,
+      100,
+      1,
+      {
+        "6308": 1
+      }
+    ],
+    "Fillet of Frenzy": [
+      "Cooking",
+      6415,
+      50,
+      2,
+      {
+        "2678": 1,
+        "5468": 1
+      }
+    ],
+    "Rockscale Cod": [
+      "Cooking",
+      7828,
+      175,
+      1,
+      {
+        "6362": 1
+      }
+    ],
+    "Spinefin Halibut": [
+      "Cooking",
+      1247741,
+      210,
+      1,
+      {
+        "8959": 1
+      }
+    ],
+    "Filet of Redgill": [
+      "Cooking",
+      18241,
+      225,
+      1,
+      {
+        "13758": 1
+      }
+    ],
+    "Linen Bandage": [
+      "FirstAid",
+      3275,
+      1,
+      1,
+      {
+        "2589": 1
+      }
+    ],
+    "Heavy Linen Bandage": [
+      "FirstAid",
+      3276,
+      40,
+      1,
+      {
+        "2589": 2
+      }
+    ],
+    "Wool Bandage": [
+      "FirstAid",
+      3277,
+      80,
+      1,
+      {
+        "2592": 1
+      }
+    ],
+    "Heavy Wool Bandage": [
+      "FirstAid",
+      3278,
+      115,
+      1,
+      {
+        "2592": 2
+      }
+    ],
+    "Silk Bandage": [
+      "FirstAid",
+      7928,
+      150,
+      1,
+      {
+        "4306": 1
+      }
+    ],
+    "Heavy Silk Bandage": [
+      "FirstAid",
+      7929,
+      180,
+      1,
+      {
+        "4306": 2
+      }
+    ],
+    "Mageweave Bandage": [
+      "FirstAid",
+      10840,
+      210,
+      1,
+      {
+        "4338": 1
+      }
+    ],
+    "Heavy Mageweave Bandage": [
+      "FirstAid",
+      10841,
+      240,
+      1,
+      {
+        "4338": 2
+      }
+    ],
+    "Runecloth Bandage": [
+      "FirstAid",
+      18629,
+      260,
+      1,
+      {
+        "14047": 1
+      }
+    ],
+    "Heavy Runecloth Bandage": [
+      "FirstAid",
+      18630,
+      290,
+      1,
+      {
+        "14047": 2
+      }
+    ],
+    "Simple Poultice": [
+      "FirstAid",
+      1259342,
+      90,
+      3,
+      {
+        "2678": 1,
+        "2723": 1,
+        "3174": 1
+      }
+    ],
+    "Clever Poultice": [
+      "FirstAid",
+      1259343,
+      140,
+      3,
+      {
+        "1468": 1,
+        "2686": 1,
+        "3713": 1
+      }
+    ],
+    "Superior Poultice": [
+      "FirstAid",
+      1259344,
+      210,
+      3,
+      {
+        "2596": 1,
+        "2692": 1,
+        "7070": 1
+      }
+    ],
+    "Powerful Poultice": [
+      "FirstAid",
+      1259345,
+      280,
+      3,
+      {
+        "2594": 1,
+        "2692": 1,
+        "7080": 1
+      }
+    ],
+    "Woolen Tourniquet": [
+      "FirstAid",
+      1259347,
+      120,
+      1,
+      {
+        "2321": 2,
+        "2592": 2
+      }
+    ],
+    "Leather Tourniquet": [
+      "FirstAid",
+      1259348,
+      200,
+      1,
+      {
+        "4291": 2,
+        "4304": 2
+      }
+    ],
+    "Surgical Tourniquet": [
+      "FirstAid",
+      1259349,
+      265,
+      1,
+      {
+        "8170": 2,
+        "8343": 2,
+        "14047": 2
+      }
+    ],
+    "Anti-Venom": [
+      "FirstAid",
+      7934,
+      80,
+      3,
+      {
+        "1475": 1
+      }
+    ],
+    "Strong Anti-Venom": [
+      "FirstAid",
+      7935,
+      130,
+      3,
+      {
+        "1288": 1
+      }
+    ],
+    "Potent Anti-Venom": [
+      "FirstAid",
+      1259341,
+      215,
+      3,
+      {
+        "255645": 1
+      }
+    ],
+    "Powerful Anti-Venom": [
+      "FirstAid",
+      23787,
+      300,
+      3,
+      {
+        "19441": 1
+      }
     ]
   },
   "ofaRecipeCrosswalk": {
@@ -8421,6 +9975,13 @@
         "Cooking",
         2542,
         50
+      ]
+    ],
+    "733": [
+      [
+        "Cooking",
+        2543,
+        75
       ]
     ],
     "787": [
@@ -8456,6 +10017,13 @@
         "Cooking",
         2547,
         100
+      ]
+    ],
+    "1251": [
+      [
+        "FirstAid",
+        3275,
+        1
       ]
     ],
     "1710": [
@@ -8507,6 +10075,13 @@
         60
       ]
     ],
+    "2581": [
+      [
+        "FirstAid",
+        3276,
+        40
+      ]
+    ],
     "2680": [
       [
         "Cooking",
@@ -8528,6 +10103,13 @@
         85
       ]
     ],
+    "2683": [
+      [
+        "Cooking",
+        2544,
+        75
+      ]
+    ],
     "2684": [
       [
         "Cooking",
@@ -8540,6 +10122,13 @@
         "Cooking",
         2548,
         110
+      ]
+    ],
+    "2687": [
+      [
+        "Cooking",
+        2546,
+        80
       ]
     ],
     "2862": [
@@ -8563,6 +10152,20 @@
         100
       ]
     ],
+    "2888": [
+      [
+        "Cooking",
+        2795,
+        25
+      ]
+    ],
+    "3220": [
+      [
+        "Cooking",
+        3371,
+        60
+      ]
+    ],
     "3239": [
       [
         "Blacksmithing",
@@ -8582,6 +10185,13 @@
         "Blacksmithing",
         3117,
         100
+      ]
+    ],
+    "3382": [
+      [
+        "Alchemy",
+        3170,
+        15
       ]
     ],
     "3383": [
@@ -8647,6 +10257,20 @@
         150
       ]
     ],
+    "3530": [
+      [
+        "FirstAid",
+        3277,
+        80
+      ]
+    ],
+    "3531": [
+      [
+        "FirstAid",
+        3278,
+        115
+      ]
+    ],
     "3662": [
       [
         "Cooking",
@@ -8659,6 +10283,13 @@
         "Cooking",
         3372,
         90
+      ]
+    ],
+    "3664": [
+      [
+        "Cooking",
+        3373,
+        120
       ]
     ],
     "3665": [
@@ -8675,11 +10306,32 @@
         110
       ]
     ],
+    "3726": [
+      [
+        "Cooking",
+        3397,
+        110
+      ]
+    ],
+    "3727": [
+      [
+        "Cooking",
+        3398,
+        125
+      ]
+    ],
     "3728": [
       [
         "Cooking",
         3399,
         150
+      ]
+    ],
+    "3729": [
+      [
+        "Cooking",
+        3400,
+        175
       ]
     ],
     "3823": [
@@ -8752,6 +10404,20 @@
         50
       ]
     ],
+    "4593": [
+      [
+        "Cooking",
+        7755,
+        100
+      ]
+    ],
+    "4594": [
+      [
+        "Cooking",
+        7828,
+        175
+      ]
+    ],
     "4596": [
       [
         "Alchemy",
@@ -8780,11 +10446,60 @@
         10
       ]
     ],
+    "5474": [
+      [
+        "Cooking",
+        6414,
+        35
+      ]
+    ],
+    "5476": [
+      [
+        "Cooking",
+        6415,
+        50
+      ]
+    ],
+    "5477": [
+      [
+        "Cooking",
+        6416,
+        50
+      ]
+    ],
+    "5479": [
+      [
+        "Cooking",
+        6418,
+        100
+      ]
+    ],
+    "5480": [
+      [
+        "Cooking",
+        6419,
+        110
+      ]
+    ],
+    "5525": [
+      [
+        "Cooking",
+        6499,
+        50
+      ]
+    ],
     "5526": [
       [
         "Cooking",
         6501,
         90
+      ]
+    ],
+    "5527": [
+      [
+        "Cooking",
+        6500,
+        125
       ]
     ],
     "5631": [
@@ -8820,6 +10535,13 @@
         "Alchemy",
         7183,
         1
+      ]
+    ],
+    "6038": [
+      [
+        "Cooking",
+        7213,
+        175
       ]
     ],
     "6048": [
@@ -8871,6 +10593,13 @@
         1
       ]
     ],
+    "6316": [
+      [
+        "Cooking",
+        7754,
+        50
+      ]
+    ],
     "6370": [
       [
         "Alchemy",
@@ -8899,6 +10628,34 @@
         140
       ]
     ],
+    "6450": [
+      [
+        "FirstAid",
+        7928,
+        150
+      ]
+    ],
+    "6451": [
+      [
+        "FirstAid",
+        7929,
+        180
+      ]
+    ],
+    "6452": [
+      [
+        "FirstAid",
+        7934,
+        80
+      ]
+    ],
+    "6453": [
+      [
+        "FirstAid",
+        7935,
+        130
+      ]
+    ],
     "6662": [
       [
         "Alchemy",
@@ -8918,6 +10675,13 @@
         "Cooking",
         8604,
         1
+      ]
+    ],
+    "6890": [
+      [
+        "Cooking",
+        8607,
+        40
       ]
     ],
     "7676": [
@@ -8948,6 +10712,20 @@
         175
       ]
     ],
+    "8544": [
+      [
+        "FirstAid",
+        10840,
+        210
+      ]
+    ],
+    "8545": [
+      [
+        "FirstAid",
+        10841,
+        240
+      ]
+    ],
     "8827": [
       [
         "Alchemy",
@@ -8974,6 +10752,13 @@
         "Alchemy",
         11451,
         205
+      ]
+    ],
+    "8957": [
+      [
+        "Cooking",
+        1247741,
+        210
       ]
     ],
     "9030": [
@@ -9102,11 +10887,46 @@
         175
       ]
     ],
+    "12213": [
+      [
+        "Cooking",
+        15863,
+        175
+      ]
+    ],
+    "12214": [
+      [
+        "Cooking",
+        15865,
+        175
+      ]
+    ],
+    "12215": [
+      [
+        "Cooking",
+        15910,
+        200
+      ]
+    ],
+    "12216": [
+      [
+        "Cooking",
+        15915,
+        225
+      ]
+    ],
     "12217": [
       [
         "Cooking",
         15906,
         200
+      ]
+    ],
+    "12218": [
+      [
+        "Cooking",
+        15933,
+        225
       ]
     ],
     "12224": [
@@ -9270,6 +11090,13 @@
         300
       ]
     ],
+    "13851": [
+      [
+        "Cooking",
+        15856,
+        175
+      ]
+    ],
     "13927": [
       [
         "Cooking",
@@ -9289,6 +11116,13 @@
         "Cooking",
         18242,
         240
+      ]
+    ],
+    "13930": [
+      [
+        "Cooking",
+        18241,
+        225
       ]
     ],
     "13931": [
@@ -9326,6 +11160,27 @@
         275
       ]
     ],
+    "14529": [
+      [
+        "FirstAid",
+        18629,
+        260
+      ]
+    ],
+    "14530": [
+      [
+        "FirstAid",
+        18630,
+        290
+      ]
+    ],
+    "16766": [
+      [
+        "Cooking",
+        20626,
+        225
+      ]
+    ],
     "17222": [
       [
         "Cooking",
@@ -9340,11 +11195,25 @@
         190
       ]
     ],
+    "18045": [
+      [
+        "Cooking",
+        22480,
+        225
+      ]
+    ],
     "18253": [
       [
         "Alchemy",
         22732,
         300
+      ]
+    ],
+    "18254": [
+      [
+        "Cooking",
+        22761,
+        275
       ]
     ],
     "18262": [
@@ -9359,6 +11228,13 @@
         "Alchemy",
         22808,
         215
+      ]
+    ],
+    "19440": [
+      [
+        "FirstAid",
+        23787,
+        300
       ]
     ],
     "20002": [
@@ -9669,6 +11545,13 @@
         275
       ]
     ],
+    "250073": [
+      [
+        "Cooking",
+        1250150,
+        275
+      ]
+    ],
     "250074": [
       [
         "Cooking",
@@ -9676,11 +11559,25 @@
         175
       ]
     ],
+    "250075": [
+      [
+        "Cooking",
+        1250152,
+        275
+      ]
+    ],
     "250076": [
       [
         "Cooking",
         1250153,
         225
+      ]
+    ],
+    "250077": [
+      [
+        "Cooking",
+        1250154,
+        75
       ]
     ],
     "250078": [
@@ -9695,6 +11592,13 @@
         "Cooking",
         1250156,
         25
+      ]
+    ],
+    "250080": [
+      [
+        "Cooking",
+        1250157,
+        75
       ]
     ],
     "250081": [
@@ -9837,6 +11741,13 @@
         65
       ]
     ],
+    "250346": [
+      [
+        "Alchemy",
+        1250795,
+        115
+      ]
+    ],
     "250347": [
       [
         "Alchemy",
@@ -9849,6 +11760,13 @@
         "Alchemy",
         1250797,
         275
+      ]
+    ],
+    "250349": [
+      [
+        "Alchemy",
+        1250798,
+        150
       ]
     ],
     "250350": [
@@ -9870,6 +11788,13 @@
         "Alchemy",
         1250801,
         95
+      ]
+    ],
+    "250354": [
+      [
+        "Alchemy",
+        1250802,
+        135
       ]
     ],
     "250932": [
@@ -10005,6 +11930,13 @@
         275
       ]
     ],
+    "250951": [
+      [
+        "Alchemy",
+        1251749,
+        265
+      ]
+    ],
     "250953": [
       [
         "Alchemy",
@@ -10024,6 +11956,83 @@
         "Alchemy",
         1251753,
         280
+      ]
+    ],
+    "255715": [
+      [
+        "FirstAid",
+        1259341,
+        215
+      ]
+    ],
+    "255716": [
+      [
+        "FirstAid",
+        1259342,
+        90
+      ]
+    ],
+    "255717": [
+      [
+        "FirstAid",
+        1259343,
+        140
+      ]
+    ],
+    "255718": [
+      [
+        "FirstAid",
+        1259344,
+        210
+      ]
+    ],
+    "255719": [
+      [
+        "FirstAid",
+        1259345,
+        280
+      ]
+    ],
+    "255720": [
+      [
+        "FirstAid",
+        1259347,
+        120
+      ]
+    ],
+    "255721": [
+      [
+        "FirstAid",
+        1259348,
+        200
+      ]
+    ],
+    "255722": [
+      [
+        "FirstAid",
+        1259349,
+        265
+      ]
+    ],
+    "263509": [
+      [
+        "Cooking",
+        1270633,
+        25
+      ]
+    ],
+    "263512": [
+      [
+        "Cooking",
+        1270635,
+        35
+      ]
+    ],
+    "267341": [
+      [
+        "Cooking",
+        1294014,
+        275
       ]
     ],
     "274273": [
@@ -10061,160 +12070,6 @@
         200
       ]
     ],
-    "250951": [
-      [
-        "Alchemy",
-        1251749,
-        265
-      ]
-    ],
-    "286152": [
-      [
-        "Cooking",
-        1319313,
-        225
-      ]
-    ],
-    "3382": [
-      [
-        "Alchemy",
-        3170,
-        15
-      ]
-    ],
-    "250346": [
-      [
-        "Alchemy",
-        1250795,
-        115
-      ]
-    ],
-    "250354": [
-      [
-        "Alchemy",
-        1250802,
-        135
-      ]
-    ],
-    "250349": [
-      [
-        "Alchemy",
-        1250798,
-        150
-      ]
-    ],
-    "2683": [
-      [
-        "Cooking",
-        2544,
-        75
-      ]
-    ],
-    "2687": [
-      [
-        "Cooking",
-        2546,
-        80
-      ]
-    ],
-    "263509": [
-      [
-        "Cooking",
-        1270633,
-        25
-      ]
-    ],
-    "2888": [
-      [
-        "Cooking",
-        2795,
-        25
-      ]
-    ],
-    "5474": [
-      [
-        "Cooking",
-        6414,
-        35
-      ]
-    ],
-    "6890": [
-      [
-        "Cooking",
-        8607,
-        40
-      ]
-    ],
-    "5477": [
-      [
-        "Cooking",
-        6416,
-        50
-      ]
-    ],
-    "3220": [
-      [
-        "Cooking",
-        3371,
-        60
-      ]
-    ],
-    "250080": [
-      [
-        "Cooking",
-        1250157,
-        75
-      ]
-    ],
-    "250077": [
-      [
-        "Cooking",
-        1250154,
-        75
-      ]
-    ],
-    "5479": [
-      [
-        "Cooking",
-        6418,
-        100
-      ]
-    ],
-    "3726": [
-      [
-        "Cooking",
-        3397,
-        110
-      ]
-    ],
-    "5480": [
-      [
-        "Cooking",
-        6419,
-        110
-      ]
-    ],
-    "3664": [
-      [
-        "Cooking",
-        3373,
-        120
-      ]
-    ],
-    "3727": [
-      [
-        "Cooking",
-        3398,
-        125
-      ]
-    ],
-    "13851": [
-      [
-        "Cooking",
-        15856,
-        175
-      ]
-    ],
     "274976": [
       [
         "Cooking",
@@ -10222,53 +12077,11 @@
         185
       ]
     ],
-    "12215": [
+    "286152": [
       [
         "Cooking",
-        15910,
-        200
-      ]
-    ],
-    "12218": [
-      [
-        "Cooking",
-        15933,
+        1319313,
         225
-      ]
-    ],
-    "12216": [
-      [
-        "Cooking",
-        15915,
-        225
-      ]
-    ],
-    "18045": [
-      [
-        "Cooking",
-        22480,
-        225
-      ]
-    ],
-    "250073": [
-      [
-        "Cooking",
-        1250150,
-        275
-      ]
-    ],
-    "250075": [
-      [
-        "Cooking",
-        1250152,
-        275
-      ]
-    ],
-    "18254": [
-      [
-        "Cooking",
-        22761,
-        275
       ]
     ]
   },
@@ -13095,6 +14908,458 @@
         "Nina Surefire",
         "Redridge Mountains",
         "A"
+      ]
+    ],
+    "Boiled Clams": [
+      [
+        "Trainer",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "Goblin Deviled Clams": [
+      [
+        "Trainer",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "Soothing Turtle Bisque": [
+      [
+        "Quest",
+        "Soothing Turtle Bisque",
+        "",
+        ""
+      ],
+      [
+        "Quest",
+        "Soothing Turtle Bisque",
+        "",
+        ""
+      ]
+    ],
+    "Giant Clam Scorcho": [
+      [
+        "Vendor",
+        "Kelsey Yance",
+        "Stranglethorn Vale",
+        "AH"
+      ]
+    ],
+    "Carrion Surprise": [
+      [
+        "Vendor",
+        "Banalash",
+        "Swamp of Sorrows",
+        "H"
+      ],
+      [
+        "Vendor",
+        "Ogg'marr",
+        "Dustwallow Marsh",
+        "H"
+      ],
+      [
+        "Vendor",
+        "Kireena",
+        "Desolace",
+        "H"
+      ],
+      [
+        "Vendor",
+        "Vendor-Tron 1000",
+        "",
+        "AH"
+      ]
+    ],
+    "Mystery Stew": [
+      [
+        "Vendor",
+        "Helenia Olden",
+        "Dustwallow Marsh",
+        "A"
+      ],
+      [
+        "Vendor",
+        "Janet Hommers",
+        "Desolace",
+        "A"
+      ],
+      [
+        "Vendor",
+        "Super-Seller 680",
+        "",
+        "AH"
+      ]
+    ],
+    "Undermine Clam Chowder": [
+      [
+        "Vendor",
+        "Jabbey",
+        "Tanaris",
+        "AH"
+      ]
+    ],
+    "Pincer Bites": [
+      [
+        "Quest",
+        "Crab Season",
+        "",
+        ""
+      ]
+    ],
+    "Westfall Stew": [
+      [
+        "Vendor",
+        "Kendor Kabonka",
+        "Stormwind City",
+        "A"
+      ],
+      [
+        "Quest",
+        "Westfall Stew",
+        "",
+        ""
+      ]
+    ],
+    "Sweetpaw Jam": [
+      [
+        "Vendor",
+        "Dala Fairmaw",
+        "Mount Hyjal",
+        ""
+      ]
+    ],
+    "Loch Frenzy Delight": [
+      [
+        "Vendor",
+        "Khara Deepwater",
+        "Loch Modan",
+        "A"
+      ]
+    ],
+    "Bristle Whisker Catfish": [
+      [
+        "Vendor",
+        "Lindea Rabonne",
+        "Hillsbrad Foothills",
+        "A"
+      ],
+      [
+        "Vendor",
+        "Derak Nightfall",
+        "Hillsbrad Foothills",
+        "H"
+      ],
+      [
+        "Vendor",
+        "Naal Mistrunner",
+        "Thunder Bluff",
+        "H"
+      ],
+      [
+        "Vendor",
+        "Sewa Mistrunner",
+        "Thunder Bluff",
+        "H"
+      ],
+      [
+        "Vendor",
+        "Kilxx",
+        "The Barrens",
+        "AH"
+      ],
+      [
+        "Vendor",
+        "Ronald Burch",
+        "Undercity",
+        "H"
+      ]
+    ],
+    "Fillet of Frenzy": [
+      [
+        "Vendor",
+        "Laird",
+        "Darkshore",
+        "A"
+      ]
+    ],
+    "Rockscale Cod": [
+      [
+        "Vendor",
+        "Lindea Rabonne",
+        "Hillsbrad Foothills",
+        "A"
+      ],
+      [
+        "Vendor",
+        "Kelsey Yance",
+        "Stranglethorn Vale",
+        "AH"
+      ],
+      [
+        "Vendor",
+        "Stuart Fleming",
+        "Wetlands",
+        "A"
+      ],
+      [
+        "Vendor",
+        "Shankys",
+        "Orgrimmar",
+        "H"
+      ],
+      [
+        "Vendor",
+        "Heldan Galesong",
+        "Darkshore",
+        "A"
+      ],
+      [
+        "Vendor",
+        "Lizbeth Cromwell",
+        "Undercity",
+        "H"
+      ]
+    ],
+    "Spinefin Halibut": [
+      [
+        "Acquisition unconfirmed",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "Filet of Redgill": [
+      [
+        "Vendor",
+        "Kelsey Yance",
+        "Stranglethorn Vale",
+        "AH"
+      ]
+    ],
+    "Linen Bandage": [
+      [
+        "Starting recipe",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "Heavy Linen Bandage": [
+      [
+        "Trainer",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "Wool Bandage": [
+      [
+        "Trainer",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "Heavy Wool Bandage": [
+      [
+        "Trainer",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "Silk Bandage": [
+      [
+        "Trainer",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "Heavy Silk Bandage": [
+      [
+        "Vendor",
+        "Deneb Walker",
+        "Arathi Highlands",
+        "A"
+      ],
+      [
+        "Vendor",
+        "Balai Lok'Wein",
+        "Dustwallow Marsh",
+        "H"
+      ]
+    ],
+    "Mageweave Bandage": [
+      [
+        "Vendor",
+        "Deneb Walker",
+        "Arathi Highlands",
+        "A"
+      ],
+      [
+        "Vendor",
+        "Balai Lok'Wein",
+        "Dustwallow Marsh",
+        "H"
+      ]
+    ],
+    "Heavy Mageweave Bandage": [
+      [
+        "Acquisition unconfirmed",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "Runecloth Bandage": [
+      [
+        "Acquisition unconfirmed",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "Heavy Runecloth Bandage": [
+      [
+        "Acquisition unconfirmed",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "Simple Poultice": [
+      [
+        "Trainer",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "Clever Poultice": [
+      [
+        "Drop",
+        "Defias Enchanter",
+        "Duskwood",
+        ""
+      ]
+    ],
+    "Superior Poultice": [
+      [
+        "Drop",
+        "Syndicate Sentry",
+        "Alterac Mountains",
+        ""
+      ]
+    ],
+    "Powerful Poultice": [
+      [
+        "Quest",
+        "Transmuted Tincture",
+        "",
+        ""
+      ]
+    ],
+    "Woolen Tourniquet": [
+      [
+        "Trainer",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "Leather Tourniquet": [
+      [
+        "Drop",
+        "Shadowforge Tunneler",
+        "Badlands",
+        ""
+      ]
+    ],
+    "Surgical Tourniquet": [
+      [
+        "Drop",
+        "Trash",
+        "Scarlet Monastery: Armory",
+        ""
+      ]
+    ],
+    "Anti-Venom": [
+      [
+        "Trainer",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "Strong Anti-Venom": [
+      [
+        "Drop",
+        "Flesh Eater",
+        "Duskwood",
+        ""
+      ],
+      [
+        "Drop",
+        "Skeletal Warrior",
+        "Duskwood",
+        ""
+      ],
+      [
+        "Drop",
+        "Skeletal Horror",
+        "Duskwood",
+        ""
+      ],
+      [
+        "Drop",
+        "Skeletal Mage",
+        "Duskwood",
+        ""
+      ],
+      [
+        "Drop",
+        "Nightbane Dark Runner",
+        "Duskwood",
+        ""
+      ]
+    ],
+    "Potent Anti-Venom": [
+      [
+        "Drop",
+        "Lost One Muckdweller",
+        "Swamp of Sorrows",
+        ""
+      ]
+    ],
+    "Powerful Anti-Venom": [
+      [
+        "Vendor",
+        "Argent Quartermaster Hasana",
+        "Tirisfal Glades",
+        "AH"
+      ],
+      [
+        "Vendor",
+        "Argent Quartermaster Lightspark",
+        "Western Plaguelands",
+        "AH"
+      ],
+      [
+        "Vendor",
+        "Quartermaster Miranda Breechlock",
+        "Eastern Plaguelands",
+        "AH"
+      ],
+      [
+        "Reputation",
+        "Argent Dawn",
+        "Revered",
+        ""
       ]
     ]
   },
