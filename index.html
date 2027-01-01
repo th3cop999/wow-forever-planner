@@ -173,7 +173,8 @@ main[data-planner-mode=quick] [data-layout-mode=account],main[data-planner-mode=
 #planRows>.panel{margin:0;box-shadow:none;background:#141820}
 #planRows>p{grid-column:1/-1}
 #planRows .buff-badge{display:inline-block;margin:0 5px 4px 0;border:1px solid currentColor;border-radius:4px;padding:2px 7px;font-weight:700;font-size:12px}
-.buff-badge.known,.buff-badge.craft{color:#38BDF8}.buff-badge.buy{color:#F59E0B}.buff-badge.neutral{color:#CBD5E1}
+.buff-badge.known,.buff-badge.craft{color:#38BDF8}
+#planRows .craft-capability{color:#38BDF8;border-color:#38BDF8;background:#141820;font-weight:700;margin:0 4px;vertical-align:middle}.buff-badge.buy{color:#F59E0B}.buff-badge.neutral{color:#CBD5E1}
 #planSelection{display:flex;flex-wrap:wrap;gap:6px 14px;margin:8px 0}
 #dailyShopping h2{margin-bottom:8px}
 #dailyShopping h3{color:#FFD100;margin-top:12px}
@@ -576,6 +577,21 @@ function craftStatus(name,x){
  return {code:'eligible',label:'Can craft · skill '+skill+' / '+required};
 }
 function confirmedMakers(x){return candidateNames(x).filter(n=>craftStatus(n,x).code==='eligible')}
+// Display-only capability; evaluate while previewAccount holds the selected account's state.
+function canAccountCraft(itemName){
+ const item=DB.find(x=>x.name===itemName);
+ if(!item||!recipes[item.name]||referenceOnlyRecipe(item))return false;
+ if(confirmedMakers(item).length>0)return true;
+ const required=skillNumber(confirmedSkill(item)??item.skill??ofaSupportedSkill(item),1);
+ if(required===null)return false;
+ const sources=ofaAcquisition[item.name]??[],research=recipeResearch[item.name]??'';
+ const trainerSource=t=>['Trainer','Starting recipe'].includes(t);
+ const standard=sources.length>0?sources.every(r=>trainerSource(r[0])):/^(?:Trainer|Starting recipe|Starter recipe) reported(?:;|$)/i.test(research)||item.extra?.includes('Learned from an Alchemy trainer.');
+ return candidateNames(item).some(id=>{
+  const skill=professionSkill(id,item.prof),learned=learnedRecipe(id,item).status;
+  return skill!==null&&skill>=required&&learned!=='not-learned'&&(learned==='known'||standard);
+ });
+}
 function makerSummary(x){
  if(x.prof==='Loot / vendor')return 'Banker · loot / vendor';
  const confirmed=confirmedMakers(x);if(confirmed.length)return 'Can craft: '+confirmed[0]+(confirmed.length>1?' +'+(confirmed.length-1):'');
@@ -2408,6 +2424,9 @@ function previewAccount(roster,activity,hours,inventory={},config=emptyCraft(),i
    for(let i=0;i<entry.slots.length;i++){const p=entry.slots[i],row=entry.rows[i];preparationRows.push({holder:c.id,key:[c.id,activity,c.spec,p.slot].join('|'),name:row.x.name,quantity:row.n,choiceId:row.x.id,active:row.active,checked:row.checked,enabled:state.optional[key(p.slot)]??(p.type!=='optional'),deferred:entry.picks.skipped.has(key(p.slot)),options:p.a.map(x=>[x.id,x.name]),effect:row.x.effect,duration:duration(row.x),buyCost:cost(row.x,row.n),priceSource:Object.hasOwn(state.prices,row.x.id)?"Manual":marketLabel(row.x),known:confirmedMakers(row.x).length>0,recipe:recipeHtml(row.x,row.n)});}
   }
   result.preparationRows=preparationRows;result.upcomingByHolder=upcomingByHolder;
+  // Include alternatives and all selected rows; the preview state contains every account character.
+  const displayedItems=new Set(preparationRows.flatMap(row=>[row.name,...row.options.map(([,name])=>name)]));
+  result.craftableItems=[...displayedItems].filter(canAccountCraft);
  }
  return result;
  }finally{profiles.splice(0,profiles.length,...old);state=oldState;for(const k of Object.keys(primaryPlan))delete primaryPlan[k];Object.assign(primaryPlan,oldPrimary);for(const k of Object.keys(owner))delete owner[k];Object.assign(owner,oldOwner);}
@@ -3042,14 +3061,17 @@ function accountPlanUI(){
   },0);
   return name+(owned>0?' ('+owned+')':'');
  }
- function alternativeCards(row,stock,characters){
+ function craftCapabilityBadge(name,craftable){
+  return craftable.has(name)?' <span class="buff-badge craft craft-capability" title="A character on this account can craft this item" aria-label="Craft: account can craft">[Craft]</span>':'';
+ }
+ function alternativeCards(row,stock,characters,craftable){
   // The existing planner already supplies eligible options in its ranked order.
   const choices=row.options.slice(0,5);
   const active=row.options.find(([id])=>id===row.choiceId);
   if(active&&!choices.some(([id])=>id===row.choiceId))choices[choices.length-1]=active;
   return '<div class="buff-alternative-list">'+choices.map(([id,name])=>{
    const item=DB[id],selected=id===row.choiceId;
-   return '<button type="button" class="buff-alternative-choice" data-plan-choice="'+esc(row.key)+'" value="'+esc(id)+'" aria-pressed="'+selected+'"><span class="buff-alternative-name">'+esc(ownedBuffName(name,stock,characters))+'</span>'+(selected?'<span class="buff-alternative-active">Active</span>':'')+'<span class="buff-alternative-effect">'+esc(item.effect)+' · '+esc(duration(item))+'</span></button>';
+   return '<button type="button" class="buff-alternative-choice" data-plan-choice="'+esc(row.key)+'" value="'+esc(id)+'" aria-pressed="'+selected+'"><span class="buff-alternative-name">'+esc(ownedBuffName(name,stock,characters))+craftCapabilityBadge(name,craftable)+'</span>'+(selected?'<span class="buff-alternative-active">Active</span>':'')+'<span class="buff-alternative-effect">'+esc(item.effect)+' · '+esc(duration(item))+'</span></button>';
   }).join('')+'</div>';
  }
  function change(f){try{const p=currentPlan();f(p);savePlan(p);refresh();status.textContent='Session settings saved locally.';}catch(e){status.textContent=e.message;}}
@@ -3059,7 +3081,8 @@ function accountPlanUI(){
   const c=cs.find(c=>c.id===selectedHolder);$('planRows').replaceChildren();$('planExtras').replaceChildren();if(!c){moveAccountGuidance();return;}
   const stock=JSON.parse(previewStorage.getItem(stockKey));
   const r=previewAccount(previewRoster,p.activity,p.hours,stock,currentCraft(),JSON.parse(previewStorage.getItem(marketKey)),{...projectEditablePreparation(previewRoster,p),selected:p.selected===null||p.selected.includes(c.id)?p.selected:[c.id],inspect:true},JSON.parse(previewStorage.getItem(vendorKey)));
-  $('planRows').innerHTML=(r.preparationRows||[]).filter(row=>row.holder===c.id).map(row=>'<div class="panel"><span class="buff-category-label">'+esc(buffCategoryLabel(row))+'</span><strong>'+itemIcon(DB[row.choiceId]||row.name)+esc(ownedBuffName(row.name,stock,cs))+'</strong> '+dailyBuffBadges(row,r)+' · '+row.quantity+' estimated use(s)'+(row.deferred?' · Budget deferred':'')+'<details class="buff-alternative"><summary>Change alternative</summary>'+alternativeCards(row,stock,cs)+'</details><p>'+esc(row.effect)+' · '+esc(row.duration)+'</p><label><input type="checkbox" data-plan-include="'+esc(row.key)+'" '+(row.enabled?'checked':'')+'> Include</label><label><input type="checkbox" data-plan-check="'+esc(row.key+'|'+row.choiceId)+'" '+(row.checked?'checked':'')+' '+(row.active?'':'disabled')+'> Prepared</label></div>').join('')||'<p>No eligible consumables.</p>';if(p.selected!==null&&!p.selected.includes(c.id))$('planRows').insertAdjacentHTML('afterbegin','<p class=muted>Preview only: this character is not selected for account shopping.</p>');$('planRows').insertAdjacentHTML('beforeend',overlapReviewHtml((r.preparationRows||[]).filter(row=>row.holder===c.id),{...c,freeEffects:p.freeEffects[c.id]||{}}));$('planRows').insertAdjacentHTML('beforeend',classPreparationHtml(c,p.activity));$('planRows').insertAdjacentHTML('beforeend',r.upcomingByHolder?.[c.id]||'');bindEncounterLookup($('planRows'),c.level,p.activity,{snapshot:safeReferenceSnapshot,apply:school=>change(next=>{if(next.activity!==p.activity||selectedHolder!==c.id)throw Error('Preparation changed; select the encounter again.');const key=p.activity==='raid'?'raidSchool':'dungeonSchool';next[key][c.id]=school;})});moveAccountGuidance();
+  const craftable=new Set(r.craftableItems||[]);
+  $('planRows').innerHTML=(r.preparationRows||[]).filter(row=>row.holder===c.id).map(row=>'<div class="panel"><span class="buff-category-label">'+esc(buffCategoryLabel(row))+'</span><strong>'+itemIcon(DB[row.choiceId]||row.name)+esc(ownedBuffName(row.name,stock,cs))+craftCapabilityBadge(row.name,craftable)+'</strong> '+dailyBuffBadges(row,r,craftable.has(row.name))+' · '+row.quantity+' estimated use(s)'+(row.deferred?' · Budget deferred':'')+'<details class="buff-alternative"><summary>Change alternative</summary>'+alternativeCards(row,stock,cs,craftable)+'</details><p>'+esc(row.effect)+' · '+esc(row.duration)+'</p><label><input type="checkbox" data-plan-include="'+esc(row.key)+'" '+(row.enabled?'checked':'')+'> Include</label><label><input type="checkbox" data-plan-check="'+esc(row.key+'|'+row.choiceId)+'" '+(row.checked?'checked':'')+' '+(row.active?'':'disabled')+'> Prepared</label></div>').join('')||'<p>No eligible consumables.</p>';if(p.selected!==null&&!p.selected.includes(c.id))$('planRows').insertAdjacentHTML('afterbegin','<p class=muted>Preview only: this character is not selected for account shopping.</p>');$('planRows').insertAdjacentHTML('beforeend',overlapReviewHtml((r.preparationRows||[]).filter(row=>row.holder===c.id),{...c,freeEffects:p.freeEffects[c.id]||{}}));$('planRows').insertAdjacentHTML('beforeend',classPreparationHtml(c,p.activity));$('planRows').insertAdjacentHTML('beforeend',r.upcomingByHolder?.[c.id]||'');bindEncounterLookup($('planRows'),c.level,p.activity,{snapshot:safeReferenceSnapshot,apply:school=>change(next=>{if(next.activity!==p.activity||selectedHolder!==c.id)throw Error('Preparation changed; select the encounter again.');const key=p.activity==='raid'?'raidSchool':'dungeonSchool';next[key][c.id]=school;})});moveAccountGuidance();
   $('planExtras').innerHTML='<label>Dungeon damage school<select id="planDungeon">'+options(dungeonSchools.map(v=>[v,v]),p.dungeonSchool[c.id]||'None')+'</select></label><label>Raid damage school<select id="planRaid">'+options(dungeonSchools.map(v=>[v,v]),p.raidSchool[c.id]||'None')+'</select></label><h3>Free effects already available</h3><p class="muted">Only tick an effect if an equivalent or stronger buff is actually available throughout this planned session. Untick it when the provider or buff is unavailable. World buffs are lost on raid entry; do not count them as raid coverage. These selections suppress matching consumable groups, not just duplicate purchases.</p>'+freeGroups.map(g=>'<label><input type="checkbox" data-plan-free="'+esc(g)+'" '+(p.freeEffects[c.id]?.[g]?'checked':'')+'> '+esc(g)+'</label>').join('')+'<h3>Permanent upgrades</h3><label>Slot<select id="planGearSlot">'+options(gearSlots.map(g=>[g,g]),gearSlot)+'</select></label>'+gearSavedHtml(p.gearUpgrades[c.id]||{})+'<label>Target item level (optional)<input id="planGearTarget" type="number" min="1" step="1"></label><label>Target equipment type<select id="planGearType">'+gearTypeOptions()+'</select></label><label>Reference<select id="planGearReference"></select></label><p id="planGearDetails" class="muted" aria-live="polite"></p><button id="planGearDraft" disabled>Use as draft</button><label>Name<input id="planGearName" maxlength="120"></label><label>Status<select id="planGearStatus">'+options(['unknown','planned','applied'].map(v=>[v,v]),'unknown')+'</select></label><label>Cost (copper, blank if unknown)<input id="planGearCost" type="number" min="0" step="1"></label><button id="planGearSave">Save upgrade</button> <button id="planGearRemove">Remove upgrade</button>';
   $('planDungeon').onchange=()=>change(p=>p.dungeonSchool[c.id]=$('planDungeon').value);$('planRaid').onchange=()=>change(p=>p.raidSchool[c.id]=$('planRaid').value);
   const loadGear=()=>{const g=p.gearUpgrades[c.id]?.[$('planGearSlot').value];$('planGearName').value=g?.name||'';$('planGearStatus').value=g?.status||'unknown';$('planGearCost').value=g?.cost??'';$('planGearTarget').value='';$('planGearType').value='';$('planGearReference').value='';gearDraftControls($('planGearSlot').value,c.level);};$('planGearTarget').onchange=$('planGearType').onchange=()=>gearDraftControls($('planGearSlot').value,c.level);$('planGearSlot').onchange=()=>{gearSlot=$('planGearSlot').value;loadGear();};loadGear();
@@ -3435,14 +3458,14 @@ function buffCategoryLabel(row){
  if(/\belixir\b/i.test(item?.name||'')&&!/\belixir\b/i.test(group))return group+' Elixir';
  return group;
 }
-function dailyBuffBadges(row,result){
+function dailyBuffBadges(row,result,craftAlreadyShown=false){
  const badge=(label,kind)=>'<span class="buff-badge '+kind+'">['+label+']</span>';
  let html=row.known?badge('Known','known'):'';
  if(row.checked)return html+badge('Prepared','neutral');
  if(!row.active)return html+badge(row.deferred?'Deferred':'Not included','neutral');
  const demand=result.demands.find(d=>d.holder===row.holder&&d.x.id===row.choiceId);
  if(!demand)return html+badge('Unknown','neutral');
- if(demand.supply?.source==='Craft')return html+badge('Craft','craft');
+ if(demand.supply?.source==='Craft')return html+(craftAlreadyShown?'':badge('Craft','craft'));
  if(demand.supply?.source==='Purchase')return html+badge('Buy','buy');
  return html+badge('In stock','neutral');
 }
