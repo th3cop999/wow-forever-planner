@@ -3066,9 +3066,8 @@ function accountPlanUI(){
  }
  function alternativeCards(row,stock,characters,craftable){
   // The existing planner already supplies eligible options in its ranked order.
-  const choices=row.options.slice(0,5);
-  const active=row.options.find(([id])=>id===row.choiceId);
-  if(active&&!choices.some(([id])=>id===row.choiceId))choices[choices.length-1]=active;
+  const choices=row.options.filter(([id])=>id!==row.choiceId).slice(0,5);
+  if(!choices.length)return '<p class="muted">No other alternatives available at this level.</p>';
   return '<div class="buff-alternative-list">'+choices.map(([id,name])=>{
    const item=DB[id],selected=id===row.choiceId;
    return '<button type="button" class="buff-alternative-choice" data-plan-choice="'+esc(row.key)+'" value="'+esc(id)+'" aria-pressed="'+selected+'"><span class="buff-alternative-name">'+esc(ownedBuffName(name,stock,characters))+craftCapabilityBadge(name,craftable)+'</span>'+(selected?'<span class="buff-alternative-active">Active</span>':'')+'<span class="buff-alternative-effect">'+esc(item.effect)+' · '+esc(duration(item))+'</span></button>';
