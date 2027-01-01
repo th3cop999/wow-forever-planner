@@ -385,7 +385,7 @@ function validateRemote(d){
  const pos=n=>Number.isSafeInteger(n)&&n>0;
  if(!obj(d)||d.schemaVersion!==1||Object.keys(d).length!==Object.keys(baseline).length||!safe(d,baseline))return false;
  if(!Array.isArray(d.DB)||d.DB.length<DB.length||d.DB.length>5000||!obj(d.itemIds)||!obj(d.materialIds)||!obj(d.recipes))return false;
- const seen=new Set();for(const [i,r] of d.DB.entries()){if(!obj(r)||r.id!==i||typeof r.name!=='string'||!r.name||seen.has(r.name)||typeof r.group!=='string'||typeof r.prof!=='string'||typeof r.effect!=='string'||typeof r.extra!=='string'||(Object.hasOwn(r,'icon')&&(typeof r.icon!=='string'||!(/^[a-z0-9_-]{1,128}$/).test(r.icon)))||!Number.isFinite(r.dur)||r.dur<0||!pos(r.level)||r.level>60||!(r.skill===null||pos(r.skill)))return false;seen.add(r.name);if(i<DB.length&&(r.name!==DB[i].name||r.group!==DB[i].group||r.prof!==DB[i].prof))return false;}
+ const seen=new Set();for(const [i,r] of d.DB.entries()){if(!obj(r)||r.id!==i||typeof r.name!=='string'||!r.name||seen.has(r.name)||typeof r.group!=='string'||typeof r.prof!=='string'||typeof r.effect!=='string'||typeof r.extra!=='string'||(Object.hasOwn(r,'icon')&&(typeof r.icon!=='string'||!(/^[a-z0-9_-]{1,128}$/).test(r.icon)))||(Object.hasOwn(r,'useSkill')&&!pos(r.useSkill))||!Number.isFinite(r.dur)||r.dur<0||!pos(r.level)||r.level>60||!(r.skill===null||pos(r.skill)))return false;seen.add(r.name);if(i<DB.length&&(r.name!==DB[i].name||r.group!==DB[i].group||r.prof!==DB[i].prof))return false;}
  for(const key of ['itemIds','materialIds']){if(!Object.values(d[key]).every(pos)||!Object.entries(baseline[key]).every(([k,v])=>d[key][k]===v))return false;}
  for(const [name,r] of Object.entries(d.recipes)){if(!Array.isArray(r)||(r.length<2||r.length>3)||!pos(r[0])||!obj(r[1])||!Object.keys(r[1]).length||!Object.entries(r[1]).every(([k,v])=>pos(v)&&(Object.hasOwn(d.materialIds,k)||Object.hasOwn(d.itemIds,k)||Object.hasOwn(baseline.recipes[name]?.[1]??{},k)))||(r[2]!=null&&!pos(r[2])))return false;}
  if(!Object.keys(recipes).every(k=>Object.hasOwn(d.recipes,k)))return false;
@@ -1018,7 +1018,7 @@ function raidHtml(){return `<section class="panel"><h2>Raid preparation</h2><p>$
 function dungeonHtml(){return `<section class="panel"><h2>Dungeon preparation</h2><p>${esc(({tank:'Prioritise survival and emergency healing.',healer:'Prioritise mana reserves and healing.',caster:'Prioritise mana and spell damage.',hunter:'Check ammunition, pet food and mana.',agility:'Prioritise weapon supplies and emergency healing.',strength:'Prioritise weapon supplies and emergency healing.',hybrid:'Balance mana and melee supplies.'})[role()]||'Carry emergency supplies.')}</p><label>Encounter damage school (confirm in game)<select id="dungeonSchool">${dungeonSchools.map(v=>`<option ${v===dungeonSchool()?'selected':''}>${v}</option>`).join('')}</select></label><p class="muted">Optional protection only; check encounter damage and shared potion cooldown. No boss mechanics assumed.</p></section>`}
 function makePlan(level=profile().level){
 const r=role(),c=profiles[state.index][1],s=profile().spec,l=level,raid=state.tab==='raid',dungeon=state.tab==='dungeon',melee=['agility','strength','hybrid','tank'].includes(r),mana=!['Rogue','Warrior'].includes(c)&&!['Feral (Cat)','Feral (Bear)'].includes(s),w=profile().weapon;
-const plan=[]; const addSlot=(slot,groups,note,type='core',count=null,reverse=false)=>{let a=groupSet(...groups).filter(x=>x.name!=='Restorative Potion'&&x.level<=l&&!freeCovered(x.group));if(!a.length)return;a=a.sort((a,b)=>b.level-a.level||a.id-b.id);let pref=a[0];if(reverse)pref=a[a.length-1];if(!raid&&type==='core'&&groups[0]==='Sharpening stone'&&pref.name==='Elemental Sharpening Stone')pref=a.find(x=>x.name==='Dense Sharpening Stone')||pref;
+const plan=[]; const addSlot=(slot,groups,note,type='core',count=null,reverse=false)=>{let a=groupSet(...groups).filter(x=>x.name!=='Restorative Potion'&&x.level<=l&&!freeCovered(x.group)&&(!x.group.startsWith('Mage scroll:')||c==='Mage')&&(!x.useSkill||(professionSkill(profiles[state.index][0],'First Aid')??0)>=x.useSkill));if(!a.length)return;a=a.sort((a,b)=>b.level-a.level||a.id-b.id);let pref=a[0];if(reverse)pref=a[a.length-1];if(!raid&&type==='core'&&groups[0]==='Sharpening stone'&&pref.name==='Elemental Sharpening Stone')pref=a.find(x=>x.name==='Dense Sharpening Stone')||pref;
 plan.push({slot,a,pref,note,type,count})};
 const food = r==='hunter'||r==='agility'?['Food: Agility','Food: Attack power','Food: Stamina','Food: Crit']:r==='strength'||r==='hybrid'?['Food: Strength','Food: Attack power','Food: Stamina','Food: Crit']:r==='tank'?['Food: Stamina','Food: Strength','Food: Agility']:r==='healer'?['Food: Healing','Food: Intellect','Food: Spirit','Food: Stamina']:['Food: Spell damage','Food: Intellect','Food: Spirit','Food: Stamina'];
 // Prefer intended food group, with all relevant alternate foods available.
@@ -1072,6 +1072,22 @@ const utilitySlot=plan.find(p=>p.slot==='Survival / utility potion');
 if(utilitySlot)utilitySlot.a.push(...groupSet('Situational utility').filter(x=>x.level<=l&&!freeCovered(x.group)));
 // Below the existing utility slot threshold, Swiftness is catalogue-only; never inherit a saved optional purchase into a new slot.
 addSlot('Spare scrolls',[r==='hunter'||r==='agility'?'Scroll: Agility':r==='strength'||r==='hybrid'?'Scroll: Strength':r==='tank'?'Scroll: Stamina':'Scroll: Intellect'],'Use free loot first. Verify that it adds a useful stat rather than duplicating another buff.','optional');
+addSlot('Protection scrolls',['Scroll: Protection'],'Optional armor; check overlapping class buffs.','optional');
+addSlot('Spirit scrolls',['Scroll: Spirit'],'Optional spirit; skip when covered by a class buff.','optional');
+addSlot('First Aid · Bandages',['First Aid: Bandage'],'Carry only bandages your recorded First Aid skill allows you to use.','optional',5);
+const bandageSlot=plan.find(p=>p.slot==='First Aid · Bandages');
+if(bandageSlot){bandageSlot.a.sort((a,b)=>b.useSkill-a.useSkill);bandageSlot.pref=bandageSlot.a[0];}
+addSlot('First Aid · Anti-venom',['First Aid: Poison'],'Optional poison cleansing reserve; check the target effect level.','optional',1);
+addSlot('First Aid · Poultice',['First Aid: Disease'],'Optional disease cleansing outside combat; check the target effect level.','optional',1);
+addSlot('First Aid · Tourniquet',['First Aid: Bleed'],'Optional bleed cleansing outside combat; check the target effect level.','optional',1);
+for(const p of plan.filter(p=>p.slot.startsWith('First Aid · ')&&p!==bandageSlot)){p.a.sort((a,b)=>b.skill-a.skill);p.pref=p.a[0];}
+if(c==='Mage'){
+ addSlot('Mage familiar',['Mage scroll: Familiar'],'Choose one familiar; requires Comprehension.','optional');
+ addSlot('Mage weapon imbue',['Mage scroll: Staff','Mage scroll: Dagger','Mage scroll: Sword'],'Choose one scroll matching the actual equipped weapon and Comprehension skill.','optional');
+ addSlot('Mage combat scroll',['Mage scroll: Combat'],'One-use damage scroll; check Comprehension.','optional',1);
+ addSlot('Mage mana scroll',['Mage scroll: Recovery'],'One-use mana recovery; check Comprehension.','optional',1);
+}
+
 // V60: compound elixirs are manual alternatives, not extra buff slots or automatic upgrades.
 // Place each in at most one existing slot; respect confirmed free-effect coverage.
 if(l>=55){
